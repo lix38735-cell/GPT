@@ -1,0 +1,75 @@
+name: Sync Awesome GPT-6.3 Astra
+
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/sync-upstream.yml']
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-astra-main
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.repository == 'lix38735-cell/GPT' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Import upstream changes without running upstream code
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          export GIT_TERMINAL_PROMPT=0
+          upstream=https://github.com/cnych/awesome-gpt-6.3-astra.git
+          git init -q -b main
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git remote add origin https://github.com/lix38735-cell/GPT.git
+          auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          echo "::add-mask::$auth"
+          unset GH_TOKEN
+          dest_git() { git -c "http.https://github.com/lix38735-cell/GPT.git.extraheader=AUTHORIZATION: basic $auth" "$@"; }
+          dest_git fetch --quiet --no-tags --filter=blob:none origin refs/heads/main:refs/remotes/origin/main
+          head=$(git rev-parse origin/main)
+          prefix='Sync cnych/awesome-gpt-6.3-astra at '
+          previous=$(git log "$head" -1 --format=%H --grep="^${prefix}[0-9a-f]\\{40\\}$")
+          current=$(git ls-remote --exit-code "$upstream" refs/heads/main | cut -f1)
+          if [[ -n "$previous" ]]; then
+            if [[ "$(git log -1 --format=%s "$previous")" == "$prefix$current" ]]; then
+              echo "Already up to date at $current."
+              exit 0
+            fi
+            base=$previous
+          else
+            base=$head
+            if [[ -n "$(git ls-tree -r --name-only "$head" | sed '/^\.github\/workflows\//d')" ]]; then
+              echo '::error::Initial import requires an empty destination outside .github/workflows.'
+              exit 1
+            fi
+          fi
+
+          git fetch --quiet --no-tags --depth=1 "$upstream" refs/heads/main
+          source=$(git rev-parse FETCH_HEAD)
+          git read-tree "$source"
+          git rm -qrf --cached --ignore-unmatch -- .github/workflows
+          git restore --source="$base" --staged -- .github/workflows
+          tree=$(git write-tree)
+          snapshot=$(git commit-tree "$tree" -p "$base" -m "$prefix$source" -m "https://github.com/cnych/awesome-gpt-6.3-astra/commit/$source")
+          result=$snapshot
+          if [[ "$head" != "$base" ]]; then
+            if ! merged=$(git merge-tree --write-tree "$head" "$snapshot"); then
+              echo '::error::Upstream conflicts with local changes. No changes were pushed.'
+              exit 1
+            fi
+            result=$(git commit-tree "$merged" -p "$head" -p "$snapshot" -m "Merge upstream changes from $source")
+          fi
+          dest_git push origin "$result:refs/heads/main"
+          echo "Synced $source to $result."
