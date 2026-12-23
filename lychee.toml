@@ -27,4 +27,7 @@ exclude = [
   # Product Hunt answers link checkers and GitHub Actions with 403.
   # https://www.producthunt.com/products/adrift is a public page.
   '^https://www\.producthunt\.com/products/adrift/?$',
+  # GitHub Actions received 403 for this existing demo link.
+  # The page is public: https://webinar.openai.com/gpt-6-3-30-min-jp
+  '^https://webinar\.openai\.com/gpt-6-3-30-min-jp/?$',
 ]

@@ -4,7 +4,7 @@
 
 评测和基准。分数属于原作者或评测方，不是这份清单测的。
 
-共 15 条。本页 15 条。
+共 19 条。本页 19 条。
 
 <table>
 <tr>
@@ -18,6 +18,35 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 <br><a href="https://x.com/andonlabs/status/2134336134989992272">原帖</a> · 2026-12-19
 </td>
 <td width="33%" valign="top">
+<a id="devdivygoyal-860207"></a>
+<a href="https://x.com/devdivygoyal/status/2135110767766860207"><img src="https://pbs.twimg.com/amplify_video_thumb/2135110481853722625/img/Z4PYU2-gT41XVhjI.jpg" width="240" alt="Opus 5.6 与 Astra 的 50 项挑战"></a><br>
+<b><a href="https://x.com/devdivygoyal/status/2135110767766860207">Opus 5.6 与 Astra 的 50 项挑战</a></b><br>
+一段视频测试，让 Claude Opus 5.6 和 GPT-6.3 Astra 在速度、世界、游戏和应用等环节比拼 50 项真实挑战。<br>
+<sub>A video test of Claude Opus 5.6 against GPT-6.3 Astra across 50 real-world challenges in rounds on speed, worlds, games and apps.</sub><br>
+<a href="https://x.com/devdivygoyal">@devdivygoyal</a>
+<br><a href="https://x.com/devdivygoyal/status/2135110767766860207">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="michaelskywal-916089"></a>
+<a href="https://x.com/Michaelskywal/status/2135462477827916089"><img src="https://pbs.twimg.com/amplify_video_thumb/2135462450048716800/img/UBPsiAKfa_pFmTfe.jpg" width="240" alt="PCB 设计：单智能体与多智能体"></a><br>
+<b><a href="https://x.com/Michaelskywal/status/2135462477827916089">PCB 设计：单智能体与多智能体</a></b><br>
+用 GPT-6.3 Astra high 档比较单智能体和六智能体做 PCB 设计，附耗时和费用。<br>
+<sub>A test with GPT-6.3 Astra at high effort comparing one agent and six agents on PCB design, with time and cost.</sub><br>
+<a href="https://x.com/Michaelskywal">@Michaelskywal</a>
+<br><a href="https://x.com/Michaelskywal/status/2135462477827916089">原帖</a> · 2026-12-23
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="haru_maki_ch-379535"></a>
+<a href="https://x.com/hAru_mAki_ch/status/2135404095192379535"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135403892620042240/pu/img/TN4MLUBoGQi2GHBA.jpg" width="240" alt="拉力赛车设计基准测试"></a><br>
+<b><a href="https://x.com/hAru_mAki_ch/status/2135404095192379535">拉力赛车设计基准测试</a></b><br>
+Opus 5.6、Sonnet 5.6 等模型设计拉力赛车并展示组装过程，在 M3 Code 中并行运行，使用 SolidCraft CAD。<br>
+<sub>Opus 5.6, Sonnet 5.6 and another model design a rally car and show it being assembled, run in parallel in M3 Code with SolidCraft CAD.</sub><br>
+<a href="https://x.com/hAru_mAki_ch">@hAru_mAki_ch</a>
+<br><a href="https://x.com/hAru_mAki_ch/status/2135404095192379535">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
 <a id="anxuanng-072185"></a>
 <a href="https://x.com/anxuanng/status/2134272546556072185"><img src="https://pbs.twimg.com/amplify_video_thumb/2134266136883806208/img/Qx95KsQAPnwJQTPY.jpg" width="240" alt="抽砖倒塌的物理基准"></a><br>
 <b><a href="https://x.com/anxuanng/status/2134272546556072185">抽砖倒塌的物理基准</a></b><br>
@@ -27,6 +56,17 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 <br><a href="https://x.com/anxuanng/status/2134272546556072185">原帖</a> · 2026-12-19
 </td>
 <td width="33%" valign="top">
+<a id="majolubas-228030"></a>
+<a href="https://x.com/majolubas/status/2135455607306228030"><img src="https://pbs.twimg.com/media/HaKpjhTWcAE_zI-.jpg" width="240" alt="费用对比：Opus 5.6 与 Astra"></a><br>
+<b><a href="https://x.com/majolubas/status/2135455607306228030">费用对比：Opus 5.6 与 Astra</a></b><br>
+Claude Opus 5.6 和 GPT-6.3 Astra 在相同得分 61 下的费用对比，涵盖不同强度档位。<br>
+<sub>A cost comparison of Claude Opus 5.6 and GPT-6.3 Astra at the same score of 61, across effort levels.</sub><br>
+<a href="https://x.com/majolubas">@majolubas</a>
+<br><a href="https://x.com/majolubas/status/2135455607306228030">原帖</a> · 2026-12-23
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="arena-webdev-6-3"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://x.com/arena/status/2131473765905363080">Arena：Code Arena WebDev 第一</a></b><br>
@@ -35,8 +75,6 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 @Arena
 <br><a href="https://x.com/arena/status/2131473765905363080">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="artificial-analysis-6-3"></a>
 <p><em>无静帧预览</em></p>
@@ -55,6 +93,8 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 @phuryn
 <br><a href="https://github.com/phuryn/bug-hunt-bench">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="clocktower-eval"></a>
 <p><em>无静帧预览</em></p>
@@ -64,8 +104,6 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 @Dwarkesh Patel
 <br><a href="https://github.com/dwarkeshsp/clocktower">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="coderabbit-code-review-6-3"></a>
 <p><em>无静帧预览</em></p>
@@ -84,6 +122,8 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 @Lech Mazur
 <br><a href="https://github.com/lechmazur/nyt-connections">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lechmazur-writing"></a>
 <p><em>无静帧预览</em></p>
@@ -93,8 +133,6 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 @Lech Mazur
 <br><a href="https://github.com/lechmazur/writing">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="nagi-bench"></a>
 <p><em>无静帧预览</em></p>
@@ -113,6 +151,8 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 @niaonao
 <br><a href="https://github.com/niaonao/pelecanus">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="vals-ai-6-3"></a>
 <p><em>无静帧预览</em></p>
@@ -122,8 +162,6 @@ Vals AI 自己跑的结果：Vals 指数 31 个模型里排第一（71.74%），
 <a href="https://www.vals.ai">@Vals AI</a>
 <br><a href="https://www.vals.ai/models/openai_gpt-6.3-astra">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="vals-code-migration"></a>
 <p><em>无静帧预览</em></p>
@@ -142,6 +180,8 @@ OpenAI 的 GPT-6.3 Astra 发布说明里引用的代码迁移基准。<br>
 <a href="https://x.com/xuyang_liu16">@xuyang_liu16</a>
 <br><a href="https://x.com/xuyang_liu16/status/2134307053619347759">原帖</a> · <a href="https://omnicompass.netlify.app">演示</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hypeorhelp-990866"></a>
 <a href="https://x.com/hypeorhelp/status/2134774793580990866"><img src="https://pbs.twimg.com/amplify_video_thumb/2134774742062153729/img/GV-h4RyEGlV8cd4d.jpg" width="240" alt="用 Secret Santa 复查 Terminal-Bench 差距"></a><br>
@@ -151,5 +191,7 @@ OpenAI 的图把 GPT-6.3 Astra 在 Terminal-Bench 上排在 Claude Opus 5.5 前�
 <a href="https://x.com/hypeorhelp">@hypeorhelp</a>
 <br><a href="https://x.com/hypeorhelp/status/2134774793580990866">原帖</a> · 2026-12-20
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -4,9 +4,9 @@
 
 Creative coding, plus code works that did not fit a narrower shelf.
 
-582 works. This page shows 120.
+625 works. This page shows 120.
 
-1 / 5 · [Next](creative-coding-2.md) · [简体中文](creative-coding.zh-CN.md)
+1 / 6 · [Next](creative-coding-2.md) · [简体中文](creative-coding.zh-CN.md)
 
 <table>
 <tr>
@@ -1172,4 +1172,4 @@ A 30-second cyberpunk scene; the author says it still feels like it is missing s
 </tr>
 </table>
 
-1 / 5 · [Next](creative-coding-2.md) · [简体中文](creative-coding.zh-CN.md)
+1 / 6 · [Next](creative-coding-2.md) · [简体中文](creative-coding.zh-CN.md)

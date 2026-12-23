@@ -4,7 +4,7 @@
 
 智能体和自动化流程。
 
-共 108 条。本页 108 条。
+共 113 条。本页 113 条。
 
 <table>
 <tr>
@@ -852,6 +852,15 @@ Soundings 是用 1,361 张照片建成的阿波罗 11 号博物馆，加入了�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="swiatekology-169209"></a>
+<a href="https://x.com/swiatekology/status/2135164666779169209"><img src="https://pbs.twimg.com/media/HaGg3ZLWsAAXCKE.jpg" width="240" alt="由 Astra 智能体灌满的仿 Twitter 页"></a><br>
+<b><a href="https://x.com/swiatekology/status/2135164666779169209">由 Astra 智能体灌满的仿 Twitter 页</a></b><br>
+作者让 GPT-6.3 Astra 做一个类似 Twitter 的页面，再让一个要靠自己挣到赞的智能体写出像人发的帖。<br>
+<sub>The author asked GPT-6.3 Astra to build a Twitter-like page and fill it with human-like tweets from an agent that has to earn likes.</sub><br>
+<a href="https://x.com/swiatekology">@swiatekology</a>
+<br><a href="https://x.com/swiatekology/status/2135164666779169209">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
 <a id="recastaixyz-038409"></a>
 <a href="https://x.com/recastaixyz/status/2131734387226038409"><img src="https://pbs.twimg.com/amplify_video_thumb/2131733954940067840/img/QeCODdHYIp8pjMBu.jpg" width="240" alt="接入 Recast AI MCP 的 Astra 自己做片"></a><br>
 <b><a href="https://x.com/recastaixyz/status/2131734387226038409">接入 Recast AI MCP 的 Astra 自己做片</a></b><br>
@@ -869,6 +878,8 @@ Soundings 是用 1,361 张照片建成的阿波罗 11 号博物馆，加入了�
 <a href="https://x.com/p_rabtsevich">@p_rabtsevich</a>
 <br><a href="https://x.com/p_rabtsevich/status/2131502822831305092">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="shuut-ai-197785"></a>
 <a href="https://x.com/shuut_ai/status/2131652356962197785"><img src="https://pbs.twimg.com/amplify_video_thumb/2131651302300237824/img/UOjLdTv6xyCqU0Ka.jpg" width="240" alt="把 12 段 shuut 片段剪成 36 秒短片"></a><br>
@@ -878,8 +889,6 @@ Soundings 是用 1,361 张照片建成的阿波罗 11 号博物馆，加入了�
 <a href="https://x.com/shuut_ai">@shuut_ai</a>
 <br><a href="https://x.com/shuut_ai/status/2131652356962197785">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kmushegi-784422"></a>
 <a href="https://x.com/kmushegi/status/2131472645778784422"><img src="https://pbs.twimg.com/amplify_video_thumb/2131472109763485696/img/W_l7xsWnKM-sgo2z.jpg" width="240" alt="给家用机器人准备的公寓 MuJoCo 仿真"></a><br>
@@ -898,6 +907,8 @@ Astra 做了作者公寓的 MuJoCo 仿真和模拟 XLeRobot 硬件的控制框�
 <a href="https://x.com/irinatoxi">@irinatoxi</a>
 <br><a href="https://x.com/irinatoxi/status/2132050622929060301">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="madhav-goyal-098783"></a>
 <a href="https://x.com/Madhav_goyal_/status/2131958446065098783"><img src="https://pbs.twimg.com/amplify_video_thumb/2131958431225630720/img/OeSTCVLG2hNcAfSP.jpg" width="240" alt="Astra 完成 LIBERO-Long 十项中的九项"></a><br>
@@ -907,8 +918,6 @@ Astra 做了作者公寓的 MuJoCo 仿真和模拟 XLeRobot 硬件的控制框�
 <a href="https://x.com/Madhav_goyal_">@Madhav_goyal_</a>
 <br><a href="https://x.com/Madhav_goyal_/status/2131958446065098783">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="infernoxbt-933203"></a>
 <a href="https://x.com/infernoxbt/status/2132019686409933203"><img src="https://pbs.twimg.com/amplify_video_thumb/2131846017381191680/img/Zh-Vw0H9aK7Eh8Nz.jpg" width="240" alt="在 ChatGPT 里做的动态设计作品"></a><br>
@@ -927,6 +936,8 @@ Astra 做了作者公寓的 MuJoCo 仿真和模拟 XLeRobot 硬件的控制框�
 <a href="https://x.com/IntimacyLabX">@IntimacyLabX</a>
 <br><a href="https://x.com/IntimacyLabX/status/2131766119123812371">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mikefutia-812633"></a>
 <a href="https://x.com/mikefutia/status/2131548458892812633"><img src="https://pbs.twimg.com/amplify_video_thumb/2131547577065652224/img/bTLTMfclxauKEG8_.jpg" width="240" alt="用 ScaleBot MCP 查竞品 Meta 广告"></a><br>
@@ -936,8 +947,6 @@ Astra 做了作者公寓的 MuJoCo 仿真和模拟 XLeRobot 硬件的控制框�
 <a href="https://x.com/mikefutia">@mikefutia</a>
 <br><a href="https://x.com/mikefutia/status/2131548458892812633">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="bamitav-624741"></a>
 <a href="https://x.com/bamitav/status/2131914076498624741"><img src="https://pbs.twimg.com/amplify_video_thumb/2131914051634728960/img/f2AygDDJEZEmDUvl.jpg" width="240" alt="Astra 结合视频、音频与物理仿真"></a><br>
@@ -956,6 +965,8 @@ Astra 做了作者公寓的 MuJoCo 仿真和模拟 XLeRobot 硬件的控制框�
 <a href="https://x.com/celinemadethis">@celinemadethis</a>
 <br><a href="https://x.com/celinemadethis/status/2134358437886845015">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="huagechen-198805"></a>
 <a href="https://x.com/huagechen/status/2132055910596198805"><img src="https://pbs.twimg.com/amplify_video_thumb/2131607858836021248/img/SAOxLp-jksItvUsZ.jpg" width="240" alt="可运行 13 条线路的东京地铁模拟器"></a><br>
@@ -965,8 +976,6 @@ Astra 做了作者公寓的 MuJoCo 仿真和模拟 XLeRobot 硬件的控制框�
 <a href="https://x.com/huagechen">@huagechen</a>
 <br><a href="https://x.com/huagechen/status/2132055910596198805">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mika-systems-515655"></a>
 <a href="https://x.com/mika_systems/status/2131505029903515655"><img src="https://pbs.twimg.com/amplify_video_thumb/2131502438431559680/img/15YGhwlZOTIxNfyl.jpg" width="240" alt="四个模型协作做出的 iOS 应用"></a><br>
@@ -986,6 +995,8 @@ Astra 做了作者公寓的 MuJoCo 仿真和模拟 XLeRobot 硬件的控制框�
 <a href="https://x.com/tlakomy">@tlakomy</a>
 <br><a href="https://x.com/tlakomy/status/2131544982393925922">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="virginia01x-828193"></a>
 <a href="https://x.com/Virginia01x/status/2134690948579828193"><img src="https://pbs.twimg.com/amplify_video_thumb/2134689908648230913/img/DqxrA8ueR4wvuZjH.jpg" width="240" alt="一块屏幕上的六个交易智能体"></a><br>
@@ -995,8 +1006,6 @@ Astra 做了作者公寓的 MuJoCo 仿真和模拟 XLeRobot 硬件的控制框�
 <a href="https://x.com/Virginia01x">@Virginia01x</a>
 <br><a href="https://x.com/Virginia01x/status/2134690948579828193">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="box-133772"></a>
 <a href="https://x.com/Box/status/2131518144586133772"><img src="https://pbs.twimg.com/amplify_video_thumb/2131506079104385024/img/A2P1w0X9mKSCVgAj.jpg" width="240" alt="从 Box 交易资料室给企业估值"></a><br>
@@ -1015,6 +1024,17 @@ Box 让模型读取存放在 Box 里的交易资料室，以账簿和发票为�
 <a href="https://x.com/imikerussell">@imikerussell</a>
 <br><a href="https://x.com/imikerussell/status/2131510278424551483">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="valleyredcrypto-424666"></a>
+<a href="https://x.com/ValleyRedcrypto/status/2135065588376424666"><img src="https://pbs.twimg.com/amplify_video_thumb/2135065301649657856/img/KLw3uFYaLJ5qEakS.jpg" width="240" alt="Astra 与 Grok Bot 的自动交易系统"></a><br>
+<b><a href="https://x.com/ValleyRedcrypto/status/2135065588376424666">Astra 与 Grok Bot 的自动交易系统</a></b><br>
+作者说用 GPT-6.3 Astra 和 Grok Bot 搭的自动交易系统，并报告了在 Hyperliquid 上的首次隔夜运行结果。<br>
+<sub>An automated trading system the author says they built with GPT-6.3 Astra and Grok Bot, with a reported first overnight run on Hyperliquid.</sub><br>
+<a href="https://x.com/ValleyRedcrypto">@ValleyRedcrypto</a>
+<br><a href="https://x.com/ValleyRedcrypto/status/2135065588376424666">原帖</a> · 2026-12-22
+</td>
 <td width="33%" valign="top">
 <a id="diptohq-858493"></a>
 <a href="https://x.com/diptohq/status/2133241571004858493"><img src="https://pbs.twimg.com/amplify_video_thumb/2133241300996493312/img/el7ls3Pz7DMQQgcI.jpg" width="240" alt="Mirage：在房间里和 Codex 对话"></a><br>
@@ -1024,8 +1044,6 @@ Box 让模型读取存放在 Box 里的交易资料室，以账簿和发票为�
 <a href="https://x.com/diptohq">@diptohq</a>
 <br><a href="https://x.com/diptohq/status/2133241571004858493">原帖</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="brandonwie-122853"></a>
 <a href="https://x.com/BrandonWie/status/2134423433501122853"><img src="https://pbs.twimg.com/media/HZ7-yGbbMAApOUA.jpg" width="240" alt="Relay：几个智能体共用一个聊天"></a><br>
@@ -1034,6 +1052,17 @@ Box 让模型读取存放在 Box 里的交易资料室，以账簿和发票为�
 <sub>A Relay app the author built after seeing another person's post. They say it puts their agents in one chat, was made in T3 Code with GPT-6.3 Astra and subagents, and that seven of…</sub><br>
 <a href="https://x.com/BrandonWie">@BrandonWie</a>
 <br><a href="https://x.com/BrandonWie/status/2134423433501122853">原帖</a> · 2026-12-19
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="0xai42exe-406571"></a>
+<a href="https://x.com/0xAI42exe/status/2135437714388406571"><img src="https://pbs.twimg.com/amplify_video_thumb/2135196370210336770/img/gOpyQRbdVWxWBqAy.jpg" width="240" alt="手机 NPU 上的离线编程引擎"></a><br>
+<b><a href="https://x.com/0xAI42exe/status/2135437714388406571">手机 NPU 上的离线编程引擎</a></b><br>
+GPT-6.3 Astra 编写的纯 C 推理引擎，运行在手机 Hexagon NPU 上，用于在飞行途中离线跑本地模型。<br>
+<sub>A custom inference engine in pure C for a phone's Hexagon NPU, coded by GPT-6.3 Astra, used to run a local model offline on a flight.</sub><br>
+<a href="https://x.com/0xAI42exe">@0xAI42exe</a>
+<br><a href="https://x.com/0xAI42exe/status/2135437714388406571">原帖</a> · 2026-12-23
 </td>
 <td width="33%" valign="top">
 <a id="cd_10001-125953"></a>
@@ -1045,6 +1074,17 @@ Lie Studio 是开源工作站：智能体听参考音频，写出能编译成多
 <br><a href="https://x.com/Cd_10001/status/2134336458832125953">原帖</a> · <a href="https://lie-landingpage.vercel.app">演示</a> · 2026-12-19
 </td>
 <td width="33%" valign="top">
+<a id="stoyanbuilds-442115"></a>
+<a href="https://x.com/StoyanBuilds/status/2135318194298442115"><img src="https://pbs.twimg.com/media/HaIslCJW8AAat_3.jpg" width="240" alt="同步三星手机和 Garmin 手表"></a><br>
+<b><a href="https://x.com/StoyanBuilds/status/2135318194298442115">同步三星手机和 Garmin 手表</a></b><br>
+GPT-6.3 Astra 搭建安卓运动记录与 Garmin 手表之间的连接，安装两端并完成端到端测试。<br>
+<sub>GPT-6.3 Astra builds the connection between an Android workout log and a Garmin watch, installs both sides and runs the end-to-end test.</sub><br>
+<a href="https://x.com/StoyanBuilds">@StoyanBuilds</a>
+<br><a href="https://x.com/StoyanBuilds/status/2135318194298442115">原帖</a> · 2026-12-22
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="teflonnas-075190"></a>
 <a href="https://x.com/TefloNNas/status/2134805648567075190"><img src="https://pbs.twimg.com/amplify_video_thumb/2134805580967489536/img/aeb6T4sxvKqLeeUX.jpg" width="240" alt="AREA WARS：民俗与格斗"></a><br>
 <b><a href="https://x.com/TefloNNas/status/2134805648567075190">AREA WARS：民俗与格斗</a></b><br>
@@ -1053,5 +1093,15 @@ AREA WARS 是用 GPT-6.3 Astra 做的浏览器格斗游戏。作者展示两分�
 <a href="https://x.com/TefloNNas">@TefloNNas</a>
 <br><a href="https://x.com/TefloNNas/status/2134805648567075190">原帖</a> · <a href="https://areawars.vercel.app">演示</a> · 2026-12-21
 </td>
+<td width="33%" valign="top">
+<a id="wangyez4ai-129207"></a>
+<a href="https://x.com/wangyez4ai/status/2135082095513129207"><img src="https://i.ytimg.com/vi/775E6s2-5NY/hqdefault.jpg" width="240" alt="十二万套礼盒的供应链智能体群"></a><br>
+<b><a href="https://x.com/wangyez4ai/status/2135082095513129207">十二万套礼盒的供应链智能体群</a></b><br>
+用 GPT-6.3 Astra 做的供应链智能体模拟：十二万套礼盒、箱子晚了九天，两笔订单、145 次检查、54 次改计划。<br>
+<sub>A simulated supply-chain swarm built with GPT-6.3 Astra: 120,000 gift sets, boxes nine days late, two orders, 145 checks and 54 plan revisions.</sub><br>
+<a href="https://x.com/wangyez4ai">@wangyez4ai</a>
+<br><a href="https://x.com/wangyez4ai/status/2135082095513129207">原帖</a> · <a href="https://youtu.be/775E6s2-5NY">演示</a> · 2026-12-22
+</td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -4,7 +4,7 @@
 
 数据可视化。
 
-共 13 条。本页 13 条。
+共 19 条。本页 19 条。
 
 <table>
 <tr>
@@ -27,6 +27,17 @@
 <br><a href="https://x.com/danicrack18_/status/2131887221187752228">原帖</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="blmario669-263907"></a>
+<a href="https://x.com/blmario669/status/2134916654547263907"><img src="https://pbs.twimg.com/amplify_video_thumb/2134915007590875136/img/z6XN10EBsD4cbt0O.jpg" width="240" alt="加密市值前二十：从 2018 年到现在"></a><br>
+<b><a href="https://x.com/blmario669/status/2134916654547263907">加密市值前二十：从 2018 年到现在</a></b><br>
+从 2018 年到现在加密货币市值前二十的变化视频，并串起其间大事。作者用 GPT-6.3 Astra 做底片，再用 Claude Fable 5.2 优化。<br>
+<sub>A video of the top 20 crypto market caps from 2018 to now, with events along the way. The author used GPT-6.3 Astra for the base cut and Claude Fable 5.2 to refine it.</sub><br>
+<a href="https://x.com/blmario669">@blmario669</a>
+<br><a href="https://x.com/blmario669/status/2134916654547263907">原帖</a> · 2026-12-21
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="tualatrix-750054"></a>
 <a href="https://x.com/tualatrix/status/2132657241379750054"><img src="https://pbs.twimg.com/amplify_video_thumb/2132657160073228289/img/jSQHaWDPRRsmJbF1.jpg" width="240" alt="PopJSON 库的交互式讲解页"></a><br>
 <b><a href="https://x.com/tualatrix/status/2132657241379750054">PopJSON 库的交互式讲解页</a></b><br>
@@ -35,8 +46,6 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 <a href="https://x.com/tualatrix">@tualatrix</a>
 <br><a href="https://x.com/tualatrix/status/2132657241379750054">原帖</a> · <a href="https://tutu-studio.github.io/PopJSON">演示</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="antcaveclub-367301"></a>
 <a href="https://x.com/AntCaveClub/status/2131594432877367301"><img src="https://pbs.twimg.com/amplify_video_thumb/2131590459629940736/img/uNXf6DvdNsH2-x2L.jpg" width="240" alt="仅凭一张图推演的比特币三个月走势"></a><br>
@@ -55,6 +64,8 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 <a href="https://x.com/cactiium">@cactiium</a>
 <br><a href="https://x.com/cactiium/status/2132492145839804518">原帖</a> · 2026-12-14
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="sadalbert10-040660"></a>
 <a href="https://x.com/SadAlbert10/status/2131489734124040660"><img src="https://pbs.twimg.com/amplify_video_thumb/2131489572886585345/img/ZADHZpIsX6ibplZM.jpg" width="240" alt="Persistent 模式动画"></a><br>
@@ -64,8 +75,6 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 <a href="https://x.com/SadAlbert10">@SadAlbert10</a>
 <br><a href="https://x.com/SadAlbert10/status/2131489734124040660">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="bil0090-126659"></a>
 <a href="https://x.com/bil0090/status/2131852766486126659"><img src="https://pbs.twimg.com/amplify_video_thumb/2131852475908943872/img/Y27lVl56FUEC_6Kd.jpg" width="240" alt="各家实验室的 AI 进展时间线"></a><br>
@@ -84,6 +93,8 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 <a href="https://x.com/_nodelay">@_nodelay</a>
 <br><a href="https://x.com/_nodelay/status/2131758916178743682">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rvm0n-453979"></a>
 <a href="https://x.com/rvm0n_/status/2131885467742453979"><img src="https://pbs.twimg.com/amplify_video_thumb/2131883250029064194/img/Tu639NPt6HRmg_8a.jpg" width="240" alt="乐谱可视化"></a><br>
@@ -93,8 +104,6 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 <a href="https://x.com/rvm0n_">@rvm0n_</a>
 <br><a href="https://x.com/rvm0n_/status/2131885467742453979">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="zswang24-480616"></a>
 <a href="https://x.com/zswang24/status/2131504274060480616"><img src="https://pbs.twimg.com/amplify_video_thumb/2131502862706581504/img/zDCuZsA6sUzkNEoz.jpg" width="240" alt="更有趣的散点图"></a><br>
@@ -113,6 +122,8 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 <a href="https://x.com/us_stock_invest">@us_stock_invest</a>
 <br><a href="https://x.com/us_stock_invest/status/2131662299190698395">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="elleelledu-863256"></a>
 <a href="https://x.com/Elleelledu/status/2134230655248863256"><img src="https://pbs.twimg.com/media/HZ5PccPboAENh9L.jpg" width="240" alt="可编辑的中国古建筑信息可视化源文件"></a><br>
@@ -122,8 +133,6 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 <a href="https://x.com/Elleelledu">@Elleelledu</a>
 <br><a href="https://x.com/Elleelledu/status/2134230655248863256">原帖</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="muratcan-815676"></a>
 <a href="https://x.com/muratcan/status/2131772135160815676"><img src="https://pbs.twimg.com/amplify_video_thumb/2131770229000736768/img/qqvJ_lMsWDDPRTCu.jpg" width="240" alt="做成 3D 信息空间的阿波罗 11 号档案"></a><br>
@@ -132,6 +141,55 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 <sub>A browser piece that links 141,972 Apollo 11 archive records through embeddings and lays them out in 3D, built with Blender Cycles and Three.js.</sub><br>
 <a href="https://x.com/muratcan">@muratcan</a>
 <br><a href="https://x.com/muratcan/status/2131772135160815676">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="mcharles55230-348106"></a>
+<a href="https://x.com/MCharles55230/status/2135172456235348106"><img src="https://pbs.twimg.com/amplify_video_thumb/2135171327241916416/img/3TjYr4l6IWfdlaRg.jpg" width="240" alt="星舰飞到哪了，何时经过你的国家"></a><br>
+<b><a href="https://x.com/MCharles55230/status/2135172456235348106">星舰飞到哪了，何时经过你的国家</a></b><br>
+作者用 GPT-6.3 Astra 做的 30 秒视频，动态标出星舰在不同时间的位置，以及何时飞过各国。<br>
+<sub>A 30-second video the author made with GPT-6.3 Astra, showing Starship's position over time and when it passes different countries.</sub><br>
+<a href="https://x.com/MCharles55230">@MCharles55230</a>
+<br><a href="https://x.com/MCharles55230/status/2135172456235348106">原帖</a> · 2026-12-22
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="lixf888-306894"></a>
+<a href="https://x.com/lixf888/status/2135226315322306894"><img src="https://pbs.twimg.com/amplify_video_thumb/2135226121553862656/img/P3tBOIOUTaQGUstT.jpg" width="240" alt="MH370 海底地形与声呐仿真"></a><br>
+<b><a href="https://x.com/lixf888/status/2135226315322306894">MH370 海底地形与声呐仿真</a></b><br>
+用 GPT-6.3 Astra 重建三维海底地形并模拟声呐扫描，探讨 MH370 的搜寻。<br>
+<sub>A 3D reconstruction of seabed terrain with a simulated sonar scan, made with GPT-6.3 Astra, looking at the search for MH370.</sub><br>
+<a href="https://x.com/lixf888">@lixf888</a>
+<br><a href="https://x.com/lixf888/status/2135226315322306894">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="shraunak1422-986741"></a>
+<a href="https://x.com/Shraunak1422/status/2135305754831986741"><img src="https://pbs.twimg.com/amplify_video_thumb/2135305703342661632/img/9NKtyfEXCfVsdDcj.jpg" width="240" alt="APEX 光纤数据动态图形"></a><br>
+<b><a href="https://x.com/Shraunak1422/status/2135305754831986741">APEX 光纤数据动态图形</a></b><br>
+用 Codex 和 GPT-6.3 Astra 在 8GB 内存笔记本上做的动态图形引擎 APEX，展示信息如何在光纤中传输。<br>
+<sub>A motion graphics engine called APEX, built with Codex and GPT-6.3 Astra on an 8GB laptop, visualizing texts traveling through glass fiber.</sub><br>
+<a href="https://x.com/Shraunak1422">@Shraunak1422</a>
+<br><a href="https://x.com/Shraunak1422/status/2135305754831986741">原帖</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="itscuthulhu-876159"></a>
+<a href="https://x.com/ItsCuthulhu/status/2135469389960876159"><img src="https://pbs.twimg.com/amplify_video_thumb/2135468619165310977/img/ZmbOFSVcCdktZbGk.jpg" width="240" alt="各州与宪法"></a><br>
+<b><a href="https://x.com/ItsCuthulhu/status/2135469389960876159">各州与宪法</a></b><br>
+GPT-6.3 Astra 做的作品，比较哪些州与宪法最一致、哪些州权利最多。<br>
+<sub>A piece created by GPT-6.3 Astra asking which states align most with the constitution and which have the most rights.</sub><br>
+<a href="https://x.com/ItsCuthulhu">@ItsCuthulhu</a>
+<br><a href="https://x.com/ItsCuthulhu/status/2135469389960876159">原帖</a> · 2026-12-23
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="farbodfjavan-071273"></a>
+<a href="https://x.com/Farbodfjavan/status/2135266227539071273"><img src="https://pbs.twimg.com/amplify_video_thumb/2135265613312663552/img/JaJypkjeNW-7Lzzu.jpg" width="240" alt="University Beside University"></a><br>
+<b><a href="https://x.com/Farbodfjavan/status/2135266227539071273">University Beside University</a></b><br>
+用 GPT-6.3 Astra 做的对比项目，把一所美国高校与另外 25 所大学比较，梳理了 77 个角色。<br>
+<sub>A comparison of one U.S. campus with 25 other universities, mapping 77 roles, built with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/Farbodfjavan">@Farbodfjavan</a>
+<br><a href="https://x.com/Farbodfjavan/status/2135266227539071273">原帖</a> · 2026-12-22
 </td>
 <td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>

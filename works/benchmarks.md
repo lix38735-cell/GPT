@@ -4,7 +4,7 @@
 
 Evaluations and benchmarks. Scores belong to the publisher, not to this list.
 
-15 works. This page shows 15.
+19 works. This page shows 19.
 
 <table>
 <tr>
@@ -18,6 +18,35 @@ Andon Labs gave GPT-6.3 Astra $5k to build 5 real-world companies; it made no sa
 <br><a href="https://x.com/andonlabs/status/2134336134989992272">Post</a> · 2026-12-19
 </td>
 <td width="33%" valign="top">
+<a id="devdivygoyal-860207"></a>
+<a href="https://x.com/devdivygoyal/status/2135110767766860207"><img src="https://pbs.twimg.com/amplify_video_thumb/2135110481853722625/img/Z4PYU2-gT41XVhjI.jpg" width="240" alt="Opus 5.6 vs Astra across 50 challenges"></a><br>
+<b><a href="https://x.com/devdivygoyal/status/2135110767766860207">Opus 5.6 vs Astra across 50 challenges</a></b><br>
+A video test of Claude Opus 5.6 against GPT-6.3 Astra across 50 real-world challenges in rounds on speed, worlds, games and apps.<br>
+<sub>一段视频测试，让 Claude Opus 5.6 和 GPT-6.3 Astra 在速度、世界、游戏和应用等环节比拼 50 项真实挑战。</sub><br>
+<a href="https://x.com/devdivygoyal">@devdivygoyal</a>
+<br><a href="https://x.com/devdivygoyal/status/2135110767766860207">Post</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="michaelskywal-916089"></a>
+<a href="https://x.com/Michaelskywal/status/2135462477827916089"><img src="https://pbs.twimg.com/amplify_video_thumb/2135462450048716800/img/UBPsiAKfa_pFmTfe.jpg" width="240" alt="One agent vs six on PCB design"></a><br>
+<b><a href="https://x.com/Michaelskywal/status/2135462477827916089">One agent vs six on PCB design</a></b><br>
+A test with GPT-6.3 Astra at high effort comparing one agent and six agents on PCB design, with time and cost.<br>
+<sub>用 GPT-6.3 Astra high 档比较单智能体和六智能体做 PCB 设计，附耗时和费用。</sub><br>
+<a href="https://x.com/Michaelskywal">@Michaelskywal</a>
+<br><a href="https://x.com/Michaelskywal/status/2135462477827916089">Post</a> · 2026-12-23
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="haru_maki_ch-379535"></a>
+<a href="https://x.com/hAru_mAki_ch/status/2135404095192379535"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135403892620042240/pu/img/TN4MLUBoGQi2GHBA.jpg" width="240" alt="A rally car design benchmark"></a><br>
+<b><a href="https://x.com/hAru_mAki_ch/status/2135404095192379535">A rally car design benchmark</a></b><br>
+Opus 5.6, Sonnet 5.6 and another model design a rally car and show it being assembled, run in parallel in M3 Code with SolidCraft CAD.<br>
+<sub>Opus 5.6、Sonnet 5.6 等模型设计拉力赛车并展示组装过程，在 M3 Code 中并行运行，使用 SolidCraft CAD。</sub><br>
+<a href="https://x.com/hAru_mAki_ch">@hAru_mAki_ch</a>
+<br><a href="https://x.com/hAru_mAki_ch/status/2135404095192379535">Post</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
 <a id="anxuanng-072185"></a>
 <a href="https://x.com/anxuanng/status/2134272546556072185"><img src="https://pbs.twimg.com/amplify_video_thumb/2134266136883806208/img/Qx95KsQAPnwJQTPY.jpg" width="240" alt="A brick-knockdown physics benchmark"></a><br>
 <b><a href="https://x.com/anxuanng/status/2134272546556072185">A brick-knockdown physics benchmark</a></b><br>
@@ -27,6 +56,17 @@ A physics benchmark for GPT-6.3 Astra, Claude Opus 5.5 and Gemini 4 Neon: pull o
 <br><a href="https://x.com/anxuanng/status/2134272546556072185">Post</a> · 2026-12-19
 </td>
 <td width="33%" valign="top">
+<a id="majolubas-228030"></a>
+<a href="https://x.com/majolubas/status/2135455607306228030"><img src="https://pbs.twimg.com/media/HaKpjhTWcAE_zI-.jpg" width="240" alt="Cost comparison: Opus 5.6 vs Astra"></a><br>
+<b><a href="https://x.com/majolubas/status/2135455607306228030">Cost comparison: Opus 5.6 vs Astra</a></b><br>
+A cost comparison of Claude Opus 5.6 and GPT-6.3 Astra at the same score of 61, across effort levels.<br>
+<sub>Claude Opus 5.6 和 GPT-6.3 Astra 在相同得分 61 下的费用对比，涵盖不同强度档位。</sub><br>
+<a href="https://x.com/majolubas">@majolubas</a>
+<br><a href="https://x.com/majolubas/status/2135455607306228030">Post</a> · 2026-12-23
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="arena-webdev-6-3"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://x.com/arena/status/2131473765905363080">Arena: first in Code Arena WebDev</a></b><br>
@@ -35,8 +75,6 @@ From people voting between two models’ builds, GPT‑6.3 Astra (Max) ranked fi
 @Arena
 <br><a href="https://x.com/arena/status/2131473765905363080">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="artificial-analysis-6-3"></a>
 <p><em>No still preview</em></p>
@@ -55,6 +93,8 @@ Independent runs: 64 at max effort, one point behind Claude Fable 5.2, about $6.
 @phuryn
 <br><a href="https://github.com/phuryn/bug-hunt-bench">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="clocktower-eval"></a>
 <p><em>No still preview</em></p>
@@ -64,8 +104,6 @@ A social-deduction game eval; GPT‑6.3 Astra tops the table after 226 games pla
 @Dwarkesh Patel
 <br><a href="https://github.com/dwarkeshsp/clocktower">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="coderabbit-code-review-6-3"></a>
 <p><em>No still preview</em></p>
@@ -84,6 +122,8 @@ A review test on 69 known open-source bugs: it caught 65.2% and 72.5% in two run
 @Lech Mazur
 <br><a href="https://github.com/lechmazur/nyt-connections">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lechmazur-writing"></a>
 <p><em>No still preview</em></p>
@@ -93,8 +133,6 @@ Stories must use ten required elements; GPT‑6.3 Astra (high) ranks first.<br>
 @Lech Mazur
 <br><a href="https://github.com/lechmazur/writing">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="nagi-bench"></a>
 <p><em>No still preview</em></p>
@@ -113,6 +151,8 @@ A gallery of three.js “pelican riding a bicycle” scenes from many models, wi
 @niaonao
 <br><a href="https://github.com/niaonao/pelecanus">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="vals-ai-6-3"></a>
 <p><em>No still preview</em></p>
@@ -122,8 +162,6 @@ Vals AI’s own runs: first of 31 models on the Vals Index (71.74%), with weaker
 <a href="https://www.vals.ai">@Vals AI</a>
 <br><a href="https://www.vals.ai/models/openai_gpt-6.3-astra">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="vals-code-migration"></a>
 <p><em>No still preview</em></p>
@@ -142,6 +180,8 @@ On the authors' omni-modal video grounding and understanding benchmark, they say
 <a href="https://x.com/xuyang_liu16">@xuyang_liu16</a>
 <br><a href="https://x.com/xuyang_liu16/status/2134307053619347759">Post</a> · <a href="https://omnicompass.netlify.app">Demo</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hypeorhelp-990866"></a>
 <a href="https://x.com/hypeorhelp/status/2134774793580990866"><img src="https://pbs.twimg.com/amplify_video_thumb/2134774742062153729/img/GV-h4RyEGlV8cd4d.jpg" width="240" alt="Secret Santa as a Terminal-Bench follow-up"></a><br>
@@ -151,5 +191,7 @@ After OpenAI's chart put GPT-6.3 Astra 1.5 points ahead of Claude Opus 5.5 on Te
 <a href="https://x.com/hypeorhelp">@hypeorhelp</a>
 <br><a href="https://x.com/hypeorhelp/status/2134774793580990866">Post</a> · 2026-12-20
 </td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

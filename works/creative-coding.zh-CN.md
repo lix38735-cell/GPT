@@ -4,9 +4,9 @@
 
 创意编程，以及没有更窄分类的代码作品。
 
-共 582 条。本页 120 条。
+共 625 条。本页 120 条。
 
-1 / 5 · [下一页](creative-coding-2.zh-CN.md) · [English](creative-coding.md)
+1 / 6 · [下一页](creative-coding-2.zh-CN.md) · [English](creative-coding.md)
 
 <table>
 <tr>
@@ -1172,4 +1172,4 @@ Arena 账号发布的 43 分钟视频，称该模型已上线，附代码链接�
 </tr>
 </table>
 
-1 / 5 · [下一页](creative-coding-2.zh-CN.md) · [English](creative-coding.md)
+1 / 6 · [下一页](creative-coding-2.zh-CN.md) · [English](creative-coding.md)

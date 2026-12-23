@@ -4,12 +4,31 @@
 
 Entries that include a public prompt. They also stay in their topic category.
 
-245 works. This page shows 5.
+247 works. This page shows 7.
 
 [Previous](prompts-2.md) · 3 / 3 · [简体中文](prompts-3.zh-CN.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="0xnorn-994827"></a>
+<a href="https://x.com/0xNorn/status/2134652124851994827"><img src="https://pbs.twimg.com/amplify_video_thumb/2134651893154471937/img/kdG8ErhiHabzge9j.jpg" width="240" alt="A neon ship in a bottle, Astra and Opus"></a><br>
+<b><a href="https://x.com/0xNorn/status/2134652124851994827">A neon ship in a bottle, Astra and Opus</a></b><br>
+The same prompt asks for a neon ship in a bottle as one WebGL file. The author says GPT-6.3 Astra built it in 10 minutes for $2.75 and Claude Opus 5.5 took 18 minutes and $6.97, w…<br>
+<sub>同一段提示，要求把瓶中霓虹船做成一个 WebGL 文件。作者说 GPT-6.3 Astra 用 10 分钟、2.75 美元做成，Claude Opus 5.5 用 18 分钟、6.97 美元，上面是 Astra。</sub><br>
+<a href="https://x.com/0xNorn">@0xNorn</a>
+<br><a href="https://x.com/0xNorn/status/2134652124851994827">Post</a> · 2026-12-20
+<details><summary>Prompt</summary><p>a neon ship in a bottle, one self-contained WebGL file that opens in Chrome with no server and no internet.</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="benjistacked-519436"></a>
+<a href="https://x.com/benjistacked/status/2134715952969519436"><img src="https://pbs.twimg.com/amplify_video_thumb/2134715884505530368/img/75REEjdRV-MJ2Fmu.jpg" width="240" alt="Three models try to knock down a tower"></a><br>
+<b><a href="https://x.com/benjistacked/status/2134715952969519436">Three models try to knock down a tower</a></b><br>
+One HTML file, no engine and no 3D library: knock down an apartment tower. The author says Gemini 4 Neon left the tower standing, while Claude Opus 5.5 and GPT-6.3 Astra flattened…<br>
+<sub>一个 HTML 文件，不用引擎和三维库，拆掉一座公寓楼。作者说 Gemini 4 Neon 没拆倒，Claude Opus 5.5 和 GPT-6.3 Astra 拆倒了，并列出写页面分别用了 5、6 和 24 分钟。</sub><br>
+<a href="https://x.com/benjistacked">@benjistacked</a>
+<br><a href="https://x.com/benjistacked/status/2134715952969519436">Post</a> · 2026-12-20
+</td>
 <td width="33%" valign="top">
 <a id="master-prompt-cut-complexity"></a>
 <p><em>No still preview</em></p>
@@ -19,6 +38,8 @@ Owen Gretzinger’s pick: a prompt by gabriel1 that has the agent reread every e
 @Owen Gretzinger
 <br><a href="https://x.com/owengretzinger/status/2131496499033022704">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="bigasscelary-117914"></a>
 <a href="https://x.com/bigasscelary/status/2134659423931117914"><img src="https://pbs.twimg.com/amplify_video_thumb/2134656503487590400/img/IN0_QVO_0bhMMrA5.jpg" width="240" alt="Same 15-second ASTRA prompt, two models"></a><br>
@@ -38,8 +59,6 @@ The author asked GPT-6.3 Astra to remake a viral Christmas tree that turns into 
 <br><a href="https://x.com/laoyantongxue/status/2134472502034526396">Post</a> · 2026-12-20
 <details><summary>Prompt</summary><p>做一棵可旋转的点阵圣诞树，点击后让光点排成指向我指定网址的二维码。保留四周空白，提供静态下载。用两种屏幕尺寸扫码核对目标地址。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mylifenthestack-172371"></a>
 <a href="https://x.com/mylifenthestack/status/2134511613248172371"><img src="https://pbs.twimg.com/media/HZ9O_-rWoAAt4fB.png" width="240" alt="Which model made the brass solar system?"></a><br>
@@ -49,6 +68,8 @@ A blind comparison of an animated brass solar system in Blender. The same prompt
 <a href="https://x.com/mylifenthestack">@mylifenthestack</a>
 <br><a href="https://x.com/mylifenthestack/status/2134511613248172371">Post</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="simone_dev_com-610672"></a>
 <a href="https://x.com/Simone_dev_com/status/2134696234866610672"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2134696208480305152/pu/img/P5PrabgkZ2saSW3U.jpg" width="240" alt="Same reference, two browser 3D results"></a><br>
@@ -58,6 +79,7 @@ Same reference and same prompt, two browser 3D results. In one run the author li
 <a href="https://x.com/Simone_dev_com">@Simone_dev_com</a>
 <br><a href="https://x.com/Simone_dev_com/status/2134696234866610672">Post</a> · 2026-12-20
 </td>
+<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

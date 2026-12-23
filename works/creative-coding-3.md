@@ -4,11 +4,69 @@
 
 Creative coding, plus code works that did not fit a narrower shelf.
 
-582 works. This page shows 120.
+625 works. This page shows 120.
 
-[Previous](creative-coding-2.md) · 3 / 5 · [Next](creative-coding-4.md) · [简体中文](creative-coding-3.zh-CN.md)
+[Previous](creative-coding-2.md) · 3 / 6 · [Next](creative-coding-4.md) · [简体中文](creative-coding-3.zh-CN.md)
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a id="givros-554371"></a>
+<a href="https://x.com/givros/status/2131780195845554371"><img src="https://pbs.twimg.com/amplify_video_thumb/2131779827623395329/img/T8-utrsBxHO2JqfN.jpg" width="240" alt="An unnamed build made in under an hour"></a><br>
+<b><a href="https://x.com/givros/status/2131780195845554371">An unnamed build made in under an hour</a></b><br>
+A 60-second video of something the author says the model made in under an hour; the post doesn't say what it is.<br>
+<sub>一段 60 秒的视频，作者说模型不到一小时做出来，帖子没说是什么。</sub><br>
+<a href="https://x.com/givros">@givros</a>
+<br><a href="https://x.com/givros/status/2131780195845554371">Post</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="liuhua-071435"></a>
+<a href="https://x.com/Liuhua/status/2131557015009071435"><img src="https://pbs.twimg.com/amplify_video_thumb/2131555934124253187/img/uHwOj5kCmDKFhkEN.jpg" width="240" alt="A pure-code visual effect on the Max setting"></a><br>
+<b><a href="https://x.com/Liuhua/status/2131557015009071435">A pure-code visual effect on the Max setting</a></b><br>
+A 20-second clip of an effect the author says is pure code; they say the Max setting used 45% of a Plus plan's 5-hour quota.<br>
+<sub>一段 20 秒的效果视频，作者说是纯代码生成；并说 Max 档位用掉了 Plus 五小时额度的 45%。</sub><br>
+<a href="https://x.com/Liuhua">@Liuhua</a>
+<br><a href="https://x.com/Liuhua/status/2131557015009071435">Post</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="givros-249567"></a>
+<a href="https://x.com/givros/status/2132067302124249567"><img src="https://pbs.twimg.com/amplify_video_thumb/2132067045122465792/img/O4_NkQ-5DoZOPygD.jpg" width="240" alt="A one-minute piece from Astra Ultra"></a><br>
+<b><a href="https://x.com/givros/status/2132067302124249567">A one-minute piece from Astra Ultra</a></b><br>
+A one-minute piece made with Astra Ultra; the post doesn't say what it shows.<br>
+<sub>用 Astra Ultra 做的一分钟作品，帖子没说内容。</sub><br>
+<a href="https://x.com/givros">@givros</a>
+<br><a href="https://x.com/givros/status/2132067302124249567">Post</a> · 2026-12-13
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="toshi-nyaruo-ai-814782"></a>
+<a href="https://x.com/Toshi_nyaruo_AI/status/2132054454572814782"><img src="https://pbs.twimg.com/amplify_video_thumb/2132053061078290433/img/Zm8P9gRz-KymFqbm.jpg" width="240" alt="A ship wake simulation with C++, CUDA and Watershed"></a><br>
+<b><a href="https://x.com/Toshi_nyaruo_AI/status/2132054454572814782">A ship wake simulation with C++, CUDA and Watershed</a></b><br>
+A 30-second ocean scene showing a ship's wake, built with C++, CUDA and Watershed after hearing Astra handles wakes well.<br>
+<sub>一段 30 秒的海面场景，展示船行轨迹，用 C++、CUDA 和 Watershed 做成，起因是听说 Astra 擅长表现船迹。</sub><br>
+<a href="https://x.com/Toshi_nyaruo_AI">@Toshi_nyaruo_AI</a>
+<br><a href="https://x.com/Toshi_nyaruo_AI/status/2132054454572814782">Post</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="0xnormal-282099"></a>
+<a href="https://x.com/0xnormal_/status/2131359743134282099"><img src="https://pbs.twimg.com/amplify_video_thumb/2131336490646904832/img/u_owTAJaNDc3GHXW.jpg" width="240" alt="A teaser before the launch"></a><br>
+<b><a href="https://x.com/0xnormal_/status/2131359743134282099">A teaser before the launch</a></b><br>
+An 11-second clip posted before launch with the note that the author can smell the model coming; the post doesn't say what it shows.<br>
+<sub>一段 11 秒的视频，发布前所发，作者说感觉模型快来了；帖子没说内容。</sub><br>
+<a href="https://x.com/0xnormal_">@0xnormal_</a>
+<br><a href="https://x.com/0xnormal_/status/2131359743134282099">Post</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="elizaveta-ai-457058"></a>
+<a href="https://x.com/Elizaveta_ai/status/2131509416885457058"><img src="https://pbs.twimg.com/amplify_video_thumb/2131509291806855168/img/yc8eXGdrRZtou5Zu.jpg" width="240" alt="A shared 34-second clip, no description"></a><br>
+<b><a href="https://x.com/Elizaveta_ai/status/2131509416885457058">A shared 34-second clip, no description</a></b><br>
+A 34-second video by someone else, shared to mark the release; the post doesn't say what it shows.<br>
+<sub>一段别人做的 34 秒视频，借模型发布转发，帖子没说内容。</sub><br>
+<a href="https://x.com/Elizaveta_ai">@Elizaveta_ai</a>
+<br><a href="https://x.com/Elizaveta_ai/status/2131509416885457058">Post</a> · 2026-12-11
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a id="cranefomo-064517"></a>
@@ -941,6 +999,15 @@ A 67-second ink-wash dragon for the Qian hexagram. The author says it was render
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="bornsteinmatt-163279"></a>
+<a href="https://x.com/BornsteinMatt/status/2135157357349163279"><img src="https://pbs.twimg.com/amplify_video_thumb/2135154993665839104/img/M8nf4JEsq584zS7q.jpg" width="240" alt="Self-illustrating books"></a><br>
+<b><a href="https://x.com/BornsteinMatt/status/2135157357349163279">Self-illustrating books</a></b><br>
+An experiment toward self-illustrating books, inspired by The Diamond Age, using GPT-6.3 Astra.<br>
+<sub>受《钻石时代》启发、用 GPT-6.3 Astra 做的“会自己配图的书”实验。</sub><br>
+<a href="https://x.com/BornsteinMatt">@BornsteinMatt</a>
+<br><a href="https://x.com/BornsteinMatt/status/2135157357349163279">Post</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
 <a id="0xprobabillity-597869"></a>
 <a href="https://x.com/0xProbabillity/status/2131530719482597869"><img src="https://pbs.twimg.com/amplify_video_thumb/2131529894983012352/img/EtEQlfsu5pr54gPC.jpg" width="240" alt="A two-hour build made from scratch"></a><br>
 <b><a href="https://x.com/0xProbabillity/status/2131530719482597869">A two-hour build made from scratch</a></b><br>
@@ -958,6 +1025,8 @@ A 44-second scene of a whale moving from warm sunset into a calm starry night ov
 <a href="https://x.com/Densitylucky">@Densitylucky</a>
 <br><a href="https://x.com/Densitylucky/status/2131479428744319343">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="sudiprokaya-433799"></a>
 <a href="https://x.com/sudiprokaya/status/2131476923528433799"><img src="https://pbs.twimg.com/amplify_video_thumb/2131476614710263809/img/Ku4OhkQa4LdS8Z62.jpg" width="240" alt="A 60-second clip, no description"></a><br>
@@ -967,8 +1036,6 @@ A 60-second video made with GPT-6.3 Astra; the post is only a reaction and doesn
 <a href="https://x.com/sudiprokaya">@sudiprokaya</a>
 <br><a href="https://x.com/sudiprokaya/status/2131476923528433799">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="bebuu-ai-686279"></a>
 <a href="https://x.com/bebuu_ai/status/2131742591733686279"><img src="https://pbs.twimg.com/amplify_video_thumb/2131742461727051776/img/zufIJMN_xBUA0HWN.jpg" width="240" alt="A reference image turned into a sketch, barely changed"></a><br>
@@ -987,6 +1054,8 @@ A 10-second piece the author says is a single HTML file of about 22 KB, made wit
 <a href="https://x.com/geeorgey">@geeorgey</a>
 <br><a href="https://x.com/geeorgey/status/2131686871210316086">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hizaniya2023-648264"></a>
 <a href="https://x.com/hizaniya2023/status/2131721650672648264"><img src="https://pbs.twimg.com/amplify_video_thumb/2131721519235727360/img/lFTR2SGOUKb7YH9R.jpg" width="240" alt="An image-generation test for Three Kingdoms heroes"></a><br>
@@ -996,8 +1065,6 @@ A very short clip with Yuan Shu; the author says image quality, speed and cost i
 <a href="https://x.com/hizaniya2023">@hizaniya2023</a>
 <br><a href="https://x.com/hizaniya2023/status/2131721650672648264">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kk6-408482"></a>
 <a href="https://x.com/kk6/status/2131724437414408482"><img src="https://pbs.twimg.com/amplify_video_thumb/2131723496002850816/img/md8YQPYu7boR3EzF.jpg" width="240" alt="A guitar tab and fretboard analysis tool"></a><br>
@@ -1016,6 +1083,8 @@ A 10-second piece made with GPT-6.3 Astra; the post doesn't say what it shows.<b
 <a href="https://x.com/KumaCoolTw">@KumaCoolTw</a>
 <br><a href="https://x.com/KumaCoolTw/status/2131716894747181381">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="laopai1990-539152"></a>
 <a href="https://x.com/laopai1990/status/2131556104899539152"><img src="https://pbs.twimg.com/amplify_video_thumb/2131525413658902528/img/FYOPTmXRqrzBIEg6.jpg" width="240" alt="A mechanical pelican on a bicycle with shadow-play elements"></a><br>
@@ -1025,8 +1094,6 @@ A 25-second pelican-on-a-bicycle clip, a mechanical pelican blended with Chinese
 <a href="https://x.com/laopai1990">@laopai1990</a>
 <br><a href="https://x.com/laopai1990/status/2131556104899539152">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mylesbaim-742515"></a>
 <a href="https://x.com/mylesBaiM/status/2131569737691742515"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510305788481536/img/2Tzx19rYoLCHD5XR.jpg" width="240" alt="A one-minute piece from a bare prompt"></a><br>
@@ -1045,6 +1112,8 @@ A one-minute demo of a request to Astra to explain how hot desking is going so f
 <a href="https://x.com/nhlhomer">@nhlhomer</a>
 <br><a href="https://x.com/nhlhomer/status/2131545652924674109">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="otheomiranda-057561"></a>
 <a href="https://x.com/oTheomiranda/status/2131858065742057561"><img src="https://pbs.twimg.com/amplify_video_thumb/2131857831154372608/img/sfdNu9wwFOoEW-hU.jpg" width="240" alt="A Google motion design piece recreated in C++"></a><br>
@@ -1054,8 +1123,6 @@ The author challenged the model to recreate a Google motion design piece; it is 
 <a href="https://x.com/oTheomiranda">@oTheomiranda</a>
 <br><a href="https://x.com/oTheomiranda/status/2131858065742057561">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="suttonwwwen-849355"></a>
 <a href="https://x.com/suttonwwwen/status/2131831939824849355"><img src="https://pbs.twimg.com/amplify_video_thumb/2131831813051940864/img/8eRrlMvtknyFLsBy.jpg" width="240" alt="A 12-second remake made with Astra"></a><br>
@@ -1074,6 +1141,8 @@ A 31-second clip posted with a prompt for GPT-6.3 Astra; the post doesn't say wh
 <a href="https://x.com/ahmedscen">@ahmedscen</a>
 <br><a href="https://x.com/ahmedscen/status/2132069163799851037">Post</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kodavid-765609"></a>
 <a href="https://x.com/kodavid/status/2131932614835765609"><img src="https://pbs.twimg.com/amplify_video_thumb/2131932380583583744/img/jHse0JG15qLoPsHW.jpg" width="240" alt="A 10-second piece that cost 23 cents"></a><br>
@@ -1083,8 +1152,6 @@ A 10-second piece that the author says cost 23 cents; the post doesn't say what 
 <a href="https://x.com/kodavid">@kodavid</a>
 <br><a href="https://x.com/kodavid/status/2131932614835765609">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="aidreamman-452043"></a>
 <a href="https://x.com/AIDREAMMAN/status/2134573949409452043"><img src="https://pbs.twimg.com/amplify_video_thumb/2134573669922025472/img/pGQV2nf-VCFh0piY.jpg" width="240" alt="Hangzhou, a thousand years of water"></a><br>
@@ -1103,75 +1170,7 @@ A 22-second video that the author says came from a single prompt; the post doesn
 <a href="https://x.com/apunlisted">@apunlisted</a>
 <br><a href="https://x.com/apunlisted/status/2131530215318786233">Post</a> · 2026-12-11
 </td>
-<td width="33%" valign="top">
-<a id="andavip-783389"></a>
-<a href="https://x.com/andavip/status/2131856186416783389"><img src="https://pbs.twimg.com/amplify_video_thumb/2131855312541945856/img/nKgp5jduB1KycJlQ.jpg" width="240" alt="Built from only a page link, at Extra-High effort"></a><br>
-<b><a href="https://x.com/andavip/status/2131856186416783389">Built from only a page link, at Extra-High effort</a></b><br>
-A nearly three-minute result; the author says Astra was given only a page link to work from and ran on the Extra-High effort setting.<br>
-<sub>一段近三分钟的成果；作者说只给了 Astra 一个页面链接，并使用 Extra-High 档位。</sub><br>
-<a href="https://x.com/andavip">@andavip</a>
-<br><a href="https://x.com/andavip/status/2131856186416783389">Post</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="breezeog1-909497"></a>
-<a href="https://x.com/BreezeOg1/status/2131616978745909497"><img src="https://pbs.twimg.com/media/HZUGVvsXgAEu6av.jpg" width="240" alt="Slice Reveal, a knife that cuts a picture like jelly"></a><br>
-<b><a href="https://x.com/BreezeOg1/status/2131616978745909497">Slice Reveal, a knife that cuts a picture like jelly</a></b><br>
-A page where you drop in any picture and a knife cuts it like jelly to reveal it; the author says Astra built it in 2 minutes 4 seconds.<br>
-<sub>一个网页，放入任意图片，刀会像切果冻一样把它切开并露出画面；作者说 Astra 用了 2 分 4 秒做成。</sub><br>
-<a href="https://x.com/BreezeOg1">@BreezeOg1</a>
-<br><a href="https://x.com/BreezeOg1/status/2131616978745909497">Post</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="rainandust-447127"></a>
-<a href="https://x.com/Rainandust/status/2131681668742447127"><img src="https://pbs.twimg.com/amplify_video_thumb/2131680817021886464/img/YllAIY_Ihlb0PTrw.jpg" width="240" alt="A 24-second piece from one sentence"></a><br>
-<b><a href="https://x.com/Rainandust/status/2131681668742447127">A 24-second piece from one sentence</a></b><br>
-A 24-second piece that the author says came from just one sentence; the post doesn't say what it shows.<br>
-<sub>一段 24 秒作品，作者说只用了一句话，帖子没说内容。</sub><br>
-<a href="https://x.com/Rainandust">@Rainandust</a>
-<br><a href="https://x.com/Rainandust/status/2131681668742447127">Post</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="talk2alec-076436"></a>
-<a href="https://x.com/talk2alec/status/2131545945368076436"><img src="https://pbs.twimg.com/amplify_video_thumb/2131545889512497154/img/qo18ML1KiX2RRcu3.jpg" width="240" alt="A 12-second clip made in 9 minutes"></a><br>
-<b><a href="https://x.com/talk2alec/status/2131545945368076436">A 12-second clip made in 9 minutes</a></b><br>
-A 12-second video the author says took 9 minutes; they aimed for the lowest possible bar and were happy with it. The post doesn't say what it shows.<br>
-<sub>一段 12 秒的视频，作者说用了 9 分钟；他本想把要求放到最低，结果很满意。帖子没说内容。</sub><br>
-<a href="https://x.com/talk2alec">@talk2alec</a>
-<br><a href="https://x.com/talk2alec/status/2131545945368076436">Post</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="badcatcoder-208014"></a>
-<a href="https://x.com/BadCatCoder/status/2132076895831208014"><img src="https://pbs.twimg.com/amplify_video_thumb/2132072794183598081/img/LjxmSyTsgw2Q7GdR.jpg" width="240" alt="An unnamed 14-minute build"></a><br>
-<b><a href="https://x.com/BadCatCoder/status/2132076895831208014">An unnamed 14-minute build</a></b><br>
-A 20-second video of a result the author says took 14 minutes and cost $5.45; the post doesn't say what it shows.<br>
-<sub>一段 20 秒的视频，作者说生成用了 14 分钟、花了 5.45 美元，帖子没说内容。</sub><br>
-<a href="https://x.com/BadCatCoder">@BadCatCoder</a>
-<br><a href="https://x.com/BadCatCoder/status/2132076895831208014">Post</a> · 2026-12-13
-</td>
-<td width="33%" valign="top">
-<a id="catboy1006-003838"></a>
-<a href="https://x.com/catboy1006/status/2131947466732003838"><img src="https://pbs.twimg.com/amplify_video_thumb/2131733685900861440/img/nF6I3juA4PCLMDBQ.jpg" width="240" alt="Astra imitating a painter's process in reverse"></a><br>
-<b><a href="https://x.com/catboy1006/status/2131947466732003838">Astra imitating a painter's process in reverse</a></b><br>
-An 80-second video in which Astra imitates a human painter's process working backwards from an AI image; the author added rotate and zoom moves to the prompt.<br>
-<sub>一段 80 秒视频，Astra 从 AI 生成图倒推，模仿画师的作画过程；作者在提示词里加了旋转和缩放动作。</sub><br>
-<a href="https://x.com/catboy1006">@catboy1006</a>
-<br><a href="https://x.com/catboy1006/status/2131947466732003838">Post</a> · 2026-12-13
-</td>
-<td width="33%" valign="top">
-<a id="shotatykr-636413"></a>
-<a href="https://x.com/shotatykr/status/2131972706480636413"><img src="https://pbs.twimg.com/amplify_video_thumb/2131972686532546560/img/3kJcw_RtL7Eot_9k.jpg" width="240" alt="An ink-painting flythrough moved to Shibuya"></a><br>
-<b><a href="https://x.com/shotatykr/status/2131972706480636413">An ink-painting flythrough moved to Shibuya</a></b><br>
-An 8-second piece; the author started from open-source ink-painting flythrough code and asked for Shibuya, and says the model switched to Blender Cycles on its own, with no video…<br>
-<sub>一段 8 秒作品；作者从开源水墨山水飞行代码出发，要求换成涩谷，说模型自己改用 Blender Cycles，没用视频生成 AI。</sub><br>
-<a href="https://x.com/shotatykr">@shotatykr</a>
-<br><a href="https://x.com/shotatykr/status/2131972706480636413">Post</a> · 2026-12-13
-<details><summary>Prompt</summary><p>渋谷で。</p></details>
-</td>
 </tr>
 </table>
 
-[Previous](creative-coding-2.md) · 3 / 5 · [Next](creative-coding-4.md) · [简体中文](creative-coding-3.zh-CN.md)
+[Previous](creative-coding-2.md) · 3 / 6 · [Next](creative-coding-4.md) · [简体中文](creative-coding-3.zh-CN.md)
