@@ -4,7 +4,7 @@
 
 Tutorials, migration notes, and how-to writeups.
 
-25 works. This page shows 25.
+38 works. This page shows 38.
 
 <table>
 <tr>
@@ -47,6 +47,26 @@ An article on building a voice harness with GPT Live 1.2, WebRTC, the Decisions 
 <br><a href="https://x.com/muratcan/status/2134375806256488836">Post</a> · <a href="https://muratcankoylan.com/writing/soundings/">Demo</a> · 2026-12-19
 </td>
 <td width="33%" valign="top">
+<a id="dipper_pol-313745"></a>
+<a href="https://x.com/Dipper_pol/status/2135815926524313745"><img src="https://pbs.twimg.com/amplify_video_thumb/2135812340603916289/img/p8lHkoZr3DQmdHov.jpg" width="240" alt="Full guide: building a 3D studio with Astra + Blender + GPU"></a><br>
+<b><a href="https://x.com/Dipper_pol/status/2135815926524313745">Full guide: building a 3D studio with Astra + Blender + GPU</a></b><br>
+A full guide detailing how to combine GPT-6.3 Astra, Blender, and Higgsfield GPU to render a 20-second 4-world footsteps sequence.<br>
+<sub>完整教程：演示如何结合 GPT-6.3 Astra、Blender 与云端 GPU 渲染跨四个世界的 20 秒脚步动画。</sub><br>
+<a href="https://x.com/Dipper_pol">@Dipper_pol</a>
+<br><a href="https://x.com/Dipper_pol/status/2135815926524313745">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="theozguratillay-364810"></a>
+<a href="https://x.com/theozguratillay/status/2135676797618364810"><img src="https://pbs.twimg.com/media/HaMBYrEXIAE2bOU.jpg" width="240" alt="Game dev workflow with GPT-6.3 Astra, Tripo MCP &amp; free skill"></a><br>
+<b><a href="https://x.com/theozguratillay/status/2135676797618364810">Game dev workflow with GPT-6.3 Astra, Tripo MCP &amp; free skill</a></b><br>
+A tutorial showing how to build 3D games using GPT-6.3 Astra, Tripo MCP, and an open-source GitHub skill.<br>
+<sub>讲解如何结合 GPT-6.3 Astra、Tripo MCP 与免费开源 GitHub Skill 制作 3D 游戏的教程。</sub><br>
+<a href="https://x.com/theozguratillay">@theozguratillay</a>
+<br><a href="https://x.com/theozguratillay/status/2135676797618364810">Post</a> · 2026-12-23
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="gembashift_jp-308679"></a>
 <a href="https://x.com/gembashift_jp/status/2135206695664308679"><img src="https://pbs.twimg.com/media/HaHHLHraUAAjJPA.jpg" width="240" alt="Maebashi Castle rebuilt"></a><br>
 <b><a href="https://x.com/gembashift_jp/status/2135206695664308679">Maebashi Castle rebuilt</a></b><br>
@@ -54,6 +74,15 @@ A write-up of rebuilding the lost Maebashi Castle with GPT-6.3 Astra and Blender
 <sub>用 GPT-6.3 Astra 和 Blender 重建已不存在的前桥城的制作记录：约 7,000 行代码、3 分 40 秒视频，以及可在手机上漫步的游戏。</sub><br>
 <a href="https://x.com/gembashift_jp">@gembashift_jp</a>
 <br><a href="https://x.com/gembashift_jp/status/2135206695664308679">Post</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="neviannn-874725"></a>
+<a href="https://x.com/neviannn/status/2135826445024874725"><img src="https://pbs.twimg.com/media/HaP6xTKXoAAlUAp.jpg" width="240" alt="Building a gravity-breaking Art Deco pool hall in Blender"></a><br>
+<b><a href="https://x.com/neviannn/status/2135826445024874725">Building a gravity-breaking Art Deco pool hall in Blender</a></b><br>
+A walkthrough showing how to build an Art Deco bathhouse pool hall where gravity breaks down using GPT-6.3 Astra and Blender.<br>
+<sub>分享用 GPT-6.3 Astra 搭配 Blender 制作重力失常的装饰艺术风格泳池厅 3D 场景的方法。</sub><br>
+<a href="https://x.com/neviannn">@neviannn</a>
+<br><a href="https://x.com/neviannn/status/2135826445024874725">Post</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
 <a id="merccante-587711"></a>
@@ -111,6 +140,15 @@ The same story and 3D models, given to three AIs. The author says GPT-6.3 Astra 
 <br><a href="https://x.com/0xInsiderf5/status/2134348618077438282">Post</a> · 2026-12-19
 </td>
 <td width="33%" valign="top">
+<a id="bengz168-083952"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/Bengz168/status/2135739704637083952">Splitting GPT-6.3 Astra into a dev team with 7 Codex configs</a></b><br>
+A workflow guide on using Codex and 7 configuration files to split GPT-6.3 Astra into specialized roles instead of single-turn chat.<br>
+<sub>分享通过 Codex 与 7 个配置文件将 GPT-6.3 Astra 拆分为职责明确的自治开发团队的工作流方法。</sub><br>
+<a href="https://x.com/Bengz168">@Bengz168</a>
+<br><a href="https://x.com/Bengz168/status/2135739704637083952">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="animatesyukifan-313474"></a>
 <a href="https://x.com/AnimatesYukiFan/status/2135249369725313474"><img src="https://pbs.twimg.com/amplify_video_thumb/2135249313911709696/img/jRaT_1v1m1EMdzfj.jpg" width="240" alt="Yuki 3D Fan Project process"></a><br>
 <b><a href="https://x.com/AnimatesYukiFan/status/2135249369725313474">Yuki 3D Fan Project process</a></b><br>
@@ -118,6 +156,17 @@ A summary of how the Yuki 3D Fan Project made a semi-deformed 3D model of Yuki w
 <sub>Yuki 3D 同人项目的制作过程总结，介绍如何用 AI 工具制作 Yuki 的半 Q 版三维模型。</sub><br>
 <a href="https://x.com/AnimatesYukiFan">@AnimatesYukiFan</a>
 <br><a href="https://x.com/AnimatesYukiFan/status/2135249369725313474">Post</a> · 2026-12-22
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="helei32-143305"></a>
+<a href="https://x.com/helei32/status/2135723016143143305"><img src="https://pbs.twimg.com/amplify_video_thumb/2135722911034179584/img/LPXRyaH2XK5W60zp.jpg" width="240" alt="Animal motion workflow combining Jimeng and GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/helei32/status/2135723016143143305">Animal motion workflow combining Jimeng and GPT-6.3 Astra</a></b><br>
+A workflow tutorial showing how GPT-6.3 Astra makes an older animal-motion pipeline viable by building on a clean walking cat clip.<br>
+<sub>分享结合即梦生成的猫咪走路动画与 GPT-6.3 Astra 制作流畅动物动作的实操工作流。</sub><br>
+<a href="https://x.com/helei32">@helei32</a>
+<br><a href="https://x.com/helei32/status/2135723016143143305">Post</a> · 2026-12-23
 </td>
 <td width="33%" valign="top">
 <a id="titepommee-359136"></a>
@@ -127,6 +176,15 @@ A tutorial on a soda landing page made with GPT-6.3 Astra: shake the browser win
 <sub>用 GPT-6.3 Astra 做汽水落地页的教程：把浏览器窗口摇三次，罐子就会爆开。</sub><br>
 <a href="https://x.com/titepommee">@titepommee</a>
 <br><a href="https://x.com/titepommee/status/2135027823249359136">Post</a> · 2026-12-21
+</td>
+<td width="33%" valign="top">
+<a id="gennerix-477886"></a>
+<a href="https://x.com/GenneriX/status/2135814111313477886"><img src="https://pbs.twimg.com/amplify_video_thumb/2135812043382915072/img/ZueOpO7kXJw61kgf.jpg" width="240" alt="Swamp scene progression: $0.30 first prompt vs full iteration"></a><br>
+<b><a href="https://x.com/GenneriX/status/2135814111313477886">Swamp scene progression: $0.30 first prompt vs full iteration</a></b><br>
+A before-and-after comparison showing how iterating on a swamp scene in GPT-6.3 Astra upgrades a 2-minute $0.30 draft into a detailed 3D environment.<br>
+<sub>对比 GPT-6.3 Astra 在 2 分钟 $0.30 初版与深度迭代后同一沼泽 3D 场景的巨大画质跃升。</sub><br>
+<a href="https://x.com/GenneriX">@GenneriX</a>
+<br><a href="https://x.com/GenneriX/status/2135814111313477886">Post</a> · 2026-12-24
 </td>
 </tr>
 <tr>
@@ -160,6 +218,24 @@ A how-to for adapting viral TikTok slideshow formats to your own app with GPT-6.
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="lgwny0120-040425"></a>
+<a href="https://x.com/lgwny0120/status/2135596209566040425"><img src="https://pbs.twimg.com/amplify_video_thumb/2135596133867257856/img/mzctKrhTuSfTUtQX.jpg" width="240" alt="Hybrid AI + manual Blender character sculpting guide"></a><br>
+<b><a href="https://x.com/lgwny0120/status/2135596209566040425">Hybrid AI + manual Blender character sculpting guide</a></b><br>
+A tutorial combining GPT-6.3 Astra Blender scripting for rapid character blockout with an eight-chapter manual sculpting workflow.<br>
+<sub>分享先用 GPT-6.3 Astra 写 Blender 脚本快速搭角色骨架、再按八章手工流程精雕脸部的混合建模教程。</sub><br>
+<a href="https://x.com/lgwny0120">@lgwny0120</a>
+<br><a href="https://x.com/lgwny0120/status/2135596209566040425">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="maffartist-381994"></a>
+<a href="https://x.com/maffartist/status/2135784922082381994"><img src="https://pbs.twimg.com/amplify_video_thumb/2135784629755904000/img/3VyiqoisjOC6HhS2.jpg" width="240" alt="Making an AI commercial with GPT-6.3 Astra (breakdown)"></a><br>
+<b><a href="https://x.com/maffartist/status/2135784922082381994">Making an AI commercial with GPT-6.3 Astra (breakdown)</a></b><br>
+A breakdown of making an AI commercial with GPT-6.3 Astra, including solving typography and logo consistency on a runner's shoes.<br>
+<sub>拆解用 GPT-6.3 Astra 制作商业广告片的过程，重点分享如何攻克运动鞋品牌文字一致性难题。</sub><br>
+<a href="https://x.com/maffartist">@maffartist</a>
+<br><a href="https://x.com/maffartist/status/2135784922082381994">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
 <a id="kanta13jp1-918165"></a>
 <a href="https://x.com/kanta13jp1/status/2134368354005918165"><img src="https://pbs.twimg.com/amplify_video_thumb/2134368101844267008/img/2JahsZ3CMJCVjss6.jpg" width="240" alt="A Rattle rendering claim, checked on one PC"></a><br>
 <b><a href="https://x.com/kanta13jp1/status/2134368354005918165">A Rattle rendering claim, checked on one PC</a></b><br>
@@ -168,6 +244,8 @@ The author checked a claim that GPT-6.3 Astra and Anthropic's Rattle made a GPU 
 <a href="https://x.com/kanta13jp1">@kanta13jp1</a>
 <br><a href="https://x.com/kanta13jp1/status/2134368354005918165">Post</a> · <a href="https://github.com/anthropics/rattle">Demo</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="badxstudio-382864"></a>
 <a href="https://x.com/badxstudio/status/2135159667240382864"><img src="https://i.ytimg.com/vi/d69bUha9C_o/hqdefault.jpg" width="240" alt="How three AI videos became a playable horror game"></a><br>
@@ -176,6 +254,15 @@ The author's breakdown of turning three AI-generated videos into a playable horr
 <sub>作者拆解如何用 GPT-6.3 Astra 和虚幻引擎，在 24 小时内把三段 AI 视频做成可玩的恐怖游戏。</sub><br>
 <a href="https://x.com/badxstudio">@badxstudio</a>
 <br><a href="https://x.com/badxstudio/status/2135159667240382864">Post</a> · <a href="https://www.youtube.com/watch?v=d69bUha9C_o">Demo</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="smileofflinehq-908441"></a>
+<a href="https://x.com/SmileOfflineHQ/status/2135810360443908441"><img src="https://pbs.twimg.com/amplify_video_thumb/2135809672451919872/img/o-Ftycco3QQcfGd-.jpg" width="240" alt="Blender animation breakdown: Dullahan head selfie camera"></a><br>
+<b><a href="https://x.com/SmileOfflineHQ/status/2135810360443908441">Blender animation breakdown: Dullahan head selfie camera</a></b><br>
+A Blender animation breakdown showing a Dullahan using his own head as a selfie camera, built with GPT-6.3 Astra.<br>
+<sub>拆解用 GPT-6.3 Astra 配合 Blender 制作“无头骑士拿自己的头当自拍相机”趣味动画的过程。</sub><br>
+<a href="https://x.com/SmileOfflineHQ">@SmileOfflineHQ</a>
+<br><a href="https://x.com/SmileOfflineHQ/status/2135810360443908441">Post</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
 <a id="cpp-3d-styles"></a>
@@ -247,6 +334,15 @@ The author explains the method: one prompt to recreate the building, a second te
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="bai_su19253-636686"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/bai_su19253/status/2135622207208636686">Slimming down prompts for GPT-6.3 Astra</a></b><br>
+A concise summary of OpenAI's prompting guidance for GPT-6.3 Astra, advising users to remove legacy step-by-step rules and state goals plus acceptance criteria.<br>
+<sub>总结 OpenAI 官方 GPT-6.3 Astra 提示词建议：删去冗长旧规则，改用明确目标与验收标准以提速省额度。</sub><br>
+<a href="https://x.com/bai_su19253">@bai_su19253</a>
+<br><a href="https://x.com/bai_su19253/status/2135622207208636686">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="jassimamanullah-692155"></a>
 <a href="https://x.com/jassimamanullah/status/2135416324658692155"><img src="https://pbs.twimg.com/amplify_video_thumb/2135360801322016769/img/qwuMcck5kEIpFArQ.jpg" width="240" alt="An animated story channel workflow"></a><br>
 <b><a href="https://x.com/jassimamanullah/status/2135416324658692155">An animated story channel workflow</a></b><br>
@@ -255,7 +351,35 @@ A workflow for short animated stories made with GPT-6.3 Astra and Blender, aimed
 <a href="https://x.com/jassimamanullah">@jassimamanullah</a>
 <br><a href="https://x.com/jassimamanullah/status/2135416324658692155">Post</a> · 2026-12-23
 </td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top">
+<a id="buildcoherence-402477"></a>
+<a href="https://x.com/BuildCoherence/status/2135849641371402477"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135849545791651841/pu/img/92ke3Ndo0baMlk34.jpg" width="240" alt="Visual explainer on AI reasoning effort levels"></a><br>
+<b><a href="https://x.com/BuildCoherence/status/2135849641371402477">Visual explainer on AI reasoning effort levels</a></b><br>
+A visual explainer illustrating how adjusting reasoning effort levels changes how long an AI model thinks before finishing a task.<br>
+<sub>图文并茂地直观演示调高大模型推理思考档位后，模型思考深度与输出质量的变化机制。</sub><br>
+<a href="https://x.com/BuildCoherence">@BuildCoherence</a>
+<br><a href="https://x.com/BuildCoherence/status/2135849641371402477">Post</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="lukasaidev-116214"></a>
+<a href="https://x.com/lukasaidev/status/2135872414412116214"><img src="https://pbs.twimg.com/media/HaQkgNTXsAIS9Jl.jpg" width="240" alt="Solo 3D WeChat mini-game end-to-end monetization workflow"></a><br>
+<b><a href="https://x.com/lukasaidev/status/2135872414412116214">Solo 3D WeChat mini-game end-to-end monetization workflow</a></b><br>
+An end-to-end workflow breakdown for a solo developer building a monetized 3D WeChat mini-game with GPT-6.3 Astra.<br>
+<sub>拆解个人开发者零工作室用 GPT-6.3 Astra 从创意到上线打造商业化 3D 微信小游戏的完整工作流。</sub><br>
+<a href="https://x.com/lukasaidev">@lukasaidev</a>
+<br><a href="https://x.com/lukasaidev/status/2135872414412116214">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="pakashiro-594358"></a>
+<a href="https://x.com/pakashiro/status/2135792136725594358"><img src="https://pbs.twimg.com/amplify_video_thumb/2135791917380358144/img/GxZXRvqfy0yalBUV.jpg" width="240" alt="Pop song stem separation &amp; Logic Pro MIDI reconstruction"></a><br>
+<b><a href="https://x.com/pakashiro/status/2135792136725594358">Pop song stem separation &amp; Logic Pro MIDI reconstruction</a></b><br>
+A demonstration and explanation of using GPT-6.3 Astra's audio understanding to separate pop song stems, transcribe multi-track MIDI, and rebuild the mix.<br>
+<sub>展示利用 GPT-6.3 Astra 的音频理解能力自动分轨、转录多轨 MIDI 并按原曲方向在 Logic Pro 还原流行歌编曲。</sub><br>
+<a href="https://x.com/pakashiro">@pakashiro</a>
+<br><a href="https://x.com/pakashiro/status/2135792136725594358">Post</a> · 2026-12-24
+</td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

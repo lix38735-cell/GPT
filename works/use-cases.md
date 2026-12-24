@@ -4,7 +4,7 @@
 
 A real task explained or simulated with the model.
 
-59 works. This page shows 59.
+68 works. This page shows 68.
 
 <table>
 <tr>
@@ -56,6 +56,17 @@ A 44-second video in which the model breaks a dance routine into positions and m
 <br><a href="https://x.com/khajochi/status/2131963981061669166">Post</a> · 2026-12-13
 </td>
 <td width="33%" valign="top">
+<a id="mackgrenfell-258087"></a>
+<a href="https://x.com/MackGrenfell/status/2135795049728258087"><img src="https://pbs.twimg.com/amplify_video_thumb/2135795008401788928/img/oITsObqhDGIqKabX.jpg" width="240" alt="Historical analysis of public Berlin Wall photos"></a><br>
+<b><a href="https://x.com/MackGrenfell/status/2135795049728258087">Historical analysis of public Berlin Wall photos</a></b><br>
+A visual research project running publicly available Berlin Wall photographs through GPT-6.3 Astra to surface overlooked details.<br>
+<sub>让 GPT-6.3 Astra 系统分析公开的柏林墙历史照片，发掘以往鲜少被注意到的历史细节。</sub><br>
+<a href="https://x.com/MackGrenfell">@MackGrenfell</a>
+<br><a href="https://x.com/MackGrenfell/status/2135795049728258087">Post</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="zubububu-385295"></a>
 <a href="https://x.com/zubububu/status/2132004146098385295"><img src="https://pbs.twimg.com/amplify_video_thumb/2132004019027759104/img/98V7iOpmcrLscWK-.jpg" width="240" alt="Comparing a score in a video with the actual playing"></a><br>
 <b><a href="https://x.com/zubububu/status/2132004146098385295">Comparing a score in a video with the actual playing</a></b><br>
@@ -65,8 +76,6 @@ An 18-second page the model produced from the request to compare a video's score
 <br><a href="https://x.com/zubububu/status/2132004146098385295">Post</a> · 2026-12-13
 <details><summary>Prompt</summary><p>この動画の譜面と、実際に行っている操作を比較して違いを見れるようにして</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="vincenzolandino-018509"></a>
 <a href="https://x.com/vincenzolandino/status/2131914711684018509"><img src="https://pbs.twimg.com/amplify_video_thumb/2131914625197256704/img/1tl2m62s1RPTJFbr.jpg" width="240" alt="A breakdown of the last two laps at Abu Dhabi 2021"></a><br>
@@ -85,6 +94,8 @@ A 64-second look at a single HTML file the model made when asked for a general e
 <a href="https://x.com/ali_nojoumi">@ali_nojoumi</a>
 <br><a href="https://x.com/ali_nojoumi/status/2131749091768189081">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="ironstevezhou-212689"></a>
 <a href="https://x.com/IronSteveZhou/status/2131879416968212689"><img src="https://pbs.twimg.com/amplify_video_thumb/2131878627176529920/img/jalqxz_9x683z0kI.jpg" width="240" alt="Reconstructing Radiohead's opening 30 seconds in Python"></a><br>
@@ -95,8 +106,6 @@ A 2-minute video explaining how the first 30 seconds of Everything in Its Right 
 <br><a href="https://x.com/IronSteveZhou/status/2131879416968212689">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>Reconstruct the first 30s from Radiohead 'Everything is in its right place' and make a 2-min video explaining in detail what you did.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="av1dlive-043323"></a>
 <a href="https://x.com/Av1dlive/status/2131735149650043323"><img src="https://pbs.twimg.com/amplify_video_thumb/2131735071073927168/img/zTSTAsX_yhfSZYJk.jpg" width="240" alt="An F1 explainer on how Verstappen won in Abu Dhabi"></a><br>
@@ -115,6 +124,8 @@ A 40-second guitar lesson video; the author says they used a quickly rearranged 
 <a href="https://x.com/Numbcoder">@Numbcoder</a>
 <br><a href="https://x.com/Numbcoder/status/2132043007767781648">Post</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="harveenchadha-400528"></a>
 <a href="https://x.com/HarveenChadha/status/2131683015575400528"><img src="https://pbs.twimg.com/amplify_video_thumb/2131677340942098432/img/p-LKMZpQ4y0tLh3R.jpg" width="240" alt="A video on the history and values of the Golden Temple"></a><br>
@@ -124,8 +135,6 @@ A 3.5-minute explainer on the Golden Temple's brief history and values, made fro
 <a href="https://x.com/HarveenChadha">@HarveenChadha</a>
 <br><a href="https://x.com/HarveenChadha/status/2131683015575400528">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="trungtphan-312927"></a>
 <a href="https://x.com/TrungTPhan/status/2131764542120312927"><img src="https://pbs.twimg.com/amplify_video_thumb/2131764494997344256/img/1aG8vjvOhlsjvr9U.jpg" width="240" alt="NBA highlights analyzed with player grades"></a><br>
@@ -135,6 +144,17 @@ A 90-second video analyzing famous NBA highlights and grading players; the autho
 <a href="https://x.com/TrungTPhan">@TrungTPhan</a>
 <br><a href="https://x.com/TrungTPhan/status/2131764542120312927">Post</a> · 2026-12-12
 </td>
+<td width="33%" valign="top">
+<a id="paoloanzn-856514"></a>
+<a href="https://x.com/paoloanzn/status/2135815560604856514"><img src="https://pbs.twimg.com/media/HaPw7lYaIAADKbv.jpg" width="240" alt="Discovering Apple Neural Engine FP32 matmul via patent search"></a><br>
+<b><a href="https://x.com/paoloanzn/status/2135815560604856514">Discovering Apple Neural Engine FP32 matmul via patent search</a></b><br>
+A systems engineering case where GPT-6.3 Astra searched Apple patents to uncover how to run FP32 matrix multiplication on the Apple Neural Engine.<br>
+<sub>在尝试于 Apple Neural Engine 上跑通 FP32 矩阵乘法时，GPT-6.3 Astra 自主查阅苹果专利并找到关键实现方案。</sub><br>
+<a href="https://x.com/paoloanzn">@paoloanzn</a>
+<br><a href="https://x.com/paoloanzn/status/2135815560604856514">Post</a> · 2026-12-24
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="dereknee-661948"></a>
 <a href="https://x.com/DerekNee/status/2131771166012661948"><img src="https://pbs.twimg.com/amplify_video_thumb/2131769786229301248/img/MSDUhsrNaPCrRtlR.jpg" width="240" alt="A technical breakdown of the 1984 ad remake"></a><br>
@@ -153,8 +173,6 @@ An 86-second video in which the model reads all 1,392 DICOM images of the author
 <a href="https://x.com/Legendaryy">@Legendaryy</a>
 <br><a href="https://x.com/Legendaryy/status/2131781399879577610">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="samrags_-857396"></a>
 <a href="https://x.com/samrags_/status/2135035064987857396"><img src="https://pbs.twimg.com/amplify_video_thumb/2134491984135888896/img/CtbtXaeZ0LHgDFXM.jpg" width="240" alt="3D-printed flexures, modeled and tested"></a><br>
@@ -164,6 +182,8 @@ The author modeled a few flexures with GPT-6.3 Astra, ran FEA, printed four vari
 <a href="https://x.com/samrags_">@samrags_</a>
 <br><a href="https://x.com/samrags_/status/2135035064987857396">Post</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="123dghas-545138"></a>
 <a href="https://x.com/123dghas/status/2131748133667545138"><img src="https://pbs.twimg.com/amplify_video_thumb/2131746672686555136/img/07ptkAp1R6l-d8NE.jpg" width="240" alt="A football tactics breakdown of a World Cup clip"></a><br>
@@ -182,8 +202,6 @@ A free head CT simulator made with Astra 6.3, showing a 3D head with skull, brai
 <a href="https://x.com/olachancemd">@olachancemd</a>
 <br><a href="https://x.com/olachancemd/status/2133925500980498634">Post</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xfflock-016234"></a>
 <a href="https://x.com/0xfflock/status/2131511433167016234"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510193544626176/img/TYTcelcQWx6SKkD1.jpg" width="240" alt="A complex idea explained visually, rendered with fframes"></a><br>
@@ -193,6 +211,8 @@ A 36-second video rendered with fframes in which the model visually explains a c
 <a href="https://x.com/0xfflock">@0xfflock</a>
 <br><a href="https://x.com/0xfflock/status/2131511433167016234">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="deryatr-921185"></a>
 <a href="https://x.com/DeryaTR_/status/2131924562853921185"><img src="https://pbs.twimg.com/amplify_video_thumb/2131899840669855744/img/IX0Ny3M09ZpZ_ZC6.jpg" width="240" alt="A Butterfly Atlas, an interactive 3D field guide"></a><br>
@@ -212,8 +232,6 @@ A 4-minute animated video explaining the attention mechanism in LLMs, made from 
 <br><a href="https://x.com/omarsar0/status/2131836634903801925">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>Create me a visual video explainer with insane animations that explains the attention mechanism in LLMs.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="xiaoyuboi-417501"></a>
 <a href="https://x.com/xiaoyuboi/status/2131655290156417501"><img src="https://pbs.twimg.com/amplify_video_thumb/2131655169985376256/img/_vacXBX-Sxd4dPB5.jpg" width="240" alt="Two 3D science videos in half an hour"></a><br>
@@ -223,6 +241,8 @@ Two 3D science explainers made in about half an hour; the author says Astra wrot
 <a href="https://x.com/xiaoyuboi">@xiaoyuboi</a>
 <br><a href="https://x.com/xiaoyuboi/status/2131655290156417501">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="crazykaomei-210886"></a>
 <a href="https://x.com/CrazyKaomei/status/2131632746955210886"><img src="https://pbs.twimg.com/amplify_video_thumb/2131632379336990720/img/BC9nZFrjc_rWqIEJ.jpg" width="240" alt="An explainer video from the explainer-video skill"></a><br>
@@ -241,8 +261,6 @@ A 135-second explainer on a Scriabin etude, made for a self-taught pianist who w
 <a href="https://x.com/rvm0n_">@rvm0n_</a>
 <br><a href="https://x.com/rvm0n_/status/2131728130058645597">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="csaba-kissi-343070"></a>
 <a href="https://x.com/csaba_kissi/status/2131845729417343070"><img src="https://pbs.twimg.com/amplify_video_thumb/2131845624786006016/img/omRKDEH0BpLBP_Lu.jpg" width="240" alt="A narrated explainer made in 10 minutes"></a><br>
@@ -252,6 +270,8 @@ A 42-second explainer; the author says it took 10 minutes including the narratio
 <a href="https://x.com/csaba_kissi">@csaba_kissi</a>
 <br><a href="https://x.com/csaba_kissi/status/2131845729417343070">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="covey_converge-397810"></a>
 <a href="https://x.com/Covey_Converge/status/2132886904576397810"><img src="https://pbs.twimg.com/amplify_video_thumb/2132886814348435456/img/Y5yTbrfBYeO2coAH.jpg" width="240" alt="A history lesson turned into a walkable field trip"></a><br>
@@ -270,8 +290,6 @@ A 48-second explainer on how a four-stroke engine works; the author says it was 
 <a href="https://x.com/csaba_kissi">@csaba_kissi</a>
 <br><a href="https://x.com/csaba_kissi/status/2132127806020546580">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="jwt0625-594851"></a>
 <a href="https://x.com/jwt0625/status/2132035976738594851"><img src="https://pbs.twimg.com/amplify_video_thumb/2132033902424596480/img/noqItqgqmRFqp9ye.jpg" width="240" alt="An explainer on atom probe tomography"></a><br>
@@ -281,6 +299,8 @@ A 100-second video explaining atom probe tomography; the post gives no detail on
 <a href="https://x.com/jwt0625">@jwt0625</a>
 <br><a href="https://x.com/jwt0625/status/2132035976738594851">Post</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="swiat-ai-699692"></a>
 <a href="https://x.com/swiat_ai/status/2132053765712699692"><img src="https://pbs.twimg.com/amplify_video_thumb/2132052848351346689/img/lm7ubgEJAstDONJt.jpg" width="240" alt="An explainer animation"></a><br>
@@ -299,8 +319,6 @@ A test in which GPT 6.3 Astra drove Creo 13 through an MCP connector and designe
 <a href="https://x.com/GoGoFly23">@GoGoFly23</a>
 <br><a href="https://x.com/GoGoFly23/status/2132672010341745005">Post</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="chiragrx07-020110"></a>
 <a href="https://x.com/Chiragrx07/status/2132120221356020110"><img src="https://pbs.twimg.com/amplify_video_thumb/2132119964358443008/img/z5pcInRefwouhrgd.jpg" width="240" alt="A beating heart with four synced heart murmurs"></a><br>
@@ -310,6 +328,8 @@ A beating heart that plays four different heart murmurs, each timed to the cardi
 <a href="https://x.com/Chiragrx07">@Chiragrx07</a>
 <br><a href="https://x.com/Chiragrx07/status/2132120221356020110">Post</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="arin-yumi-329978"></a>
 <a href="https://x.com/Arin_Yumi/status/2131807235844329978"><img src="https://pbs.twimg.com/amplify_video_thumb/2131807111021801472/img/3Y06jd-Z3O9Kjm4M.jpg" width="240" alt="A ten-minute explainer on Japanese politics"></a><br>
@@ -328,8 +348,6 @@ A 46-second science explainer in which every frame is drawn as SVG vector graphi
 <a href="https://x.com/op7418">@op7418</a>
 <br><a href="https://x.com/op7418/status/2131667425284505865">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="alexutopia-815328"></a>
 <a href="https://x.com/alexutopia/status/2131862496021815328"><img src="https://pbs.twimg.com/amplify_video_thumb/2131852312821874688/img/UmeDG_YlJ_DRVMTc.jpg" width="240" alt="An explainer of AI for kids"></a><br>
@@ -339,6 +357,8 @@ A 58-second explainer on AI for kids; the author says the model wrote the script
 <a href="https://x.com/alexutopia">@alexutopia</a>
 <br><a href="https://x.com/alexutopia/status/2131862496021815328">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="daigakuyounoaka-948251"></a>
 <a href="https://x.com/daigakuyounoaka/status/2131787646703948251"><img src="https://pbs.twimg.com/amplify_video_thumb/2131787013456347136/img/wy45z_RQWJMjhtW-.jpg" width="240" alt="An explainer video for the author's own paper"></a><br>
@@ -357,8 +377,6 @@ A 16-second explainer in the Kurzgesagt style. The author says it was one prompt
 <a href="https://x.com/Polpotgaming4">@Polpotgaming4</a>
 <br><a href="https://x.com/Polpotgaming4/status/2132061629538034016">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="christianreber-886382"></a>
 <a href="https://x.com/christianreber/status/2132084080346886382"><img src="https://pbs.twimg.com/amplify_video_thumb/2132083687197933568/img/afzvwPFTqVJWxdsY.jpg" width="240" alt="A coding session with two kids, aged 9 and 11"></a><br>
@@ -368,6 +386,8 @@ A 42-second clip from a GPT-6.3 coding session the author did with his 9- and 11
 <a href="https://x.com/christianreber">@christianreber</a>
 <br><a href="https://x.com/christianreber/status/2132084080346886382">Post</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lanzhiai-277103"></a>
 <a href="https://x.com/LanzhiAI/status/2132019442691277103"><img src="https://pbs.twimg.com/amplify_video_thumb/2132018169074032640/img/sWybh53v6hcB_Rjy.jpg" width="240" alt="An automated bilingual interactive picture book for kids"></a><br>
@@ -386,8 +406,6 @@ An interactive walkthrough of Pentatonix's Hallelujah with pitch markings synced
 <a href="https://x.com/shaunralston">@shaunralston</a>
 <br><a href="https://x.com/shaunralston/status/2131856442512777513">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="maggie_btccc-170859"></a>
 <a href="https://x.com/Maggie_BTCcc/status/2135018948966170859"><img src="https://pbs.twimg.com/amplify_video_thumb/2135018889910386689/img/2cWSILYnpCPi-F6Q.jpg" width="240" alt="Six-island night voyage"></a><br>
@@ -397,6 +415,8 @@ The author gave GPT-6.3 Astra a routing puzzle on a fictional chart: visit six i
 <a href="https://x.com/Maggie_BTCcc">@Maggie_BTCcc</a>
 <br><a href="https://x.com/Maggie_BTCcc/status/2135018948966170859">Post</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="drnassiriafshar-063031"></a>
 <a href="https://x.com/DrNassiriAfshar/status/2131913666778063031"><img src="https://pbs.twimg.com/amplify_video_thumb/2131913654199373824/img/2QtIfnzoV5-WH9Ez.jpg" width="240" alt="A medical animation made purely in code"></a><br>
@@ -415,8 +435,6 @@ A roughly 9-minute documentary the author asked for to explain an astronomy post
 <a href="https://x.com/justin_hart">@justin_hart</a>
 <br><a href="https://x.com/justin_hart/status/2131977249846935698">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="meta8mate-169127"></a>
 <a href="https://x.com/Meta8Mate/status/2131698434189169127"><img src="https://pbs.twimg.com/amplify_video_thumb/2131698402333507584/img/vUdUwF3MhT_ZX22e.jpg" width="240" alt="A short explainer on the quantum threat"></a><br>
@@ -426,6 +444,8 @@ A 59-second explainer video on the quantum threat to security, which the author 
 <a href="https://x.com/Meta8Mate">@Meta8Mate</a>
 <br><a href="https://x.com/Meta8Mate/status/2131698434189169127">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mcharles55230-823117"></a>
 <a href="https://x.com/MCharles55230/status/2135153999745823117"><img src="https://pbs.twimg.com/amplify_video_thumb/2135153179176419328/img/OzuEg4gfnlII3Oq2.jpg" width="240" alt="A breakdown of the Super Heavy booster catch"></a><br>
@@ -443,6 +463,15 @@ A 60-second animated tour from the solar system out to the universe. The author 
 <sub>一段 60 秒的动态演示，从太阳系一路到宇宙。作者说用最低推理档，共 7 分钟，5 小时额度从 99% 降到 91%。</sub><br>
 <a href="https://x.com/nanchang_x">@nanchang_x</a>
 <br><a href="https://x.com/nanchang_x/status/2131582995178164275">Post</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="varshith_code-783088"></a>
+<a href="https://x.com/Varshith_code/status/2135764561101783088"><img src="https://pbs.twimg.com/media/HaPChKoagAASX49.jpg" width="240" alt="Reverse-engineering a Samsung fitness watch to run ChatGPT"></a><br>
+<b><a href="https://x.com/Varshith_code/status/2135764561101783088">Reverse-engineering a Samsung fitness watch to run ChatGPT</a></b><br>
+A hardware hacking project where GPT-6.3 Astra in Codex reverse-engineered a budget Samsung fitness watch's firmware and built a C# ChatGPT API client.<br>
+<sub>用 Codex 中的 GPT-6.3 Astra 逆向分析廉价三星运动手环固件，并用 C# 编写出可运行的 ChatGPT API 客户端。</sub><br>
+<a href="https://x.com/Varshith_code">@Varshith_code</a>
+<br><a href="https://x.com/Varshith_code/status/2135764561101783088">Post</a> · 2026-12-23
 </td>
 </tr>
 <tr>
@@ -524,6 +553,26 @@ Harambot is an open-source 3D-printed robot monkey powered by a Raspberry Pi 3 A
 <br><a href="https://x.com/pierrebarreau05/status/2133629398301503555">Post</a> · 2026-12-17
 </td>
 <td width="33%" valign="top">
+<a id="jtpio-748970"></a>
+<a href="https://x.com/jtpio/status/2135714397200748970"><img src="https://pbs.twimg.com/amplify_video_thumb/2135712815465762816/img/diiJGYFbPxgb68xS.jpg" width="240" alt="50+ JupyterLab documentation screencasts recreated"></a><br>
+<b><a href="https://x.com/jtpio/status/2135714397200748970">50+ JupyterLab documentation screencasts recreated</a></b><br>
+Over 50 screencasts recreated with GPT-6.3 Astra and Opus to replace legacy YouTube videos in the JupyterLab documentation.<br>
+<sub>用 GPT-6.3 Astra 与 Opus 批量重制 50 余段 JupyterLab 官方文档演示视频以替代老旧录屏。</sub><br>
+<a href="https://x.com/jtpio">@jtpio</a>
+<br><a href="https://x.com/jtpio/status/2135714397200748970">Post</a> · 2026-12-23
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="sattoga-711420"></a>
+<a href="https://x.com/sattoga/status/2135693370093711420"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135693195690250240/pu/img/8XP-FM5pSiYHXIl2.jpg" width="240" alt="7 office admin tasks tested with GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/sattoga/status/2135693370093711420">7 office admin tasks tested with GPT-6.3 Astra</a></b><br>
+A hands-on test of GPT-6.3 Astra across seven office tasks including invoice diffing, photo-to-Excel entry, and morning meeting slides.<br>
+<sub>用 GPT-6.3 Astra 实测比对报价单差异、拍照录入 Excel、制作晨会 PPT 等 7 项日常办公事务。</sub><br>
+<a href="https://x.com/sattoga">@sattoga</a>
+<br><a href="https://x.com/sattoga/status/2135693370093711420">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="nolan_thinks-311348"></a>
 <a href="https://x.com/nolan_thinks/status/2135009198891311348"><img src="https://pbs.twimg.com/amplify_video_thumb/2135009040128253952/img/cm3piloPAfWVdEsz.jpg" width="240" alt="A lie detector pointed at Dario Amodei"></a><br>
 <b><a href="https://x.com/nolan_thinks/status/2135009198891311348">A lie detector pointed at Dario Amodei</a></b><br>
@@ -532,8 +581,6 @@ A lie detector built with GPT-6.3 Astra and pointed at Dario Amodei's answer on 
 <a href="https://x.com/nolan_thinks">@nolan_thinks</a>
 <br><a href="https://x.com/nolan_thinks/status/2135009198891311348">Post</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="djriddler-152049"></a>
 <a href="https://x.com/djriddler/status/2135163267505152049"><img src="https://pbs.twimg.com/amplify_video_thumb/2135163143240159232/img/prZ3XnIJneFYL3Yy.jpg" width="240" alt="ChatGPT driving Ableton with a son"></a><br>
@@ -542,6 +589,17 @@ The author and his son used GPT-6.3 Astra through Codex to control Ableton, lift
 <sub>作者和儿子用 Codex 里的 GPT-6.3 Astra 操作 Ableton，把一段 drop 从 −10.1 提到 −7.1 LUFS，并做了宣传视频；他们说曲子仍是自己写的。</sub><br>
 <a href="https://x.com/djriddler">@djriddler</a>
 <br><a href="https://x.com/djriddler/status/2135163267505152049">Post</a> · 2026-12-22
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="andrealvgame-520199"></a>
+<a href="https://x.com/Andrealvgame/status/2135683453362520199"><img src="https://pbs.twimg.com/amplify_video_thumb/2135683216673828864/img/uwszOs7VdzthfLlG.jpg" width="240" alt="Educational explainer video generated from lecture notes"></a><br>
+<b><a href="https://x.com/Andrealvgame/status/2135683453362520199">Educational explainer video generated from lecture notes</a></b><br>
+An educational explainer video generated by GPT-6.3 Astra from two pages of lecture notes and two prompts.<br>
+<sub>将两页讲课笔记与两句提示词交给 GPT-6.3 Astra 生成的科普讲解视频。</sub><br>
+<a href="https://x.com/Andrealvgame">@Andrealvgame</a>
+<br><a href="https://x.com/Andrealvgame/status/2135683453362520199">Post</a> · 2026-12-23
 </td>
 <td width="33%" valign="top">
 <a id="iamjoao117-989559"></a>
@@ -580,6 +638,35 @@ The author uses GPT-6.3 Astra to search publicly available data for unknown aste
 <sub>作者用 GPT-6.3 Astra 在公开数据中寻找未知小行星，目前报告找到四个候选。</sub><br>
 <a href="https://x.com/denniscanter">@denniscanter</a>
 <br><a href="https://x.com/denniscanter/status/2135047764962619728">Post</a> · 2026-12-22
+</td>
+<td width="33%" valign="top">
+<a id="lake0076-417301"></a>
+<a href="https://x.com/lake0076/status/2135724495667417301"><img src="https://pbs.twimg.com/amplify_video_thumb/2135724182189363200/img/nuw_hw9JdYyomj2W.jpg" width="240" alt="300 Classic Stories illustrated memorization videos for kids"></a><br>
+<b><a href="https://x.com/lake0076/status/2135724495667417301">300 Classic Stories illustrated memorization videos for kids</a></b><br>
+Illustrated recitation videos of 300 classic stories created with GPT-6.3 Astra to help children memorize more enjoyably.<br>
+<sub>用 GPT-6.3 Astra 制作的《故事三百首》配画面背诵视频，帮助孩子边看边背。</sub><br>
+<a href="https://x.com/lake0076">@lake0076</a>
+<br><a href="https://x.com/lake0076/status/2135724495667417301">Post</a> · 2026-12-23
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="vkuoo-357821"></a>
+<a href="https://x.com/vkuoo/status/2135717116670357821"><img src="https://pbs.twimg.com/amplify_video_thumb/2135716885643833344/img/Y-A7aZ8v_v2bplqu.jpg" width="240" alt="Interior floor plan to full-home walkthrough video"></a><br>
+<b><a href="https://x.com/vkuoo/status/2135717116670357821">Interior floor plan to full-home walkthrough video</a></b><br>
+A full-home interior walkthrough video generated from a single floor plan using GPT-6.3 Astra.<br>
+<sub>仅凭一张室内户型平面图，用 GPT-6.3 Astra 生成写实全屋漫游视频。</sub><br>
+<a href="https://x.com/vkuoo">@vkuoo</a>
+<br><a href="https://x.com/vkuoo/status/2135717116670357821">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="boss_aiteamlab-635194"></a>
+<a href="https://x.com/boss_aiteamlab/status/2135878541262635194"><img src="https://pbs.twimg.com/media/HaQqNvzWcAAdmeD.jpg" width="240" alt="Launching a web service &amp; analytics dashboard from a phone"></a><br>
+<b><a href="https://x.com/boss_aiteamlab/status/2135878541262635194">Launching a web service &amp; analytics dashboard from a phone</a></b><br>
+A mobile-only workflow using GPT-6.3 Astra to deploy a web service and build its operational analytics dashboard in minutes.<br>
+<sub>演示仅用一台手机指挥 GPT-6.3 Astra 发布线上服务并在约 5 分钟内上线运营分析看板的闭环实践。</sub><br>
+<a href="https://x.com/boss_aiteamlab">@boss_aiteamlab</a>
+<br><a href="https://x.com/boss_aiteamlab/status/2135878541262635194">Post</a> · 2026-12-24
 </td>
 <td width="33%" valign="top"></td>
 </tr>

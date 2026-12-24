@@ -4,7 +4,7 @@
 
 Notes and reporting from other people.
 
-12 works. This page shows 12.
+13 works. This page shows 13.
 
 <table>
 <tr>
@@ -122,5 +122,18 @@ The 11 December 2026 entry for Codex CLI 0.177.3 says GPT-6.3 Astra is the defau
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://learn.chatgpt.com/docs/changelog">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="tinkerersanky-406161"></a>
+<a href="https://x.com/tinkerersanky/status/2135899321279406161"><img src="https://pbs.twimg.com/amplify_video_thumb/2135898817627144192/img/LWMKQKo-jxVuPbh1.jpg" width="240" alt="ChatGPT Sites showcase of 100+ Astra video-understanding demos"></a><br>
+<b><a href="https://x.com/tinkerersanky/status/2135899321279406161">ChatGPT Sites showcase of 100+ Astra video-understanding demos</a></b><br>
+A ChatGPT Sites web directory created by the author compiling 100+ examples of GPT-6.3 Astra's video understanding capabilities.<br>
+<sub>作者在 ChatGPT Sites 上搭建的聚合网站，整理了 100 多个 GPT-6.3 Astra 视频理解优秀案例。</sub><br>
+<a href="https://x.com/tinkerersanky">@tinkerersanky</a>
+<br><a href="https://x.com/tinkerersanky/status/2135899321279406161">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

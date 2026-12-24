@@ -4,7 +4,7 @@
 
 客户端、SDK 和集成。
 
-共 36 条。本页 36 条。
+共 41 条。本页 41 条。
 
 <table>
 <tr>
@@ -163,6 +163,15 @@ GPT-6.3 Astra 把鹈鹕骑自行车做成视频，对比用与不用作者的 na
 <br><a href="https://x.com/saifcodes_exe/status/2135272286639075584">原帖</a> · 2026-12-22
 </td>
 <td width="33%" valign="top">
+<a id="hgg1668-764962"></a>
+<a href="https://x.com/hgg1668/status/2135885162726764962"><img src="https://pbs.twimg.com/media/HaOfLg6bAAAtix2.jpg" width="240" alt="开源纯代码视频提示词技能包 GPT-code-video-skills"></a><br>
+<b><a href="https://x.com/hgg1668/status/2135885162726764962">开源纯代码视频提示词技能包 GPT-code-video-skills</a></b><br>
+作者开源的免费技能包 GPT-code-video-skills，解决纯代码做 2D/3D 视频时不会写提示词与复刻爆款的痛点。<br>
+<sub>A free open-source skill pack (GPT-code-video-skills) designed to help creators prompt GPT-6.3 Astra, Claude, and Gemini for 2D and 3D code-generated videos.</sub><br>
+<a href="https://x.com/hgg1668">@hgg1668</a>
+<br><a href="https://x.com/hgg1668/status/2135885162726764962">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
 <a id="kof97ai-012383"></a>
 <a href="https://x.com/KOF97AI/status/2134664334400012383"><img src="https://pbs.twimg.com/media/HZ_Zt2TboAAOMar.jpg" width="240" alt="给 Astra 打包的十六套 Codex 技能"></a><br>
 <b><a href="https://x.com/KOF97AI/status/2134664334400012383">给 Astra 打包的十六套 Codex 技能</a></b><br>
@@ -170,6 +179,17 @@ GPT-6.3 Astra 把鹈鹕骑自行车做成视频，对比用与不用作者的 na
 <sub>An MIT-licensed kit of 16 Codex skills, a short AGENTS.md and an astra profile for GPT-6.3 Astra. The author says small tasks load no skill, and nine advanced skills load only whe…</sub><br>
 <a href="https://x.com/KOF97AI">@KOF97AI</a>
 <br><a href="https://x.com/KOF97AI/status/2134664334400012383">原帖</a> · 2026-12-20
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="ptewalk-381776"></a>
+<a href="https://x.com/ptewalk/status/2135779960191381776"><img src="https://pbs.twimg.com/amplify_video_thumb/2135779507349184512/img/PKawyZvdzKILIDV5.jpg" width="240" alt="用 ae-mcp 将 GPT-6.3 Astra 直接接入 After Effects 打关键帧"></a><br>
+<b><a href="https://x.com/ptewalk/status/2135779960191381776">用 ae-mcp 将 GPT-6.3 Astra 直接接入 After Effects 打关键帧</a></b><br>
+通过开源 ae-mcp 让 GPT-6.3 Astra 直接理解音视频并在 Adobe After Effects 中生成真实图层与关键帧。<br>
+<sub>A demo giving GPT-6.3 Astra direct access to Adobe After Effects through ae-mcp to generate real layers and keyframes from audio and video.</sub><br>
+<a href="https://x.com/ptewalk">@ptewalk</a>
+<br><a href="https://x.com/ptewalk/status/2135779960191381776">原帖</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
 <a id="codewithoreanu-026130"></a>
@@ -180,8 +200,6 @@ GPT-6.3 Astra 把鹈鹕骑自行车做成视频，对比用与不用作者的 na
 <a href="https://x.com/codewithoreanu">@codewithoreanu</a>
 <br><a href="https://x.com/codewithoreanu/status/2133941003489026130">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="justinyao271828-395350"></a>
 <a href="https://x.com/JustinYao271828/status/2135133645799395350"><img src="https://pbs.twimg.com/amplify_video_thumb/2135004481746264064/img/JRIqGNWuzvQXGbnW.jpg" width="240" alt="Cue Direct：让字幕等笑话说完"></a><br>
@@ -190,6 +208,26 @@ Cue Direct 用 GPT-6.3 Astra 一次完成中文字幕翻译和时间轴；作者
 <sub>Cue Direct translates and times Chinese subtitles in one pass with GPT-6.3 Astra; the author points to 1.54 seconds the tool left blank.</sub><br>
 <a href="https://x.com/JustinYao271828">@JustinYao271828</a>
 <br><a href="https://x.com/JustinYao271828/status/2135133645799395350">原帖</a> · <a href="https://github.com/justinzyc271828-sys/cue-direct">演示</a> · 2026-12-22
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="rohit_115-466437"></a>
+<a href="https://x.com/Rohit_115/status/2135755662743466437"><img src="https://pbs.twimg.com/amplify_video_thumb/2135755432266465280/img/CRikdlibY30grQ5j.jpg" width="240" alt="加载 Cinetic v3 技能前后对比：30 秒虚构相机广告片"></a><br>
+<b><a href="https://x.com/Rohit_115/status/2135755662743466437">加载 Cinetic v3 技能前后对比：30 秒虚构相机广告片</a></b><br>
+对比 GPT-6.3 Astra xhigh 在使用与不使用 Cinetic v3 技能时生成 30 秒虚构无反相机广告片的效果差异。<br>
+<sub>A comparison showing GPT-6.3 Astra xhigh generating a 30-second cinematic mirrorless camera ad with and without the Cinetic v3 skill.</sub><br>
+<a href="https://x.com/Rohit_115">@Rohit_115</a>
+<br><a href="https://x.com/Rohit_115/status/2135755662743466437">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="thepodcastchris-438217"></a>
+<a href="https://x.com/ThePodcastChris/status/2135871116644438217"><img src="https://pbs.twimg.com/amplify_video_thumb/2135871030501707776/img/5BDJLf4Sw0e9iFB0.jpg" width="240" alt="用 Codex 与 GPT-6.3 Astra 自制的视频剪辑软件 AdoVinci"></a><br>
+<b><a href="https://x.com/ThePodcastChris/status/2135871116644438217">用 Codex 与 GPT-6.3 Astra 自制的视频剪辑软件 AdoVinci</a></b><br>
+作者因讨厌剪辑视频，用 ChatGPT、Codex 与 GPT-6.3 Astra 自制了一款视频剪辑软件 AdoVinci。<br>
+<sub>A custom video editor named AdoVinci built by the author using ChatGPT, Codex, and GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/ThePodcastChris">@ThePodcastChris</a>
+<br><a href="https://x.com/ThePodcastChris/status/2135871116644438217">原帖</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
 <a id="armandielaion-840980"></a>
@@ -200,6 +238,17 @@ Apple Vision Pro 应用：走进画出来的世界，用手抓住虚拟摄像机
 <a href="https://x.com/ArmandiElaion">@ArmandiElaion</a>
 <br><a href="https://x.com/ArmandiElaion/status/2134848735842840980">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="tytivity-874734"></a>
+<a href="https://x.com/tytivity/status/2135782492640874734"><img src="https://pbs.twimg.com/amplify_video_thumb/2135637560172904448/img/r47EUvrMEpGG16de.jpg" width="240" alt="用 Astra 与 Opus 打造的 iPhone 远程操控 Mac 编码助手应用"></a><br>
+<b><a href="https://x.com/tytivity/status/2135782492640874734">用 Astra 与 Opus 打造的 iPhone 远程操控 Mac 编码助手应用</a></b><br>
+用 Claude Opus 5.6 与 GPT-6.3 Astra 共同开发的 Flobun 应用，可在 iPhone 上远程监控并操控 Mac 上的 AI 编程会话。<br>
+<sub>A mobile app (Flobun) built with Claude Opus 5.6 and GPT-6.3 Astra that streams a Mac coding session to an iPhone.</sub><br>
+<a href="https://x.com/tytivity">@tytivity</a>
+<br><a href="https://x.com/tytivity/status/2135782492640874734">原帖</a> · <a href="https://flobun.com/">演示</a> · 2026-12-24
+</td>
 <td width="33%" valign="top">
 <a id="a-fable-of-codexes"></a>
 <p><em>无静帧预览</em></p>
@@ -209,8 +258,6 @@ Apple Vision Pro 应用：走进画出来的世界，用手抓住虚拟摄像机
 @jvogan
 <br><a href="https://github.com/jvogan/a-fable-of-codexes">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="antigravity-codex-worker"></a>
 <p><em>无静帧预览</em></p>
@@ -220,6 +267,8 @@ Apple Vision Pro 应用：走进画出来的世界，用手抓住虚拟摄像机
 @lbc9168
 <br><a href="https://github.com/lbc9168/antigravity-codex-worker">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="chatgpt"></a>
 <p><em>无静帧预览</em></p>
@@ -238,8 +287,6 @@ ChatGPT 中的 Codex 产品页。<br>
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://chatgpt.com/codex">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="math-to-manim"></a>
 <p><em>无静帧预览</em></p>
@@ -249,6 +296,8 @@ ChatGPT 中的 Codex 产品页。<br>
 @HarleyCoops
 <br><a href="https://github.com/HarleyCoops/Math-To-Manim">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="openai-codex-cli"></a>
 <p><em>无静帧预览</em></p>
@@ -267,8 +316,6 @@ API 示例使用的官方 Node.js SDK。<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/openai-node">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="openai-python"></a>
 <p><em>无静帧预览</em></p>
@@ -278,6 +325,8 @@ API 示例使用的官方 Python SDK。<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/openai-python">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rezait00-agent-demos"></a>
 <p><em>无静帧预览</em></p>
@@ -296,8 +345,6 @@ API 示例使用的官方 Python SDK。<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/codex/releases/tag/rust-v0.177.3">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="herozazhang-265482"></a>
 <a href="https://x.com/HerozaZhang/status/2133878849872265482"><img src="https://pbs.twimg.com/amplify_video_thumb/2133878657773096960/img/Qbm2t4uBGmKhu2v7.jpg" width="240" alt="用代码演奏乐器的 AI 智能体"></a><br>
@@ -307,6 +354,8 @@ API 示例使用的官方 Python SDK。<br>
 <a href="https://x.com/HerozaZhang">@HerozaZhang</a>
 <br><a href="https://x.com/HerozaZhang/status/2133878849872265482">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="meowtastic77547-280272"></a>
 <a href="https://x.com/Meowtastic77547/status/2133879975820280272"><img src="https://pbs.twimg.com/amplify_video_thumb/2133395305257451520/img/-G-qjXlEri8434Sg.jpg" width="240" alt="Meow-O 桌面猫咪"></a><br>
@@ -325,8 +374,6 @@ Motion Studio 是用 GPT-6.3 Astra 制作的 2D/3D 动效设计应用，可以�
 <a href="https://x.com/oTheomiranda">@oTheomiranda</a>
 <br><a href="https://x.com/oTheomiranda/status/2133992400444076409">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lukemaeda7-732874"></a>
 <a href="https://x.com/lukemaeda7/status/2134955789974732874"><img src="https://pbs.twimg.com/media/HaDZuj4aIAAdf1E.jpg" width="240" alt="24 秒全自动出片流程"></a><br>
@@ -336,6 +383,8 @@ Motion Studio 是用 GPT-6.3 Astra 制作的 2D/3D 动效设计应用，可以�
 <a href="https://x.com/lukemaeda7">@lukemaeda7</a>
 <br><a href="https://x.com/lukemaeda7/status/2134955789974732874">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="cyberj0605-659337"></a>
 <a href="https://x.com/CyberJ0605/status/2135178518564659337"><img src="https://pbs.twimg.com/amplify_video_thumb/2135010450563813377/img/brNiAtO_1wrBzgud.jpg" width="240" alt="「电影感视频提示词工程师」2.0"></a><br>
@@ -354,5 +403,6 @@ Motion Studio 是用 GPT-6.3 Astra 制作的 2D/3D 动效设计应用，可以�
 <a href="https://x.com/mikeyobrienv">@mikeyobrienv</a>
 <br><a href="https://x.com/mikeyobrienv/status/2135102692959596742">原帖</a> · 2026-12-22
 </td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

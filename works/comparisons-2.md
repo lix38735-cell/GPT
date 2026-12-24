@@ -4,12 +4,81 @@
 
 The same task across more than one model.
 
-483 works. This page shows 120.
+603 works. This page shows 120.
 
-[Previous](comparisons.md) · 2 / 5 · [Next](comparisons-3.md) · [简体中文](comparisons-2.zh-CN.md)
+[Previous](comparisons.md) · 2 / 6 · [Next](comparisons-3.md) · [简体中文](comparisons-2.zh-CN.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="positronx-650923"></a>
+<a href="https://x.com/positronx_/status/2129726155628650923"><img src="https://pbs.twimg.com/amplify_video_thumb/2129725841605378048/img/O6rYonVSBEn6ivLc.jpg" width="240" alt="A workspace result set against Claude Fable"></a><br>
+<b><a href="https://x.com/positronx_/status/2129726155628650923">A workspace result set against Claude Fable</a></b><br>
+A 15-second clip the author says shows the model doing a lot with their workspace; the post does not say what was built.<br>
+<sub>一段 15 秒的片段，作者说模型把他的工作区搞得很出色；帖子没说具体做了什么。</sub><br>
+<a href="https://x.com/positronx_">@positronx_</a>
+<br><a href="https://x.com/positronx_/status/2129726155628650923">Post</a> · 2026-12-06
+</td>
+<td width="33%" valign="top">
+<a id="0xmurasame-130051"></a>
+<a href="https://x.com/0xmurasame/status/2131919148603130051"><img src="https://pbs.twimg.com/amplify_video_thumb/2131898665807556608/img/t7MW9JVqo4IlCNrH.jpg" width="240" alt="One prompt across Grok, Astra and Gemini"></a><br>
+<b><a href="https://x.com/0xmurasame/status/2131919148603130051">One prompt across Grok, Astra and Gemini</a></b><br>
+A 14-second same-prompt comparison of Grok 4.7, GPT-6.3 Astra and Gemini 4 Neon, with Claude Fable 5.2 also listed.<br>
+<sub>一段 14 秒的同题对比，包括 Grok 4.7、GPT-6.3 Astra 和 Gemini 4 Neon，Claude Fable 5.2 也在列。</sub><br>
+<a href="https://x.com/0xmurasame">@0xmurasame</a>
+<br><a href="https://x.com/0xmurasame/status/2131919148603130051">Post</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="sergeybunas-464877"></a>
+<a href="https://x.com/sergeybunas/status/2131525423385464877"><img src="https://pbs.twimg.com/amplify_video_thumb/2131524112178900992/img/dUO_tuItwHdSx073.jpg" width="240" alt="GPT-6.3 Astra against Claude Opus 5.5"></a><br>
+<b><a href="https://x.com/sergeybunas/status/2131525423385464877">GPT-6.3 Astra against Claude Opus 5.5</a></b><br>
+An 8-second side-by-side with Claude Opus 5.5; the post doesn't say what the task is.<br>
+<sub>一段 8 秒的与 Claude Opus 5.5 的并排对比；帖子没说任务内容。</sub><br>
+<a href="https://x.com/sergeybunas">@sergeybunas</a>
+<br><a href="https://x.com/sergeybunas/status/2131525423385464877">Post</a> · 2026-12-11
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="jan-volad-564158"></a>
+<a href="https://x.com/jan_volad/status/2131540127071564158"><img src="https://pbs.twimg.com/amplify_video_thumb/2131539849555456000/img/WE2qZwYUnn6ulD4t.jpg" width="240" alt="A haunted vampire cathedral in Minecraft: Astra vs Gemini 4 Neon"></a><br>
+<b><a href="https://x.com/jan_volad/status/2131540127071564158">A haunted vampire cathedral in Minecraft: Astra vs Gemini 4 Neon</a></b><br>
+Both models built a huge haunted vampire cathedral in Minecraft from the same prompt. The author says Astra cost $2.85 and took 12 minutes; Neon cost $2.67 and took 13.<br>
+<sub>两个模型在 Minecraft 里按同一提示词建一座巨大的闹鬼吸血鬼教堂。作者说 Astra 花 2.85 美元、12 分钟，Neon 花 2.67 美元、13 分钟。</sub><br>
+<a href="https://x.com/jan_volad">@jan_volad</a>
+<br><a href="https://x.com/jan_volad/status/2131540127071564158">Post</a> · 2026-12-12
+<details><summary>Prompt</summary><p>Build a huge haunted vampire cathedral</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="369serena-180169"></a>
+<a href="https://x.com/369Serena/status/2131626759481180169"><img src="https://pbs.twimg.com/amplify_video_thumb/2131625669700313088/img/VbUQEmHD8mwrqTxW.jpg" width="240" alt="Matching motion graphics to a voiceover video"></a><br>
+<b><a href="https://x.com/369Serena/status/2131626759481180169">Matching motion graphics to a voiceover video</a></b><br>
+A 16-second comparison with Gemini 4 Neon on choosing motion graphics to fit the tone of a spoken-word video.<br>
+<sub>一段 16 秒的对比，与 Gemini 4 Neon 比较：根据口播视频的内容和情绪匹配合适的动态图形。</sub><br>
+<a href="https://x.com/369Serena">@369Serena</a>
+<br><a href="https://x.com/369Serena/status/2131626759481180169">Post</a> · 2026-12-12
+<details><summary>Prompt</summary><p>根据这段口播视频的表达内容和情绪，帮我匹配合适的 MG 动画</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="super-nius-789752"></a>
+<a href="https://x.com/Super_Nius/status/2131625297623789752"><img src="https://pbs.twimg.com/amplify_video_thumb/2131625223799918592/img/ExD7-5wXUCgXeY8-.jpg" width="240" alt="Astra 6.3 against 6.2 on the same prompt"></a><br>
+<b><a href="https://x.com/Super_Nius/status/2131625297623789752">Astra 6.3 against 6.2 on the same prompt</a></b><br>
+A 3D comparison where the author says 6.3 on Ultra effort ran longer than 6.2 on the same prompt and looked worse, with slower token output.<br>
+<sub>一段 3D 对比，作者说同一提示词、同为 Ultra，6.3 比 6.2 耗时更长，效果不如前代，输出速度也变慢。</sub><br>
+<a href="https://x.com/Super_Nius">@Super_Nius</a>
+<br><a href="https://x.com/Super_Nius/status/2131625297623789752">Post</a> · 2026-12-12
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="x-2129233484325720386"></a>
+<p><em>No still preview</em></p>
+<b><a href="https://x.com/mylesBaiM/status/2129233484325720386">Ship in a bottle — GPT-6.3 Astra vs GPT-6.2 Astra and Fable 5.2</a></b><br>
+The same prompt the author earlier ran on GPT-6.2 Astra and Fable 5.2, a sailing ship and lighthouse island inside a glass bottle, rerun on GPT-6.3 Astra.<br>
+<sub>作者此前用 GPT-6.2 Astra 和 Fable 5.2 跑过的同一段提示词（玻璃瓶里的帆船和灯塔小岛），这次用 GPT-6.3 Astra 重跑对比</sub><br>
+<a href="https://x.com/mylesBaiM">@mylesBaiM</a>
+<br><a href="https://x.com/mylesBaiM/status/2129233484325720386">Post</a>
+</td>
 <td width="33%" valign="top">
 <a id="aurora0x3f-648076"></a>
 <a href="https://x.com/Aurora0x3f/status/2129268725140648076"><img src="https://pbs.twimg.com/amplify_video_thumb/2129268084657758208/img/7V9nQhyLCF9gNTSB.jpg" width="240" alt="Frontend style, 6.3 against 6.2"></a><br>
@@ -28,6 +97,8 @@ A 15-second side-by-side of GPT-6.3 Astra and GPT-6.2 Astra; the post doesn't sa
 <a href="https://x.com/LDT0545">@LDT0545</a>
 <br><a href="https://x.com/LDT0545/status/2131484542577856665">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="remoteugur-772335"></a>
 <a href="https://x.com/remoteugur/status/2131513264068772335"><img src="https://pbs.twimg.com/amplify_video_thumb/2131513155482169344/img/0B5KFkTQjCUeizuv.jpg" width="240" alt="A ship scene from a prompt first given to Gemini 4 Carbon"></a><br>
@@ -37,8 +108,6 @@ The author reran a ship prompt they had earlier given Gemini 4 Carbon; the autho
 <a href="https://x.com/remoteugur">@remoteugur</a>
 <br><a href="https://x.com/remoteugur/status/2131513264068772335">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="halukik-0520-148615"></a>
 <a href="https://x.com/halukik_0520/status/2131628132365148615"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2131628071568707584/pu/img/88kjOorVMEg2HPzs.jpg" width="240" alt="A florist landing page: Astra against Fable 5.2"></a><br>
@@ -57,6 +126,8 @@ The author remade a video explaining to their son how planes fly, earlier made w
 <a href="https://x.com/codezilla_">@codezilla_</a>
 <br><a href="https://x.com/codezilla_/status/2131573945518207399">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="x-2129398917817381027"></a>
 <p><em>No still preview</em></p>
@@ -66,8 +137,6 @@ A demanding prompt to simulate in pure code a satellite being torn apart by a pl
 <a href="https://x.com/VeknQAQ">@VeknQAQ</a>
 <br><a href="https://x.com/VeknQAQ/status/2129398917817381027">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xmfox-504075"></a>
 <a href="https://x.com/0xMfox/status/2133994651065504075"><img src="https://pbs.twimg.com/amplify_video_thumb/2133994575790321664/img/tdoUdPgruEA3p9uq.jpg" width="240" alt="Four AIs run a lemonade stand"></a><br>
@@ -87,6 +156,8 @@ Both got one prompt: a steam train crossing a snowy village on Christmas night, 
 <br><a href="https://x.com/0xRhinoX/status/2131109805443920130">Post</a> · 2026-12-10
 <details><summary>Prompt</summary><p>a steam train through a snowy village on christmas night, ending on the big tree</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="n1njacodex-114372"></a>
 <a href="https://x.com/N1njaCodex/status/2130791988652114372"><img src="https://pbs.twimg.com/amplify_video_thumb/2130791885094494209/img/3loEG3lXeMNuZJK-.jpg" width="240" alt="Casting a bronze knight: Astra against Opus 5.6"></a><br>
@@ -96,8 +167,6 @@ Both models got the same reference and were asked to cast a bronze knight; the a
 <a href="https://x.com/N1njaCodex">@N1njaCodex</a>
 <br><a href="https://x.com/N1njaCodex/status/2130791988652114372">Post</a> · 2026-12-09
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="n1njacodex-984621"></a>
 <a href="https://x.com/N1njaCodex/status/2131469609093984621"><img src="https://pbs.twimg.com/amplify_video_thumb/2131469573023027200/img/M2UpL6Op2vWkUUDU.jpg" width="240" alt="A Christmas cake: Astra against Opus 5.6"></a><br>
@@ -116,6 +185,8 @@ GPT-6.3 Astra and Claude Opus 5.5 each build a first-person planet creation simu
 <a href="https://x.com/Haruk9an">@Haruk9an</a>
 <br><a href="https://x.com/Haruk9an/status/2134072108829302830">Post</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="haleeeemahh-421318"></a>
 <a href="https://x.com/Haleeeemahh/status/2131806180083421318"><img src="https://pbs.twimg.com/amplify_video_thumb/2131805258682642432/img/D5t8YiNPws5mXNN8.jpg" width="240" alt="The same prompt on Astra and Opus 5.5"></a><br>
@@ -125,8 +196,6 @@ A one-minute comparison; the author says Astra took 15 minutes and $2.09 while O
 <a href="https://x.com/Haleeeemahh">@Haleeeemahh</a>
 <br><a href="https://x.com/Haleeeemahh/status/2131806180083421318">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="zh-crypto517-328474"></a>
 <a href="https://x.com/Zh_Crypto517/status/2131642574918328474"><img src="https://pbs.twimg.com/amplify_video_thumb/2131642037485424640/img/9oP3mEMd6LKGiBLJ.jpg" width="240" alt="Motion graphics reel: Astra against two rivals"></a><br>
@@ -146,6 +215,8 @@ Same model and task, a formula-style car racing on a countryside circuit: GPT-6.
 <a href="https://x.com/pr0mptcat">@pr0mptcat</a>
 <br><a href="https://x.com/pr0mptcat/status/2130054677752385612">Post</a> · 2026-12-07
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="pr0mptcat-505163"></a>
 <a href="https://x.com/pr0mptcat/status/2132058194914505163"><img src="https://pbs.twimg.com/amplify_video_thumb/2132052102255874048/img/nel59aBGBfM4rfl_.jpg" width="240" alt="Astra against Opus 5.6 at High"></a><br>
@@ -155,8 +226,6 @@ A 25-second comparison; the author lists Astra at $3.12 and 25 minutes against O
 <a href="https://x.com/pr0mptcat">@pr0mptcat</a>
 <br><a href="https://x.com/pr0mptcat/status/2132058194914505163">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="danielzambrini-198992"></a>
 <a href="https://x.com/DanielZambrini/status/2135427396690198992"><img src="https://pbs.twimg.com/amplify_video_thumb/2135381578817634304/img/2qGbk2lW6nOfvtBx.jpg" width="240" alt="Through a hummingbird's eyes: Astra vs Opus 5.6"></a><br>
@@ -175,6 +244,8 @@ Same task, an orbital space station above Earth, GPT-6.3 Astra on top and Fable 
 <a href="https://x.com/j4kcdq">@j4kcdq</a>
 <br><a href="https://x.com/j4kcdq/status/2129459543914791073">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="noclipepe-423434"></a>
 <p><em>No still preview</em></p>
@@ -184,8 +255,6 @@ A spider knitting itself a Christmas sweater with eight sleeves; Fable 5.2 took 
 <a href="https://x.com/noclipepe">@noclipepe</a>
 <br><a href="https://x.com/noclipepe/status/2130623130024423434">Post</a> · 2026-12-09
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="n1njacodex-890827"></a>
 <a href="https://x.com/N1njaCodex/status/2130975859112890827"><img src="https://pbs.twimg.com/amplify_video_thumb/2130975799159193600/img/JwW2KKdPhQWLf3sO.jpg" width="240" alt="GPT-6.3 Astra against Opus 5.6"></a><br>
@@ -204,6 +273,8 @@ The author saves the last piece made with Astra 6.2, a city scene, to compare la
 <a href="https://x.com/YxzRainy">@YxzRainy</a>
 <br><a href="https://x.com/YxzRainy/status/2131052828454236551">Post</a> · 2026-12-10
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="iskunzhenbai-927983"></a>
 <a href="https://x.com/iskunzhenbai/status/2131598830126927983"><img src="https://pbs.twimg.com/amplify_video_thumb/2131598574979047424/img/Q295ya-O18hMq9Fw.jpg" width="240" alt="2D animation: GPT-6.3 Astra vs Gemini Neon"></a><br>
@@ -213,8 +284,6 @@ A 2D animation coded from one prompt with no reference, set against Gemini Neon'
 <a href="https://x.com/iskunzhenbai">@iskunzhenbai</a>
 <br><a href="https://x.com/iskunzhenbai/status/2131598830126927983">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ivanfioravanti-771921"></a>
 <a href="https://x.com/ivanfioravanti/status/2131813836776771921"><img src="https://pbs.twimg.com/amplify_video_thumb/2131791409048887296/img/eWMKJBsDtlTY0lxM.jpg" width="240" alt="The 8-world voxel benchmark: Astra against Gemini 4 Neon"></a><br>
@@ -233,6 +302,8 @@ A comparison of Opus 5.6 and GPT-6.3 Astra using the author's own slide-making s
 <a href="https://x.com/yamachan_ai_log">@yamachan_ai_log</a>
 <br><a href="https://x.com/yamachan_ai_log/status/2135357923656360216">Post</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="zenverityai-061619"></a>
 <a href="https://x.com/Zenverityai/status/2135198127460061619"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135198045050429442/pu/img/0RTJPKAbCPYVp4nM.jpg" width="240" alt="Birth of Our Sun: Opus 5.6 vs Astra"></a><br>
@@ -242,8 +313,6 @@ Claude Opus 5.6 and GPT-6.3 Astra each build a 2-minute 3D film of the birth of 
 <a href="https://x.com/Zenverityai">@Zenverityai</a>
 <br><a href="https://x.com/Zenverityai/status/2135198127460061619">Post</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0chob-101932"></a>
 <p><em>No still preview</em></p>
@@ -262,6 +331,8 @@ From one image the model sculpted, modeled and airbrushed a figure that winks at
 <a href="https://x.com/0xOrionVega">@0xOrionVega</a>
 <br><a href="https://x.com/0xOrionVega/status/2129521973642580065">Post</a> · 2026-12-06
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="alicankiraz0-842845"></a>
 <a href="https://x.com/AlicanKiraz0/status/2131721344521842845"><img src="https://pbs.twimg.com/amplify_video_thumb/2131719706251833344/img/nrwghtxJ0qqwwZRf.jpg" width="240" alt="A self-running factory in one HTML file, four models"></a><br>
@@ -271,8 +342,6 @@ Fable 5.2, Astra, GLM 5.4 and Gemini 4 Neon each built a self-running factory in
 <a href="https://x.com/AlicanKiraz0">@AlicanKiraz0</a>
 <br><a href="https://x.com/AlicanKiraz0/status/2131721344521842845">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="aonami73-144292"></a>
 <a href="https://x.com/aonami73_/status/2131635692749144292"><img src="https://pbs.twimg.com/media/HZUXUBzacAAcmZ-.jpg" width="240" alt="Same footage as Opus 5.5: a bridge car and a clock"></a><br>
@@ -291,6 +360,8 @@ A 27-second comparison; the author lists Astra at $7.82 and 14 minutes against O
 <a href="https://x.com/pr0mptcat">@pr0mptcat</a>
 <br><a href="https://x.com/pr0mptcat/status/2131694473990344740">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="macarray-322614"></a>
 <a href="https://x.com/MacArray/status/2134856229499322614"><img src="https://pbs.twimg.com/amplify_video_thumb/2134856143306412033/img/P4_fgF7eIkWw7GH_.jpg" width="240" alt="Dongfeng locomotives, Blender against Sculta"></a><br>
@@ -300,8 +371,15 @@ The author used GPT-6.3 Astra to rebuild Dongfeng 4B and 4C locomotives in Blend
 <a href="https://x.com/MacArray">@MacArray</a>
 <br><a href="https://x.com/MacArray/status/2134856229499322614">Post</a> · 2026-12-21
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="sammmaing-529954"></a>
+<a href="https://x.com/SammmAing/status/2135560835980529954"><img src="https://pbs.twimg.com/amplify_video_thumb/2135558969565347840/img/EFMqkXFgc0_fpPwD.jpg" width="240" alt="Infinite downhill 3D scene breakdown: Opus 5.6 vs Astra"></a><br>
+<b><a href="https://x.com/SammmAing/status/2135560835980529954">Infinite downhill 3D scene breakdown: Opus 5.6 vs Astra</a></b><br>
+A 14-minute side-by-side breakdown comparing Claude Opus 5.6 and GPT-6.3 Astra building an infinite downhill 3D scene.<br>
+<sub>一段 14 分钟的深度拆解视频，对比 Claude Opus 5.6 与 GPT-6.3 Astra 打造无限下坡 3D 场景的效果。</sub><br>
+<a href="https://x.com/SammmAing">@SammmAing</a>
+<br><a href="https://x.com/SammmAing/status/2135560835980529954">Post</a> · 2026-12-23
+</td>
 <td width="33%" valign="top">
 <a id="0xrhinox-300578"></a>
 <p><em>No still preview</em></p>
@@ -311,6 +389,8 @@ GPT-6.3 Astra built the Hanging Gardens with brick terraces, blue lions, waterfa
 <a href="https://x.com/0xRhinoX">@0xRhinoX</a>
 <br><a href="https://x.com/0xRhinoX/status/2130243180549300578">Post</a> · 2026-12-08
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xrhinox-310755"></a>
 <a href="https://x.com/0xRhinoX/status/2130984564638310755"><img src="https://pbs.twimg.com/amplify_video_thumb/2130982909477601280/img/J607eW-nzlDfFpon.jpg" width="240" alt="A snow globe from one photo, against Opus 5.6"></a><br>
@@ -330,8 +410,6 @@ Same prompt for both: the author lists Astra at 24 minutes and $5.67, MiniMax M4
 <a href="https://x.com/IryhaCodex">@IryhaCodex</a>
 <br><a href="https://x.com/IryhaCodex/status/2131142618591777056">Post</a> · 2026-12-10
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rezait00-729418"></a>
 <a href="https://x.com/RezAIT00/status/2131481465074729418"><img src="https://pbs.twimg.com/amplify_video_thumb/2131480147605794817/img/hzHpIiKYONfg_7IS.jpg" width="240" alt="A side-by-side with Claude Sonnet 5.6"></a><br>
@@ -341,6 +419,8 @@ A 50-second comparison of GPT-6.3 Astra and Claude Sonnet 5.6; the author says t
 <a href="https://x.com/RezAIT00">@RezAIT00</a>
 <br><a href="https://x.com/RezAIT00/status/2131481465074729418">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xrhinox-956676"></a>
 <p><em>No still preview</em></p>
@@ -359,8 +439,6 @@ The author says MiniMax M4 fell short after seven or eight prompt rounds, with a
 <a href="https://x.com/YxzRainy">@YxzRainy</a>
 <br><a href="https://x.com/YxzRainy/status/2130328926413345196">Post</a> · 2026-12-08
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="databricks-590013"></a>
 <a href="https://x.com/databricks/status/2131476511865590013"><img src="https://pbs.twimg.com/media/HZSGl55XIAAxK99.jpg" width="240" alt="GPT-6.3 Astra now available on Databricks"></a><br>
@@ -370,6 +448,8 @@ A 7-second clip announcing that Databricks customers can use the model starting 
 <a href="https://x.com/databricks">@databricks</a>
 <br><a href="https://x.com/databricks/status/2131476511865590013">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="shmopixbzn-748721"></a>
 <p><em>No still preview</em></p>
@@ -388,8 +468,6 @@ Same red-haired heroine: GPT-6.3 Astra modeled a raised-eyebrow face, copper-red
 <a href="https://x.com/0xOrionVega">@0xOrionVega</a>
 <br><a href="https://x.com/0xOrionVega/status/2130031460044165227">Post</a> · 2026-12-07
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="deepstarts-766919"></a>
 <a href="https://x.com/DeepStarts/status/2131726997147766919"><img src="https://pbs.twimg.com/amplify_video_thumb/2131726969691938816/img/2vQzXhiJxtPIq3nU.jpg" width="240" alt="A cat built in 3D from one photo, against Opus 5.6"></a><br>
@@ -399,6 +477,8 @@ Both models got one photo of a real cat and were told to build it in 3D; the aut
 <a href="https://x.com/DeepStarts">@DeepStarts</a>
 <br><a href="https://x.com/DeepStarts/status/2131726997147766919">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="envoldev-095761"></a>
 <a href="https://x.com/EnvolDev/status/2131806286199095761"><img src="https://pbs.twimg.com/amplify_video_thumb/2131784281328693248/img/-V8iX6HdOvxPodLZ.jpg" width="240" alt="Space Train prompt across four models"></a><br>
@@ -417,8 +497,6 @@ A 47-second test of 8 tasks across 3D and game development in Unity, comparing v
 <a href="https://x.com/Stefan_3D_AI">@Stefan_3D_AI</a>
 <br><a href="https://x.com/Stefan_3D_AI/status/2132110868087480529">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0xrhinox-030669"></a>
 <p><em>No still preview</em></p>
@@ -428,6 +506,8 @@ From the same reference, both models turned, carved, painted and lit a carousel 
 <a href="https://x.com/0xRhinoX">@0xRhinoX</a>
 <br><a href="https://x.com/0xRhinoX/status/2129908523702030669">Post</a> · 2026-12-07
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="finiyang-053314"></a>
 <a href="https://x.com/FiniYang/status/2130884047325053314"><img src="https://pbs.twimg.com/amplify_video_thumb/2130882651854905344/img/UwFz-In6BzdobFO2.jpg" width="240" alt="A 729,000-face model in 551 KB, against Neon"></a><br>
@@ -436,6 +516,15 @@ A comparison with Gemini 4 Neon run on max; the author says the model produced a
 <sub>与 Gemini 4 Neon 的对比，Astra 用 max 档位；作者说模型生成了一个 551 KB、72.9 万面的文件。</sub><br>
 <a href="https://x.com/FiniYang">@FiniYang</a>
 <br><a href="https://x.com/FiniYang/status/2130884047325053314">Post</a> · 2026-12-10
+</td>
+<td width="33%" valign="top">
+<a id="vib3coded-940660"></a>
+<a href="https://x.com/vib3coded/status/2135781143391940660"><img src="https://pbs.twimg.com/amplify_video_thumb/2135780857684054016/img/7z0NNPGHPLQVwjcj.jpg" width="240" alt="Voxel oil rig in a glass bottle: Kimi K3.2 Flash vs Astra"></a><br>
+<b><a href="https://x.com/vib3coded/status/2135781143391940660">Voxel oil rig in a glass bottle: Kimi K3.2 Flash vs Astra</a></b><br>
+A same-prompt comparison of Kimi K3.2 Flash (26 min, $0.94) and GPT-6.3 Astra (15 min, $4.11) building a voxel oil rig inside a glass bottle.<br>
+<sub>用同一提示词对比 Kimi K3.2 Flash（26 分钟/$0.94）与 GPT-6.3 Astra（15 分钟/$4.11）制作玻璃瓶体素钻井平台。</sub><br>
+<a href="https://x.com/vib3coded">@vib3coded</a>
+<br><a href="https://x.com/vib3coded/status/2135781143391940660">Post</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
 <a id="noclipepe-758528"></a>
@@ -711,6 +800,15 @@ GPT-6.3 Astra and Claude Fable 5.2, both at Max, each draw a detailed animated S
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="k_ritij24-357623"></a>
+<a href="https://x.com/k_ritij24/status/2135634191828357623"><img src="https://pbs.twimg.com/amplify_video_thumb/2135634065529475072/img/SRQTssNCEdIhaU_E.jpg" width="240" alt="Realism showdown: Opus 5.6 vs GPT-6.3 Astra vs Gemini Neon"></a><br>
+<b><a href="https://x.com/k_ritij24/status/2135634191828357623">Realism showdown: Opus 5.6 vs GPT-6.3 Astra vs Gemini Neon</a></b><br>
+A three-way visual realism comparison between Claude Opus 5.6, GPT-6.3 Astra, and Gemini Neon.<br>
+<sub>对比 Claude Opus 5.6、GPT-6.3 Astra 与 Gemini Neon 的画面写实度。</sub><br>
+<a href="https://x.com/k_ritij24">@k_ritij24</a>
+<br><a href="https://x.com/k_ritij24/status/2135634191828357623">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="0chob-774155"></a>
 <a href="https://x.com/0chob/status/2131510805732774155"><img src="https://pbs.twimg.com/amplify_video_thumb/2131510481441484800/img/mkTdGBazhXGKAPFg.jpg" width="240" alt="Snowy viaduct and steam train: Astra vs Fable 5.2"></a><br>
 <b><a href="https://x.com/0chob/status/2131510805732774155">Snowy viaduct and steam train: Astra vs Fable 5.2</a></b><br>
@@ -729,6 +827,8 @@ A 50-second comparison with Claude Opus 5.6; the author says it ran on high effo
 <a href="https://x.com/AIMind_Ai">@AIMind_Ai</a>
 <br><a href="https://x.com/AIMind_Ai/status/2131369549928767883">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="madvortex-881457"></a>
 <a href="https://x.com/madvortex_/status/2131638176376881457"><img src="https://pbs.twimg.com/amplify_video_thumb/2131630031139143680/img/uyryG-84ilWBtpuD.jpg" width="240" alt="Video editing tested in two creative tools"></a><br>
@@ -738,8 +838,6 @@ A 24-second test of the model's video editing in two creative harnesses, using t
 <a href="https://x.com/madvortex_">@madvortex_</a>
 <br><a href="https://x.com/madvortex_/status/2131638176376881457">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="marcthecreatorr-852809"></a>
 <a href="https://x.com/marcthecreatorr/status/2135363698545852809"><img src="https://pbs.twimg.com/amplify_video_thumb/2135363239345004544/img/QSJzL0jwa_8IKtHF.jpg" width="240" alt="Pelican SVG test: Sonnet 5.6 vs Astra"></a><br>
@@ -749,6 +847,17 @@ Sonnet 5.6 and GPT-6.3 Astra each make a detailed animated SVG of a pelican ridi
 <a href="https://x.com/marcthecreatorr">@marcthecreatorr</a>
 <br><a href="https://x.com/marcthecreatorr/status/2135363698545852809">Post</a> · 2026-12-22
 </td>
+<td width="33%" valign="top">
+<a id="octoberry-890817"></a>
+<a href="https://x.com/Octoberry/status/2135808779140890817"><img src="https://pbs.twimg.com/amplify_video_thumb/2135808177631281152/img/QydPhEqOYjnd6jVr.jpg" width="240" alt="One-shot website design: Astra vs Gemini Neon vs Opus 5.6"></a><br>
+<b><a href="https://x.com/Octoberry/status/2135808779140890817">One-shot website design: Astra vs Gemini Neon vs Opus 5.6</a></b><br>
+A one-shot website design comparison giving GPT-6.3 Astra, Gemini Neon, and Claude Opus 5.6 the same prompt from scratch.<br>
+<sub>用同一提示词对比 GPT-6.3 Astra、Gemini Neon 与 Claude Opus 5.6 一次从零设计完整网站的效果。</sub><br>
+<a href="https://x.com/Octoberry">@Octoberry</a>
+<br><a href="https://x.com/Octoberry/status/2135808779140890817">Post</a> · 2026-12-24
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="n1njacodex-548496"></a>
 <p><em>No still preview</em></p>
@@ -767,8 +876,6 @@ One prompt given to Astra, Gemini 4 Neon, Claude Fable 5.2 and MiniMax M4; the a
 <a href="https://x.com/0xmurasame">@0xmurasame</a>
 <br><a href="https://x.com/0xmurasame/status/2131557044360470819">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="wono-strategy-990592"></a>
 <a href="https://x.com/wono_strategy/status/2131782111006990592"><img src="https://pbs.twimg.com/amplify_video_thumb/2131781892256997376/img/SEiKCoKVzEWxtd6s.jpg" width="240" alt="A click-prediction race against other frontier models"></a><br>
@@ -778,6 +885,8 @@ A 27-second clip of GPT-6.3 racing other frontier models at predicting what huma
 <a href="https://x.com/wono_strategy">@wono_strategy</a>
 <br><a href="https://x.com/wono_strategy/status/2131782111006990592">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="n1njacodex-658439"></a>
 <p><em>No still preview</em></p>
@@ -797,8 +906,6 @@ A 20-second comparison on one Three.js WebGPU prompt for a rainy-dusk drawbridge
 <br><a href="https://x.com/teddyaisi/status/2131618478054662339">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>Build a procedural Three.js WebGPU drawbridge in the rain at dusk, with exposed gears and a counterweight lifting the steel span</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0hearl-420382"></a>
 <a href="https://x.com/0hearl/status/2131652984551420382"><img src="https://pbs.twimg.com/amplify_video_thumb/2131652536985690112/img/5E1Zn2q6SoN-HclG.jpg" width="240" alt="GPT-6.3 Astra vs Fable 5.2 on the same prompt"></a><br>
@@ -808,6 +915,8 @@ A 62-second side-by-side of what GPT-6.3 Astra and Claude Fable 5.2 produced fro
 <a href="https://x.com/0hearl">@0hearl</a>
 <br><a href="https://x.com/0hearl/status/2131652984551420382">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="manxlab-636137"></a>
 <a href="https://x.com/manxlab/status/2131890984325636137"><img src="https://pbs.twimg.com/amplify_video_thumb/2131890434733469696/img/qF8d74WEAjEW4uAE.jpg" width="240" alt="Mechanical details, Astra against Fable 5.2"></a><br>
@@ -826,8 +935,6 @@ A 62-second comparison on the same pirate boat prompt; the author says Astra too
 <a href="https://x.com/JamesMalsawm">@JamesMalsawm</a>
 <br><a href="https://x.com/JamesMalsawm/status/2131939667079532795">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="heriveryy-248199"></a>
 <a href="https://x.com/heRiverYY/status/2129584147786248199"><img src="https://pbs.twimg.com/amplify_video_thumb/2129572631662002176/img/N0H-HGg8q0A501nb.jpg" width="240" alt="Weathering With You rooftop scene via MiniMax M4"></a><br>
@@ -837,6 +944,8 @@ The author recreated the rooftop scene from Weathering With You with MiniMax M4 
 <a href="https://x.com/heRiverYY">@heRiverYY</a>
 <br><a href="https://x.com/heRiverYY/status/2129584147786248199">Post</a> · 2026-12-06
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="aimind-ai-662646"></a>
 <a href="https://x.com/AIMind_Ai/status/2131006910203662646"><img src="https://pbs.twimg.com/amplify_video_thumb/2131006429137928192/img/UwmHR8LZYrnYZ43a.jpg" width="240" alt="A Krampus figurine sculpted in Blender, two models"></a><br>
@@ -855,8 +964,6 @@ A 20-second comparison; the author says Astra at Max took 35 minutes against 146
 <a href="https://x.com/aura_uniiiii">@aura_uniiiii</a>
 <br><a href="https://x.com/aura_uniiiii/status/2132008562142728257">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="painn_x-453106"></a>
 <a href="https://x.com/painn_x/status/2135298681532453106"><img src="https://pbs.twimg.com/amplify_video_thumb/2135296463890477056/img/a9qiwbbHZxplsZJQ.jpg" width="240" alt="One HTML file in 45 seconds"></a><br>
@@ -866,6 +973,8 @@ Claude Opus 5.6 and GPT-6.3 Astra get the same prompt to build in 45 seconds, in
 <a href="https://x.com/painn_x">@painn_x</a>
 <br><a href="https://x.com/painn_x/status/2135298681532453106">Post</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xorionvega-407602"></a>
 <p><em>No still preview</em></p>
@@ -884,8 +993,6 @@ Same sword-in-the-stone prompt: GPT-6.3 Astra cracks the rock open with gold lig
 <a href="https://x.com/0xRhinoX">@0xRhinoX</a>
 <br><a href="https://x.com/0xRhinoX/status/2130374207041093877">Post</a> · 2026-12-08
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="itspolloai-073430"></a>
 <a href="https://x.com/itsPolloAI/status/2131596151233073430"><img src="https://pbs.twimg.com/amplify_video_thumb/2131586504527155200/img/0_kS4dBVpEMVFPuV.jpg" width="240" alt="Video editing with Pollo MCP across three models"></a><br>
@@ -895,6 +1002,8 @@ GPT-6.3 Astra, Gemini Neon and Claude Opus 5.5 each edit the same footage throug
 <a href="https://x.com/itsPolloAI">@itsPolloAI</a>
 <br><a href="https://x.com/itsPolloAI/status/2131596151233073430">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="pr0mptcat-233033"></a>
 <a href="https://x.com/pr0mptcat/status/2131793141242233033"><img src="https://pbs.twimg.com/amplify_video_thumb/2131785851285749760/img/TIbuBiB5tKeYE8xJ.jpg" width="240" alt="A new scene: Astra against Fable 5.2 at high"></a><br>
@@ -912,6 +1021,15 @@ A 30-second comparison via Blender and MCP on one six-scene prompt at xhigh with
 <sub>一段 30 秒的对比，用 Blender 和 MCP 做同一个六场景提示词，xhigh 档、不手改；作者说 Opus 用 3 小时 31 分，Astra 用 1 小时 11 分。</sub><br>
 <a href="https://x.com/vuaxviet69">@vuaxviet69</a>
 <br><a href="https://x.com/vuaxviet69/status/2131935753634799709">Post</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="thegreatola-128712"></a>
+<a href="https://x.com/thegreatola/status/2135825096858128712"><img src="https://pbs.twimg.com/amplify_video_thumb/2135824387437625344/img/qh4G1OahINpFKO4R.jpg" width="240" alt="Blender 3D explainer of an X post: Opus 5.6 High vs Astra High"></a><br>
+<b><a href="https://x.com/thegreatola/status/2135825096858128712">Blender 3D explainer of an X post: Opus 5.6 High vs Astra High</a></b><br>
+A same-prompt Blender comparison asking Claude Opus 5.6 High and GPT-6.3 Astra High to turn an X post into a 3D explainer video.<br>
+<sub>用同一提示词对比 Claude Opus 5.6 High 与 GPT-6.3 Astra High 在 Blender 中将一条推文做成 3D 讲解视频。</sub><br>
+<a href="https://x.com/thegreatola">@thegreatola</a>
+<br><a href="https://x.com/thegreatola/status/2135825096858128712">Post</a> · 2026-12-24
 </td>
 </tr>
 <tr>
@@ -983,6 +1101,15 @@ A 45-second demo from a harder 2D Physics Sandbox benchmark. The poster says mos
 <br><a href="https://x.com/zzz_community/status/2132004772001845320">Post</a> · <a href="https://benchmarks.zzz.link/physics-sandbox-2d/2026-12-13">Demo</a> · 2026-12-13
 </td>
 <td width="33%" valign="top">
+<a id="shota7180-026328"></a>
+<a href="https://x.com/shota7180/status/2135664206582026328"><img src="https://pbs.twimg.com/amplify_video_thumb/2135650037879414784/img/32BmjPGB37Z8BVBy.jpg" width="240" alt="4-theme 3D modeling comparison: Opus 5.6 vs Astra"></a><br>
+<b><a href="https://x.com/shota7180/status/2135664206582026328">4-theme 3D modeling comparison: Opus 5.6 vs Astra</a></b><br>
+A four-theme 3D creation comparison evaluating Claude Opus 5.6 against GPT-6.3 Astra on detail, physics, and materials.<br>
+<sub>用四个相同主题对比 Claude Opus 5.6 与 GPT-6.3 Astra 的 3D 建模细节、物理运动与材质表现。</sub><br>
+<a href="https://x.com/shota7180">@shota7180</a>
+<br><a href="https://x.com/shota7180/status/2135664206582026328">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="dav338876-967612"></a>
 <p><em>No still preview</em></p>
 <b><a href="https://x.com/Dav338876/status/2129576239551967612">Tropical lagoon with underwater refraction by GPT-6.3 Astra</a></b><br>
@@ -991,6 +1118,8 @@ A tropical lagoon where the standout is the water: light refraction through the 
 <a href="https://x.com/Dav338876">@Dav338876</a>
 <br><a href="https://x.com/Dav338876/status/2129576239551967612">Post</a> · 2026-12-06
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="q1n9h-771675"></a>
 <a href="https://x.com/Q1n9H/status/2130676094554771675"><img src="https://pbs.twimg.com/amplify_video_thumb/2130676028746223617/img/QgyKSK0wnrjz0BPT.jpg" width="240" alt="An ancient dragon remake with Krypton"></a><br>
@@ -1000,8 +1129,6 @@ A 12-second dragon remade after another creator's piece with Krypton over about 
 <a href="https://x.com/Q1n9H">@Q1n9H</a>
 <br><a href="https://x.com/Q1n9H/status/2130676094554771675">Post</a> · 2026-12-09
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0chob-317255"></a>
 <a href="https://x.com/0chob/status/2131139109821317255"><img src="https://pbs.twimg.com/amplify_video_thumb/2131139071200157696/img/08vScHEBMbz0GF-f.jpg" width="240" alt="A reindeer carved from ice, Astra vs Opus 5.6"></a><br>
@@ -1020,6 +1147,8 @@ A 15-second comparison where both models got the same car ad brief in Blender.<b
 <a href="https://x.com/AKirtesh">@AKirtesh</a>
 <br><a href="https://x.com/AKirtesh/status/2131759637762654349">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="maxq5xs-599046"></a>
 <a href="https://x.com/Maxq5xs/status/2132109578544599046"><img src="https://pbs.twimg.com/amplify_video_thumb/2132109294070030336/img/CYiV0JgNgLOtcXSO.jpg" width="240" alt="The pelican test at three points in time"></a><br>
@@ -1029,8 +1158,6 @@ The author ran the same pelican-test prompt during the gray test, at launch and 
 <a href="https://x.com/Maxq5xs">@Maxq5xs</a>
 <br><a href="https://x.com/Maxq5xs/status/2132109578544599046">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="diamai-652844"></a>
 <a href="https://x.com/diamai_/status/2132036317722652844"><img src="https://pbs.twimg.com/amplify_video_thumb/2132034620237508609/img/aJbQ5GCbQhcInD8k.jpg" width="240" alt="Drawing one horse in 1,473 lines of code"></a><br>
@@ -1049,134 +1176,7 @@ A 20-second comparison with GPT-6 Astra; the author says 6.3 caught both of two 
 <a href="https://x.com/LucyShen014">@LucyShen014</a>
 <br><a href="https://x.com/LucyShen014/status/2132049854348366017">Post</a> · 2026-12-13
 </td>
-<td width="33%" valign="top">
-<a id="cfenghub-176063"></a>
-<a href="https://x.com/cfenghub/status/2132001824207176063"><img src="https://pbs.twimg.com/amplify_video_thumb/2131984091193188352/img/8UhEIKqT3-wqaDnC.jpg" width="240" alt="MiniMax M4 against Astra on the same prompts"></a><br>
-<b><a href="https://x.com/cfenghub/status/2132001824207176063">MiniMax M4 against Astra on the same prompts</a></b><br>
-A 40-second comparison of both models on one prompt set; the author says Astra took 27 minutes.<br>
-<sub>一段 40 秒的对比，两个模型做同一组提示词；作者说 Astra 用了 27 分钟。</sub><br>
-<a href="https://x.com/cfenghub">@cfenghub</a>
-<br><a href="https://x.com/cfenghub/status/2132001824207176063">Post</a> · 2026-12-13
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="insomnia-vip-453078"></a>
-<a href="https://x.com/insomnia_vip/status/2132057734325453078"><img src="https://pbs.twimg.com/amplify_video_thumb/2132053298223951872/img/JFlFdzDizPndTuFf.jpg" width="240" alt="A motorcycle game trailer by 6.3 and 6.2"></a><br>
-<b><a href="https://x.com/insomnia_vip/status/2132057734325453078">A motorcycle game trailer by 6.3 and 6.2</a></b><br>
-A 36-second comparison of trailers for one motorcycle racing concept; the author says the 6.3 version cost $53.78 and 3h 28m, with two riders on mountain roads.<br>
-<sub>一段 36 秒的对比，同一个摩托车竞速创意的预告片；作者说 6.3 版花了 53.78 美元、3 小时 28 分，有两名车手在山路上比赛。</sub><br>
-<a href="https://x.com/insomnia_vip">@insomnia_vip</a>
-<br><a href="https://x.com/insomnia_vip/status/2132057734325453078">Post</a> · 2026-12-13
-</td>
-<td width="33%" valign="top">
-<a id="0chob-320481"></a>
-<a href="https://x.com/0chob/status/2130341414584320481"><img src="https://pbs.twimg.com/amplify_video_thumb/2130281503359741952/img/m7uytf3GguQsMSBX.jpg" width="240" alt="The Colosseum built from a single photo"></a><br>
-<b><a href="https://x.com/0chob/status/2130341414584320481">The Colosseum built from a single photo</a></b><br>
-A 21-second Colosseum scene built from one photo with one prompt and no second tries; the post names Claude Opus 5.6 as the comparison.<br>
-<sub>一段 21 秒的斗兽场场景，由一张照片和一条提示词搭成，没有重试；帖子拿 Claude Opus 5.6 作对照。</sub><br>
-<a href="https://x.com/0chob">@0chob</a>
-<br><a href="https://x.com/0chob/status/2130341414584320481">Post</a> · 2026-12-08
-<details><summary>Prompt</summary><p>build the Colosseum from a single photo, the way Rome did it in 70 AD</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="shmopixbzn-655402"></a>
-<a href="https://x.com/shmopixbzn/status/2130425115158655402"><img src="https://pbs.twimg.com/amplify_video_thumb/2130424488390950912/img/Pz-iwyLCiP5xxI70.jpg" width="240" alt="Is Astra worth $4 more than Claude 5.6?"></a><br>
-<b><a href="https://x.com/shmopixbzn/status/2130425115158655402">Is Astra worth $4 more than Claude 5.6?</a></b><br>
-A 25-second comparison asking if the model is worth about $4 more than Claude 5.6; the author says the Astra run cost $16.31.<br>
-<sub>一段 25 秒的对比，问该模型是否值得比 Claude 5.6 多花约 4 美元；作者说 Astra 这次花了 16.31 美元。</sub><br>
-<a href="https://x.com/shmopixbzn">@shmopixbzn</a>
-<br><a href="https://x.com/shmopixbzn/status/2130425115158655402">Post</a> · 2026-12-08
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="sakatayasha-436925"></a>
-<a href="https://x.com/sakatayasha/status/2131690697233436925"><img src="https://pbs.twimg.com/amplify_video_thumb/2131690067848826880/img/vSNFW2y8FfZZwQR3.jpg" width="240" alt="The same prompt, Opus 5.5 against Astra"></a><br>
-<b><a href="https://x.com/sakatayasha/status/2131690697233436925">The same prompt, Opus 5.5 against Astra</a></b><br>
-A 47-second comparison; the author says Opus 5.5 spent $5.4 and 1 hr 34 mins, Astra $6.5 and 1 hr 20 mins, and Astra did well overall.<br>
-<sub>一段 47 秒的对比；作者说 Opus 5.5 花了 5.4 美元、1 小时 34 分，Astra 花了 6.5 美元、1 小时 20 分，整体表现不错。</sub><br>
-<a href="https://x.com/sakatayasha">@sakatayasha</a>
-<br><a href="https://x.com/sakatayasha/status/2131690697233436925">Post</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="michaellee009-048079"></a>
-<a href="https://x.com/MichaelLee009/status/2129438056877048079"><img src="https://pbs.twimg.com/amplify_video_thumb/2129349512040747008/img/vQ4z98adBS11EPnY.jpg" width="240" alt="A comparison with GPT-6.2"></a><br>
-<b><a href="https://x.com/MichaelLee009/status/2129438056877048079">A comparison with GPT-6.2</a></b><br>
-A 25-second video comparing output from GPT-6.3 Astra and GPT-6.2; the post only reacts and doesn't say what was built.<br>
-<sub>一段 25 秒的视频，对比 GPT-6.3 Astra 和 GPT-6.2 的输出，帖子只是感叹，没说做的是什么。</sub><br>
-<a href="https://x.com/MichaelLee009">@MichaelLee009</a>
-<br><a href="https://x.com/MichaelLee009/status/2129438056877048079">Post</a> · 2026-12-06
-</td>
-<td width="33%" valign="top">
-<a id="0xorionvega-869203"></a>
-<a href="https://x.com/0xOrionVega/status/2131116492116869203"><img src="https://pbs.twimg.com/amplify_video_thumb/2131116259731263488/img/cXLbmN1Aejje0vuH.jpg" width="240" alt="A flying sleigh from one photo, against Opus 5.6"></a><br>
-<b><a href="https://x.com/0xOrionVega/status/2131116492116869203">A flying sleigh from one photo, against Opus 5.6</a></b><br>
-A 21-second clip where Astra made Santa's sleigh drift, jump a cliff and fly over a town from one photo, while the author says Opus 5.6 gave a bowl of soup; no retries.<br>
-<sub>一段 21 秒的视频，Astra 用一张照片让圣诞老人的雪橇漂移、跳崖、飞过小镇；作者说 Opus 5.6 做了一碗汤，没有重来。</sub><br>
-<a href="https://x.com/0xOrionVega">@0xOrionVega</a>
-<br><a href="https://x.com/0xOrionVega/status/2131116492116869203">Post</a> · 2026-12-10
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="ahmedalaa23-110952"></a>
-<a href="https://x.com/AhmedAlaa23/status/2131880766435110952"><img src="https://pbs.twimg.com/amplify_video_thumb/2131879987850461184/img/PAre6aXy0qV4dVMB.jpg" width="240" alt="A year of progress: GPT-5.1 against 6.3 Astra"></a><br>
-<b><a href="https://x.com/AhmedAlaa23/status/2131880766435110952">A year of progress: GPT-5.1 against 6.3 Astra</a></b><br>
-A 20-second clip comparing GPT-5.1 with 6.3 Astra to show a year of progress; the post doesn't say what task was used.<br>
-<sub>一段 20 秒的视频，对比 GPT-5.1 和 6.3 Astra 以展示一年的进步，帖子没说是什么任务。</sub><br>
-<a href="https://x.com/AhmedAlaa23">@AhmedAlaa23</a>
-<br><a href="https://x.com/AhmedAlaa23/status/2131880766435110952">Post</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="phyrexni-579607"></a>
-<a href="https://x.com/PhyrexNi/status/2132037236413579607"><img src="https://pbs.twimg.com/amplify_video_thumb/2132035077018357760/img/4r0R1W8qLgpEXLZ3.jpg" width="240" alt="A Bitcoin price history video, four models compared"></a><br>
-<b><a href="https://x.com/PhyrexNi/status/2132037236413579607">A Bitcoin price history video, four models compared</a></b><br>
-A 3:38 code-made video of Bitcoin's price history from day one; the author says each model got the same prompt at top setting and Astra on Ultra finished fastest.<br>
-<sub>一段 3 分 38 秒、用代码做的比特币价格史视频；作者说各模型用同一提示词和最高档，Astra 的 Ultra 最快。</sub><br>
-<a href="https://x.com/PhyrexNi">@PhyrexNi</a>
-<br><a href="https://x.com/PhyrexNi/status/2132037236413579607">Post</a> · 2026-12-13
-<details><summary>Prompt</summary><p>帮我用代码生成一段视频，内容是 BTC 的价格从第一天开始一直到现在的走势，标记上重点环节</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="finiyang-031721"></a>
-<a href="https://x.com/FiniYang/status/2130973288642031721"><img src="https://pbs.twimg.com/amplify_video_thumb/2130970901500051457/img/ICEk-9D_RxxLxJ7Z.jpg" width="240" alt="A max-effort one-go result against Gemini 4"></a><br>
-<b><a href="https://x.com/FiniYang/status/2130973288642031721">A max-effort one-go result against Gemini 4</a></b><br>
-A 28-second comparison with Gemini 4; the author says it ran at max effort in one go, and the post speculates about a Sol release.<br>
-<sub>一段 28 秒的与 Gemini 4 的对比；作者说用 max 档一次生成，帖子还猜测 Sol 即将发布。</sub><br>
-<a href="https://x.com/FiniYang">@FiniYang</a>
-<br><a href="https://x.com/FiniYang/status/2130973288642031721">Post</a> · 2026-12-10
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="finiyang-426873"></a>
-<a href="https://x.com/FiniYang/status/2131239871096426873"><img src="https://pbs.twimg.com/amplify_video_thumb/2131239372733472768/img/VJZm8Bh9tPnl-zMc.jpg" width="240" alt="Avatar floating mountains, Astra against Gemini 4 Neon"></a><br>
-<b><a href="https://x.com/FiniYang/status/2131239871096426873">Avatar floating mountains, Astra against Gemini 4 Neon</a></b><br>
-A 28-second split screen of floating mountains; the author says Astra on max used 3.6M faces and 548 KB, Neon on XHigh 467k faces and 652 KB, with Astra ahead overall.<br>
-<sub>一段 28 秒的悬浮群山分屏对比；作者说 max 档 Astra 为 360 万面、548 KB，XHigh 档 Neon 为 46.7 万面、652 KB，Astra 整体更好。</sub><br>
-<a href="https://x.com/FiniYang">@FiniYang</a>
-<br><a href="https://x.com/FiniYang/status/2131239871096426873">Post</a> · 2026-12-11
-</td>
-<td width="33%" valign="top">
-<a id="aapakari-508813"></a>
-<a href="https://x.com/aapakari/status/2131764762438508813"><img src="https://pbs.twimg.com/amplify_video_thumb/2131757865471815680/img/m7MXnuGcJvmvtoH3.jpg" width="240" alt="A 3D water scene: Astra vs Gemini 4 Neon"></a><br>
-<b><a href="https://x.com/aapakari/status/2131764762438508813">A 3D water scene: Astra vs Gemini 4 Neon</a></b><br>
-One 3D prompt with no external libraries. The author says Astra on high took 6m 55s and $1.04, Neon 8m 20s and $1.10, and Astra's water reflections were brighter.<br>
-<sub>同一条 3D 提示词，不用外部库。作者说 Astra（high）用 6 分 55 秒、1.04 美元，Neon 用 8 分 20 秒、1.10 美元，Astra 的水面反光更亮。</sub><br>
-<a href="https://x.com/aapakari">@aapakari</a>
-<br><a href="https://x.com/aapakari/status/2131764762438508813">Post</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="0xorionvega-520669"></a>
-<a href="https://x.com/0xOrionVega/status/2130285942464520669"><img src="https://pbs.twimg.com/amplify_video_thumb/2130282516850298880/img/yMMk8Lp9x-8xR79A.jpg" width="240" alt="The Parthenon in 432 BC: Astra vs Claude Opus 5.6"></a><br>
-<b><a href="https://x.com/0xOrionVega/status/2130285942464520669">The Parthenon in 432 BC: Astra vs Claude Opus 5.6</a></b><br>
-Both models used the same reference image and 3D pipeline. The author says Astra built carts, wooden cranes, fluted columns, pediment statues and colored paint; Opus built a seasi…<br>
-<sub>两个模型用同一张参考图和同一套 3D 流程。作者说 Astra 做了牛车、木吊车、柱身凹槽、山花雕像和彩绘，Opus 做成了海边房子。</sub><br>
-<a href="https://x.com/0xOrionVega">@0xOrionVega</a>
-<br><a href="https://x.com/0xOrionVega/status/2130285942464520669">Post</a> · 2026-12-08
-</td>
 </tr>
 </table>
 
-[Previous](comparisons.md) · 2 / 5 · [Next](comparisons-3.md) · [简体中文](comparisons-2.zh-CN.md)
+[Previous](comparisons.md) · 2 / 6 · [Next](comparisons-3.md) · [简体中文](comparisons-2.zh-CN.md)

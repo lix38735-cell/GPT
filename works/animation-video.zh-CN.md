@@ -4,9 +4,9 @@
 
 动画、影像和带声音的作品。
 
-共 1198 条。本页 120 条。
+共 1297 条。本页 120 条。
 
-1 / 10 · [下一页](animation-video-2.zh-CN.md) · [English](animation-video.md)
+1 / 11 · [下一页](animation-video-2.zh-CN.md) · [English](animation-video.md)
 
 <table>
 <tr>
@@ -481,6 +481,15 @@ GPT-6.3 Astra 做的完整 5 分 31 秒音乐视频，歌词也由它写，歌�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="itssotsot-005583"></a>
+<a href="https://x.com/itssotsot/status/2135511334234005583"><img src="https://pbs.twimg.com/amplify_video_thumb/2135510949461131264/img/CmeCv7i5mL6s02F-.jpg" width="240" alt="《复联3》钢铁侠纳米战甲变身还原"></a><br>
+<b><a href="https://x.com/itssotsot/status/2135511334234005583">《复联3》钢铁侠纳米战甲变身还原</a></b><br>
+用 GPT-6.3 Astra 还原《复仇者联盟3》钢铁侠战甲变身场景。<br>
+<sub>A recreation of the Iron Man suit-up sequence from Infinity War made with GPT-6.3 Astra.</sub><br>
+<a href="https://x.com/itssotsot">@itssotsot</a>
+<br><a href="https://x.com/itssotsot/status/2135511334234005583">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="blueskylh1-020419"></a>
 <a href="https://x.com/blueskylh1/status/2131624719481020419"><img src="https://pbs.twimg.com/amplify_video_thumb/2131619721615462400/img/OzPFN-Jg7GWnBZDj.jpg" width="240" alt="逐帧拆解国会视频做测谎"></a><br>
 <b><a href="https://x.com/blueskylh1/status/2131624719481020419">逐帧拆解国会视频做测谎</a></b><br>
@@ -498,6 +507,8 @@ GPT-6.3 Astra 做的完整 5 分 31 秒音乐视频，歌词也由它写，歌�
 <a href="https://x.com/filicroval">@filicroval</a>
 <br><a href="https://x.com/filicroval/status/2131874346406920609">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="anag2bgod-201701"></a>
 <a href="https://x.com/ANAg2bGOD/status/2131695018566201701"><img src="https://pbs.twimg.com/amplify_video_thumb/2131694664818552833/img/p1sD0-aHfEsbFyZ-.jpg" width="240" alt="为《Otowakka》转写乐谱"></a><br>
@@ -507,8 +518,6 @@ GPT-6.3 Astra 做的完整 5 分 31 秒音乐视频，歌词也由它写，歌�
 <a href="https://x.com/ANAg2bGOD">@ANAg2bGOD</a>
 <br><a href="https://x.com/ANAg2bGOD/status/2131695018566201701">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="gregisenberg-341854"></a>
 <a href="https://x.com/gregisenberg/status/2131802227652341854"><img src="https://pbs.twimg.com/amplify_video_thumb/2131801810469855232/img/8lpXeJbnJCiqsYve.jpg" width="240" alt="回答“生命的意义”的 1080p 视频"></a><br>
@@ -529,6 +538,8 @@ GPT-6.3 Astra 做的完整 5 分 31 秒音乐视频，歌词也由它写，歌�
 <br><a href="https://x.com/makeryinc/status/2131618364045074517">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>パーツ分けされた素材を使用して、ループアニメーションを実装し、動画ファイルを作成してください。</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xtobiet-723388"></a>
 <a href="https://x.com/0xtobiet_/status/2131987934261723388"><img src="https://pbs.twimg.com/amplify_video_thumb/2131763115238768641/img/MlQr8tSfEiLDcSji.jpg" width="240" alt="据称累计 7.52 亿播放的剪辑与提示词"></a><br>
@@ -538,8 +549,6 @@ GPT-6.3 Astra 做的完整 5 分 31 秒音乐视频，歌词也由它写，歌�
 <a href="https://x.com/0xtobiet_">@0xtobiet_</a>
 <br><a href="https://x.com/0xtobiet_/status/2131987934261723388">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="coolish-305973"></a>
 <a href="https://x.com/coolish/status/2131806258634305973"><img src="https://pbs.twimg.com/amplify_video_thumb/2131805883042779136/img/h9unfkqT_9bI1xqb.jpg" width="240" alt="把复仇者联盟 4 做成 Dota 俯视视角"></a><br>
@@ -559,6 +568,8 @@ GPT-6.3 Astra 做的完整 5 分 31 秒音乐视频，歌词也由它写，歌�
 <br><a href="https://x.com/nayuengin/status/2131495293971832968">原帖</a> · 2026-12-11
 <details><summary>提示词</summary><p>人類をテーマにした信じられないくらいエモい歌詞を書いて、SunoMCPで曲にしてみてください。</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="maxescu-665419"></a>
 <a href="https://x.com/maxescu/status/2131840036022665419"><img src="https://pbs.twimg.com/amplify_video_thumb/2131837794494418945/img/q3FAg5M92wzdUF4V.jpg" width="240" alt="全程用代码作曲混音母带的歌曲"></a><br>
@@ -568,8 +579,6 @@ GPT-6.3 Astra 做的完整 5 分 31 秒音乐视频，歌词也由它写，歌�
 <a href="https://x.com/maxescu">@maxescu</a>
 <br><a href="https://x.com/maxescu/status/2131840036022665419">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="miyayu-jp-576700"></a>
 <a href="https://x.com/miyayu_jp/status/2131530719952576700"><img src="https://pbs.twimg.com/amplify_video_thumb/2131529700732440576/img/Xq33s2CjULsjWg2t.jpg" width="240" alt="用火柴人复现一段怪异舞蹈"></a><br>
@@ -588,6 +597,8 @@ GPT-6.3 Astra 做的完整 5 分 31 秒音乐视频，歌词也由它写，歌�
 <a href="https://x.com/higgsfield_ai">@higgsfield_ai</a>
 <br><a href="https://x.com/higgsfield_ai/status/2131507598625255747">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tkisrage-297919"></a>
 <a href="https://x.com/tkisrage/status/2131812858925297919"><img src="https://pbs.twimg.com/amplify_video_thumb/2131812410897895424/img/ZPGmacZEwsd3tNqo.jpg" width="240" alt="一次生成的创业公司宣传剪辑"></a><br>
@@ -597,8 +608,6 @@ GPT-6.3 Astra 做的完整 5 分 31 秒音乐视频，歌词也由它写，歌�
 <a href="https://x.com/tkisrage">@tkisrage</a>
 <br><a href="https://x.com/tkisrage/status/2131812858925297919">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="leonyann777-850906"></a>
 <a href="https://x.com/leonyann777/status/2131636809595850906"><img src="https://pbs.twimg.com/amplify_video_thumb/2131635122382536704/img/qk6MHGxWsk3lDVEm.jpg" width="240" alt="一句话做出的杭州宣传片"></a><br>
@@ -618,6 +627,8 @@ GPT-6.3 Astra 做的完整 5 分 31 秒音乐视频，歌词也由它写，歌�
 <a href="https://x.com/gregisenberg">@gregisenberg</a>
 <br><a href="https://x.com/gregisenberg/status/2131501087408407006">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="gabrielchua-029437"></a>
 <a href="https://x.com/gabrielchua/status/2131510090822029437"><img src="https://pbs.twimg.com/amplify_video_thumb/2131508087584690176/img/lScYyT6puw6QFeeZ.jpg" width="240" alt="一次生成的向世界问好视频"></a><br>
@@ -627,8 +638,6 @@ GPT-6.3 Astra 做的完整 5 分 31 秒音乐视频，歌词也由它写，歌�
 <a href="https://x.com/gabrielchua">@gabrielchua</a>
 <br><a href="https://x.com/gabrielchua/status/2131510090822029437">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="dotcsv-037970"></a>
 <a href="https://x.com/DotCSV/status/2131528216838037970"><img src="https://pbs.twimg.com/amplify_video_thumb/2131527971517140992/img/Cz6H30c-F4SDxBck.jpg" width="240" alt="三个月后能直接出完整视频"></a><br>
@@ -647,6 +656,8 @@ GPT-6.3 Astra 做的完整 5 分 31 秒音乐视频，歌词也由它写，歌�
 <a href="https://x.com/synabreu">@synabreu</a>
 <br><a href="https://x.com/synabreu/status/2131771155950473384">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="creatine-cycle-610947"></a>
 <a href="https://x.com/creatine_cycle/status/2131614872106610947"><img src="https://pbs.twimg.com/amplify_video_thumb/2131613997686546434/img/x5DoDAY3HhK5EnUv.jpg" width="240" alt="Blender 里模拟在健身房卧推 315 磅"></a><br>
@@ -656,8 +667,6 @@ GPT-6.3 Astra 做的完整 5 分 31 秒音乐视频，歌词也由它写，歌�
 <a href="https://x.com/creatine_cycle">@creatine_cycle</a>
 <br><a href="https://x.com/creatine_cycle/status/2131614872106610947">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="leodev-192173"></a>
 <a href="https://x.com/leodev/status/2131561469754192173"><img src="https://pbs.twimg.com/amplify_video_thumb/2131561424006926336/img/55AGXES5n29ICzCq.jpg" width="240" alt="结合 GPT Image 做的短视频"></a><br>
@@ -677,6 +686,8 @@ GPT-6.3 Astra 做的完整 5 分 31 秒音乐视频，歌词也由它写，歌�
 <br><a href="https://x.com/SmokeAwayyy/status/2131811320097853617">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>Bring this city to life. Output a video as mp4. Do what needs to be done. Make it look the same quality as that image</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lanshu-222474"></a>
 <a href="https://x.com/lanshu/status/2132464736923222474"><img src="https://pbs.twimg.com/amplify_video_thumb/2132460161457672192/img/nxCCsDW89C9uTTab.jpg" width="240" alt="《圆明园》：123 秒 Blender 影片"></a><br>
@@ -686,8 +697,6 @@ GPT-6.3 Astra 做的完整 5 分 31 秒音乐视频，歌词也由它写，歌�
 <a href="https://x.com/lanshu">@lanshu</a>
 <br><a href="https://x.com/lanshu/status/2132464736923222474">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="alarcon7a-516021"></a>
 <a href="https://x.com/alarcon7a/status/2131528082326516021"><img src="https://pbs.twimg.com/amplify_video_thumb/2131527902411837440/img/GdUX0vw1adGWDhUl.jpg" width="240" alt="读懂一场足球赛的音视频"></a><br>
@@ -706,6 +715,8 @@ GPT-6.3 Astra 做的完整 5 分 31 秒音乐视频，歌词也由它写，歌�
 <a href="https://x.com/caesarscales">@caesarscales</a>
 <br><a href="https://x.com/caesarscales/status/2131859999366475925">原帖</a> · <a href="https://stickstyle.pages.dev/">演示</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="universeice-483133"></a>
 <a href="https://x.com/UniverseIce/status/2131608810326483133"><img src="https://pbs.twimg.com/media/HZT-6LVbEAA4KFJ.jpg" width="240" alt="为 Ice Universe 做的 45 秒片头"></a><br>
@@ -715,8 +726,6 @@ GPT-6.3 Astra 做的完整 5 分 31 秒音乐视频，歌词也由它写，歌�
 <a href="https://x.com/UniverseIce">@UniverseIce</a>
 <br><a href="https://x.com/UniverseIce/status/2131608810326483133">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hoodiefade-965539"></a>
 <a href="https://x.com/HoodieFade_/status/2131672469563965539"><img src="https://pbs.twimg.com/amplify_video_thumb/2131672014297456640/img/cDz7hfHnA3bWZcvv.jpg" width="240" alt="对奥特曼片段做的测谎分析"></a><br>
@@ -735,6 +744,8 @@ GPT-6.3 Astra 做的完整 5 分 31 秒音乐视频，歌词也由它写，歌�
 <a href="https://x.com/shotatykr">@shotatykr</a>
 <br><a href="https://x.com/shotatykr/status/2131595702426071546">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nexus-to-nova-134807"></a>
 <a href="https://x.com/NEXUS_TO_NOVA/status/2131788978198134807"><img src="https://pbs.twimg.com/amplify_video_thumb/2131787587438178304/img/CW-tPLDMIzkqpXrL.jpg" width="240" alt="由模型自己写提示词做的短动画"></a><br>
@@ -744,8 +755,6 @@ GPT-6.3 Astra 做的完整 5 分 31 秒音乐视频，歌词也由它写，歌�
 <a href="https://x.com/NEXUS_TO_NOVA">@NEXUS_TO_NOVA</a>
 <br><a href="https://x.com/NEXUS_TO_NOVA/status/2131788978198134807">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="cgtwts-187057"></a>
 <a href="https://x.com/cgtwts/status/2131491186712187057"><img src="https://pbs.twimg.com/amplify_video_thumb/2131491165296021504/img/11TeExxPb9F7xI_s.jpg" width="240" alt="整支视频在 Blender 里搭建"></a><br>
@@ -765,6 +774,8 @@ GPT-6.3 Astra 做的完整 5 分 31 秒音乐视频，歌词也由它写，歌�
 <br><a href="https://x.com/trajektoriePL/status/2131666258202411484">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>W LilyPondzie napisz mazurka na fortepian w stylu Chopina</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="dereknee-478314"></a>
 <a href="https://x.com/DerekNee/status/2131590661862478314"><img src="https://pbs.twimg.com/amplify_video_thumb/2131590452080254976/img/GAjOaRdkdbcr8K6p.jpg" width="240" alt="Max 档重做的苹果 1984 广告"></a><br>
@@ -774,8 +785,6 @@ GPT-6.3 Astra 做的完整 5 分 31 秒音乐视频，歌词也由它写，歌�
 <a href="https://x.com/DerekNee">@DerekNee</a>
 <br><a href="https://x.com/DerekNee/status/2131590661862478314">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="theo-243189"></a>
 <a href="https://x.com/theo/status/2132023871201243189"><img src="https://pbs.twimg.com/amplify_video_thumb/2132023805010907136/img/05QCzPKGmKHXMgbz.jpg" width="240" alt="把作者分享的内容可视化的视频"></a><br>
@@ -794,6 +803,8 @@ GPT-6.3 Astra 做的完整 5 分 31 秒音乐视频，歌词也由它写，歌�
 <a href="https://x.com/venturetwins">@venturetwins</a>
 <br><a href="https://x.com/venturetwins/status/2131858940925448696">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="blueemi99-625458"></a>
 <a href="https://x.com/blueemi99/status/2131817670559625458"><img src="https://pbs.twimg.com/amplify_video_thumb/2131817465327812608/img/B-ihdv-jexHrjVWD.jpg" width="240" alt="关于模型自己的脑腐风剪辑"></a><br>
@@ -803,8 +814,6 @@ GPT-6.3 Astra 做的完整 5 分 31 秒音乐视频，歌词也由它写，歌�
 <a href="https://x.com/blueemi99">@blueemi99</a>
 <br><a href="https://x.com/blueemi99/status/2131817670559625458">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="aug5thmusic-642098"></a>
 <a href="https://x.com/aug5thmusic/status/2131501359803642098"><img src="https://pbs.twimg.com/amplify_video_thumb/2131500339186814976/img/VIIvJUvP-gKN2b7F.jpg" width="240" alt="LilyPond 写的巴赫风格管风琴赋格"></a><br>
@@ -824,6 +833,8 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/Dimillian">@Dimillian</a>
 <br><a href="https://x.com/Dimillian/status/2131474675746083104">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="alexfinn-664023"></a>
 <a href="https://x.com/AlexFinn/status/2131489665664664023"><img src="https://pbs.twimg.com/amplify_video_thumb/2131488945527717888/img/IyvhKb-xzogdsU8T.jpg" width="240" alt="ultra 档一句提示做出的 50 秒视频"></a><br>
@@ -833,8 +844,6 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/AlexFinn">@AlexFinn</a>
 <br><a href="https://x.com/AlexFinn/status/2131489665664664023">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="starlight-ueno-127299"></a>
 <a href="https://x.com/starlight_ueno/status/2131775890766127299"><img src="https://pbs.twimg.com/amplify_video_thumb/2131775646909276160/img/D0qjRVXzneOM2V6Y.jpg" width="240" alt="为旧曲 KAMINAKAZA TONE 做的画面"></a><br>
@@ -853,6 +862,8 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/caesarscales">@caesarscales</a>
 <br><a href="https://x.com/caesarscales/status/2131510726233935972">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="pvncher-622405"></a>
 <a href="https://x.com/pvncher/status/2131468714155622405"><img src="https://pbs.twimg.com/amplify_video_thumb/2131466233220300800/img/NMPD0jgMlaGVkkir.jpg" width="240" alt="用 persistent 模式做的 3D 动画短片"></a><br>
@@ -862,8 +873,6 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/pvncher">@pvncher</a>
 <br><a href="https://x.com/pvncher/status/2131468714155622405">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rvm0n-298160"></a>
 <a href="https://x.com/rvm0n_/status/2131517376009298160"><img src="https://pbs.twimg.com/amplify_video_thumb/2131516321649094656/img/3IMlamMMhHy7C295.jpg" width="240" alt="模型自选主题做的火焰视频"></a><br>
@@ -883,6 +892,8 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/agi_aibusi">@agi_aibusi</a>
 <br><a href="https://x.com/agi_aibusi/status/2131618129122136156">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="4xiom-451340"></a>
 <a href="https://x.com/4xiom_/status/2131596698317451340"><img src="https://pbs.twimg.com/amplify_video_thumb/2131596329889812480/img/M2MrH9-fMuQvL3IS.jpg" width="240" alt="把韩国旅行原始镜头剪成片"></a><br>
@@ -892,8 +903,6 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/4xiom_">@4xiom_</a>
 <br><a href="https://x.com/4xiom_/status/2131596698317451340">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="takeondo-k-989036"></a>
 <a href="https://x.com/takeondo_k/status/2131527826792989036"><img src="https://pbs.twimg.com/amplify_video_thumb/2131527578431410177/img/yG1JAhls7QhfRbK1.jpg" width="240" alt="与 Astra 合作完成的作品"></a><br>
@@ -912,6 +921,8 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/PROTONxkt8">@PROTONxkt8</a>
 <br><a href="https://x.com/PROTONxkt8/status/2133541995390054473">原帖</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rvm0n-692831"></a>
 <a href="https://x.com/rvm0n_/status/2131476626332692831"><img src="https://pbs.twimg.com/amplify_video_thumb/2131475448202772480/img/AemPn5iWAM6JYrfe.jpg" width="240" alt="模型原创的钢琴曲"></a><br>
@@ -921,8 +932,6 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/rvm0n_">@rvm0n_</a>
 <br><a href="https://x.com/rvm0n_/status/2131476626332692831">原帖</a> · <a href="https://lumakeys.app/">演示</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="argofowl-232005"></a>
 <a href="https://x.com/argofowl/status/2131513920863232005"><img src="https://pbs.twimg.com/amplify_video_thumb/2131512871322615808/img/4rMhfU7hsjW94YBM.jpg" width="240" alt="模型自己做的首日反应合集"></a><br>
@@ -941,6 +950,8 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/Opi">@Opi</a>
 <br><a href="https://x.com/Opi/status/2131805509443580335">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="dimillian-555557"></a>
 <a href="https://x.com/Dimillian/status/2131619082755555557"><img src="https://pbs.twimg.com/amplify_video_thumb/2131295217353412608/img/KUPj2uSIYnRvSo34.jpg" width="240" alt="由原生 4K Blender Cycles 画面做成的短片"></a><br>
@@ -950,8 +961,6 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/Dimillian">@Dimillian</a>
 <br><a href="https://x.com/Dimillian/status/2131619082755555557">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="miguel07code-063990"></a>
 <a href="https://x.com/Miguel07Code/status/2131476115395063990"><img src="https://pbs.twimg.com/amplify_video_thumb/2131475003971624960/img/f0vj78t-35IX4nSV.jpg" width="240" alt="用 HyperFrames 复刻发布视频"></a><br>
@@ -970,6 +979,8 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/petergostev">@petergostev</a>
 <br><a href="https://x.com/petergostev/status/2131473225012134377">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="soontiago-480783"></a>
 <a href="https://x.com/soontiago/status/2131733614270480783"><img src="https://pbs.twimg.com/amplify_video_thumb/2131732757097410560/img/2-_ExgVTaFbAy8N5.jpg" width="240" alt="一小时的 xQc 节拍视频"></a><br>
@@ -979,8 +990,6 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/soontiago">@soontiago</a>
 <br><a href="https://x.com/soontiago/status/2131733614270480783">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="aug5thmusic-694760"></a>
 <a href="https://x.com/aug5thmusic/status/2131479218890694760"><img src="https://pbs.twimg.com/amplify_video_thumb/2131478835086622720/img/qxCYzk__-Aedjc3s.jpg" width="240" alt="仅凭音频把 MP3 转写成 LilyPond"></a><br>
@@ -999,6 +1008,8 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/manju_summoner">@manju_summoner</a>
 <br><a href="https://x.com/manju_summoner/status/2131546948188659731">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="studiomasakaki-977959"></a>
 <a href="https://x.com/studiomasakaki/status/2131552933556977959"><img src="https://pbs.twimg.com/amplify_video_thumb/2131552503330463744/img/HFbVRItfwD_1pWF_.jpg" width="240" alt="原创漫画的片头动画"></a><br>
@@ -1008,8 +1019,6 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/studiomasakaki">@studiomasakaki</a>
 <br><a href="https://x.com/studiomasakaki/status/2131552933556977959">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="devpedrolive-343527"></a>
 <a href="https://x.com/devpedrolive/status/2131506479937343527"><img src="https://pbs.twimg.com/amplify_video_thumb/2131505748269989888/img/An50iWZigIgf2sEk.jpg" width="240" alt="朱莉安·克普克的求生故事短片"></a><br>
@@ -1028,6 +1037,8 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/HiroakiGoto1">@HiroakiGoto1</a>
 <br><a href="https://x.com/HiroakiGoto1/status/2131751575156891907">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="imjustnewatai-070517"></a>
 <a href="https://x.com/imjustnewatai/status/2131731541588070517"><img src="https://pbs.twimg.com/amplify_video_thumb/2131731502694080512/img/Sqx6jsf97tkjB5DD.jpg" width="240" alt="截不了图的马"></a><br>
@@ -1037,8 +1048,6 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/imjustnewatai">@imjustnewatai</a>
 <br><a href="https://x.com/imjustnewatai/status/2131731541588070517">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="gengdaj-718738"></a>
 <a href="https://x.com/gengdaJ/status/2131622534596718738"><img src="https://pbs.twimg.com/amplify_video_thumb/2131613878924857344/img/_KaUNTLcDbRF8VGC.jpg" width="240" alt="纯代码制作的科幻短片《隔壁有海》"></a><br>
@@ -1058,6 +1067,8 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <br><a href="https://x.com/cfenghub/status/2131588853458755916">原帖</a> · 2026-12-12
 <details><summary>提示词</summary><p>研究参考图，用无头模式调用 Blender 写代码做一段 30 秒 3D 无人机穿越的视频</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="xiaoyuboi-280024"></a>
 <a href="https://x.com/xiaoyuboi/status/2132731237018280024"><img src="https://pbs.twimg.com/amplify_video_thumb/2132731133410586624/img/eRjNq8FWTOEDWKLY.jpg" width="240" alt="碎纸片自动拼回原样"></a><br>
@@ -1067,8 +1078,6 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/xiaoyuboi">@xiaoyuboi</a>
 <br><a href="https://x.com/xiaoyuboi/status/2132731237018280024">原帖</a> · 2026-12-15
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="thataintmicroo-623509"></a>
 <a href="https://x.com/thataintmicroo/status/2131851489144623509"><img src="https://pbs.twimg.com/amplify_video_thumb/2131851410878889984/img/1bK1meCx-7guozV8.jpg" width="240" alt="初音未来演唱的索尼克主题 Vocaloid 歌"></a><br>
@@ -1087,6 +1096,8 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/Linus_K_AI">@Linus_K_AI</a>
 <br><a href="https://x.com/Linus_K_AI/status/2134659825686520204">原帖</a> · 2026-12-20
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="aug5thmusic-946922"></a>
 <a href="https://x.com/aug5thmusic/status/2131504597432946922"><img src="https://pbs.twimg.com/amplify_video_thumb/2131503781724737536/img/cjVpI0Yv3Fpd7Xh8.jpg" width="240" alt="把福雷作品的演奏录音转成乐谱"></a><br>
@@ -1096,8 +1107,6 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/aug5thmusic">@aug5thmusic</a>
 <br><a href="https://x.com/aug5thmusic/status/2131504597432946922">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="cookiexai-338372"></a>
 <a href="https://x.com/CookieXAI/status/2135226557002338372"><img src="https://pbs.twimg.com/media/HaHZO7bbsAAs48r.jpg" width="240" alt="校园视频"></a><br>
@@ -1116,6 +1125,8 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/amritwt">@amritwt</a>
 <br><a href="https://x.com/amritwt/status/2131607820596613532">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="viticci-278683"></a>
 <a href="https://x.com/viticci/status/2131481874816278683"><img src="https://pbs.twimg.com/amplify_video_thumb/2131481831010660352/img/smnZ3TixdA9T2LAj.jpg" width="240" alt="键盘与听写应用的宣传视频"></a><br>
@@ -1125,8 +1136,6 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/viticci">@viticci</a>
 <br><a href="https://x.com/viticci/status/2131481874816278683">原帖</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="daniel-mac8-548266"></a>
 <a href="https://x.com/daniel_mac8/status/2131466932339548266"><img src="https://pbs.twimg.com/amplify_video_thumb/2131466642785771520/img/8ARiNECqNgnE_45R.jpg" width="240" alt="画面和声音全由模型生成的视频"></a><br>
@@ -1145,6 +1154,8 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/chetaslua">@chetaslua</a>
 <br><a href="https://x.com/chetaslua/status/2131480885203710069">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="justalexoki-557052"></a>
 <a href="https://x.com/justalexoki/status/2132104260523557052"><img src="https://pbs.twimg.com/amplify_video_thumb/2132103880150245376/img/4qywlr-H4Xtbvo9u.jpg" width="240" alt="一段失控的 xQc AI 剪辑"></a><br>
@@ -1154,8 +1165,6 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/justalexoki">@justalexoki</a>
 <br><a href="https://x.com/justalexoki/status/2132104260523557052">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="shapelayer-660484"></a>
 <a href="https://x.com/shapelayer/status/2135004866011660484"><img src="https://pbs.twimg.com/amplify_video_thumb/2134715363636002817/img/JaZ5-SfxfXVa5vrG.jpg" width="240" alt="通过语音指挥 Astra 做的宣传片"></a><br>
@@ -1174,17 +1183,7 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 <a href="https://x.com/AveryRunsAI">@AveryRunsAI</a>
 <br><a href="https://x.com/AveryRunsAI/status/2132042866725695689">原帖</a> · <a href="https://github.com/kaomei/explainer-video">演示</a> · 2026-12-13
 </td>
-<td width="33%" valign="top">
-<a id="aug5thmusic-358397"></a>
-<a href="https://x.com/aug5thmusic/status/2131526219766358397"><img src="https://pbs.twimg.com/amplify_video_thumb/2131522253011705856/img/WXP1e4zrMQseqh7X.jpg" width="240" alt="升 F 小调玛祖卡，带弹性速度"></a><br>
-<b><a href="https://x.com/aug5thmusic/status/2131526219766358397">升 F 小调玛祖卡，带弹性速度</a></b><br>
-一首肖邦风格的钢琴玛祖卡，用 LilyPond 写成、Python 渲染录音；作者说它主动加入了弹性速度，用 Extra High 档。<br>
-<sub>A Chopin-style piano mazurka written in LilyPond, with Python rendering the recording; the author says it added rubato unasked, on Extra High effort.</sub><br>
-<a href="https://x.com/aug5thmusic">@aug5thmusic</a>
-<br><a href="https://x.com/aug5thmusic/status/2131526219766358397">原帖</a> · 2026-12-11
-<details><summary>提示词</summary><p>In LilyPond, write a mazurka for piano in the style of Chopin.</p></details>
-</td>
 </tr>
 </table>
 
-1 / 10 · [下一页](animation-video-2.zh-CN.md) · [English](animation-video.md)
+1 / 11 · [下一页](animation-video-2.zh-CN.md) · [English](animation-video.md)

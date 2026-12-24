@@ -4,12 +4,31 @@
 
 Entries that include a public prompt. They also stay in their topic category.
 
-247 works. This page shows 120.
+267 works. This page shows 120.
 
 [Previous](prompts.md) · 2 / 3 · [Next](prompts-3.md) · [简体中文](prompts-2.zh-CN.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="vincent-ddup-987698"></a>
+<a href="https://x.com/vincent_ddup/status/2131626576554987698"><img src="https://pbs.twimg.com/amplify_video_thumb/2131626083053113345/img/Sl5hh1Wcflhrq9iw.jpg" width="240" alt="A 15-second 3D showpiece from an open prompt"></a><br>
+<b><a href="https://x.com/vincent_ddup/status/2131626576554987698">A 15-second 3D showpiece from an open prompt</a></b><br>
+The author asked the model to show its best 3D ability in 15 seconds, then asked it to improve it 100x; three versions used 60% of a Plus 5-hour quota.<br>
+<sub>作者让模型展示最强的 3D 能力、做 15 秒的东西，又追加要求提升百倍；三个版本用掉 Plus 5 小时额度的 60%。</sub><br>
+<a href="https://x.com/vincent_ddup">@vincent_ddup</a>
+<br><a href="https://x.com/vincent_ddup/status/2131626576554987698">Post</a> · 2026-12-12
+<details><summary>Prompt</summary><p>给我展现一下你最强的 3D 能力，做一个 15 秒钟的东西，所有的你自己定。</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="antisleepmode-937590"></a>
+<a href="https://x.com/antisleepmode/status/2134695337935937590"><img src="https://pbs.twimg.com/amplify_video_thumb/2134610084286103552/img/TBAR9VGg9VTgv16k.jpg" width="240" alt="Twelve lighting lines for the same 3D scene"></a><br>
+<b><a href="https://x.com/antisleepmode/status/2134695337935937590">Twelve lighting lines for the same 3D scene</a></b><br>
+Twelve one-line lighting prompts for GPT-6.3 Astra. The author relights the same snowman, trees and camera, and asks the model to change only light, sky and fog.<br>
+<sub>给 GPT-6.3 Astra 的十二句灯光提示。作者用同一座雪人、同一排树和同一机位，只改光、天空和雾。</sub><br>
+<a href="https://x.com/antisleepmode">@antisleepmode</a>
+<br><a href="https://x.com/antisleepmode/status/2134695337935937590">Post</a> · 2026-12-20
+</td>
 <td width="33%" valign="top">
 <a id="sorenxet-721968"></a>
 <a href="https://x.com/sorenxet/status/2134398361897721968"><img src="https://pbs.twimg.com/amplify_video_thumb/2134393443564634112/img/nz2unFxa77XMrCQM.jpg" width="240" alt="Jade Passage, a photoreal trip through a limestone gorge"></a><br>
@@ -67,6 +86,8 @@ Review the shot in motion at full resolution, check the nearest leaves, the fart
 
 Full source code, storyboard and 4K film ↓</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="cagkankantarci-670977"></a>
 <a href="https://x.com/cagkankantarci/status/2131752683010670977"><img src="https://pbs.twimg.com/amplify_video_thumb/2131737512221487105/img/AoW2HbOZyR4ePUGd.jpg" width="240" alt="A Bosphorus ferry captain scene from one sentence"></a><br>
@@ -86,8 +107,6 @@ An MIT-licensed skill pack for making video in code with GPT-6.3 Astra and other
 <a href="https://x.com/wfg8888">@wfg8888</a>
 <br><a href="https://x.com/wfg8888/status/2134613785218601150">Post</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kunal-twts-711037"></a>
 <a href="https://x.com/kunal_twts/status/2131724956014711037"><img src="https://pbs.twimg.com/amplify_video_thumb/2131724541898674176/img/ulE8N4V6C3JFTe48.jpg" width="240" alt="Cinematic flight over a 1909 mining headframe site"></a><br>
@@ -98,6 +117,8 @@ An 18-second cinematic shot of the twin headframes at Loos-en-Gohelle, intact as
 <br><a href="https://x.com/kunal_twts/status/2131724956014711037">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>The twin 75 m lattice headframes of Fosse no 15-15 bis at Loos-en-Gohelle, first intact as built in 1909</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="xsuchanti-065794"></a>
 <a href="https://x.com/xsuchanti/status/2131733291804065794"><img src="https://pbs.twimg.com/amplify_video_thumb/2131732849938337793/img/hhR03HdUF-Erld8x.jpg" width="240" alt="An AI slop video, the first prompt tried"></a><br>
@@ -118,8 +139,6 @@ A 30-second sci-fi short set in the Nantianmen Project, where a drone flies thro
 <br><a href="https://x.com/zhu185178/status/2131674578925584455">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>请以“南天门计划”为背景，制作一部30秒左右的科幻动画短片</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ai-teikoku-341375"></a>
 <a href="https://x.com/ai_teikoku/status/2131555385811341375"><img src="https://pbs.twimg.com/amplify_video_thumb/2131555284053336064/img/M5y3h_ew6UpU9Ox-.jpg" width="240" alt="A 3-minute fantasy manga video"></a><br>
@@ -130,6 +149,8 @@ A 3-minute action fantasy manga video with speech bubbles; the author says the f
 <br><a href="https://x.com/ai_teikoku/status/2131555385811341375">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>題材はお任せで、吹き出し付きのアクション多めのファンタジー漫画動画を作って</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="hajimetwi3-399138"></a>
 <a href="https://x.com/hajimetwi3/status/2131660409761399138"><img src="https://pbs.twimg.com/amplify_video_thumb/2131660049726738432/img/q0O6gVQorT8iwQqY.jpg" width="240" alt="A AAA-grade campfire in one HTML file"></a><br>
@@ -150,8 +171,6 @@ A 48-second piece from the prompt to show love without words; the author says it
 <br><a href="https://x.com/TheXSami/status/2131667096740245705">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>show me what love looks like without words</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hsprafrique-308580"></a>
 <a href="https://x.com/hsprafrique/status/2131783285118308580"><img src="https://pbs.twimg.com/amplify_video_thumb/2131783146366550016/img/_dbnfbaJ85SLAnBB.jpg" width="240" alt="A cat pushing a glass, with sound"></a><br>
@@ -162,6 +181,8 @@ A 26-second clip from the prompt of a cat pushing a glass; the author says it sh
 <br><a href="https://x.com/hsprafrique/status/2131783285118308580">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>show a cat pushing a glass</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="majin-appsheet-584247"></a>
 <a href="https://x.com/Majin_AppSheet/status/2131646494197584247"><img src="https://pbs.twimg.com/amplify_video_thumb/2131645427934244864/img/ccX_kbnoZDlUrvkR.jpg" width="240" alt="An avatar's motion polished in one round"></a><br>
@@ -182,8 +203,6 @@ A 21-second simulated drone flyover of the Great Wall after snowfall; the author
 <br><a href="https://x.com/skynet_tiantian/status/2131707291863044427">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>模拟无人机航拍，做一个下雪后万里长城的视频，使用Blender ，要求震撼一下我，惊艳一下我。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="0chob-320481"></a>
 <a href="https://x.com/0chob/status/2130341414584320481"><img src="https://pbs.twimg.com/amplify_video_thumb/2130281503359741952/img/m7uytf3GguQsMSBX.jpg" width="240" alt="The Colosseum built from a single photo"></a><br>
@@ -194,6 +213,8 @@ A 21-second Colosseum scene built from one photo with one prompt and no second t
 <br><a href="https://x.com/0chob/status/2130341414584320481">Post</a> · 2026-12-08
 <details><summary>Prompt</summary><p>build the Colosseum from a single photo, the way Rome did it in 70 AD</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="geekcatx-130929"></a>
 <a href="https://x.com/GeekCatX/status/2131616779030130929"><img src="https://pbs.twimg.com/amplify_video_thumb/2131616124492296192/img/u44sOrShz9Lb6CzJ.jpg" width="240" alt="A 15-second motion design portfolio from one prompt"></a><br>
@@ -214,8 +235,6 @@ A 20-second motion-graphics launch video for an open-source project, jev-browser
 <br><a href="https://x.com/hqmank/status/2131965904611336278">Post</a> · 2026-12-13
 <details><summary>Prompt</summary><p>Make a dynamic 20-second motion graphics launch video for my open-source project jev-browser-skill</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ayu-ai-0912-583051"></a>
 <a href="https://x.com/Ayu_AI_0912/status/2131940923269583051"><img src="https://pbs.twimg.com/amplify_video_thumb/2131775065830424577/img/9_Tp5HCdiKGhSp1Q.jpg" width="240" alt="A dive from space to Tokyo Skytree at night"></a><br>
@@ -226,6 +245,8 @@ A Three.js shot that dives from space to Earth and then circles Tokyo Skytree at
 <br><a href="https://x.com/Ayu_AI_0912/status/2131940923269583051">Post</a> · 2026-12-13
 <details><summary>Prompt</summary><p>Three.jsで宇宙から地球にダイブして、夜の東京スカイツリーをドローンでぐるっと一周する</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="zentrixhq-955735"></a>
 <a href="https://x.com/ZentrixHQ/status/2132063253068955735"><img src="https://pbs.twimg.com/amplify_video_thumb/2132060931320336385/img/VHQOUbwbVXm0e9m8.jpg" width="240" alt="A 1990s home-video style horror short"></a><br>
@@ -246,8 +267,6 @@ A 3:38 code-made video of Bitcoin's price history from day one; the author says 
 <br><a href="https://x.com/PhyrexNi/status/2132037236413579607">Post</a> · 2026-12-13
 <details><summary>Prompt</summary><p>帮我用代码生成一段视频，内容是 BTC 的价格从第一天开始一直到现在的走势，标记上重点环节</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="enesozcanileai-206089"></a>
 <a href="https://x.com/enesozcanileai/status/2131781339867206089"><img src="https://pbs.twimg.com/amplify_video_thumb/2131781294468009984/img/By2GbG7r-BTciF1Q.jpg" width="240" alt="A walkable 3D house from just a floor plan"></a><br>
@@ -258,6 +277,8 @@ A 15-second video of a house you walk through with WASD, which the author says r
 <br><a href="https://x.com/enesozcanileai/status/2131781339867206089">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>İçinde WASD ile gezilen 3B ev modelle</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="sammy-capital-992640"></a>
 <a href="https://x.com/sammy_capital/status/2132089370416992640"><img src="https://pbs.twimg.com/amplify_video_thumb/2132086266749399040/img/L4VHlWxRihFT3dPZ.jpg" width="240" alt="An Amalfi cliffside villa with an infinity pool"></a><br>
@@ -278,8 +299,6 @@ A 5-second 4K flipbook-style animation that keeps the line art. The author says 
 <br><a href="https://x.com/hii_roto/status/2131618061816078635">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>パラパラ漫画みたいな、手書き感あるリミテッドアニメーションに仕上げて。線画を維持してください。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="maymunakli-488561"></a>
 <a href="https://x.com/maymunakli/status/2131852518036488561"><img src="https://pbs.twimg.com/amplify_video_thumb/2131851994360868864/img/slb0IbIw9Z1gT7Hw.jpg" width="240" alt="A Turkish delight plate that sheds its powdered sugar"></a><br>
@@ -290,6 +309,8 @@ Made from a one-line request for a plate of Turkish delight whose powdered sugar
 <br><a href="https://x.com/maymunakli/status/2131852518036488561">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>Fırlatınca üstündeki pudra şekeri dökülen lokum tabağı yap</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nalltama-505614"></a>
 <a href="https://x.com/nalltama/status/2131716515460505614"><img src="https://pbs.twimg.com/amplify_video_thumb/2131716476747030528/img/N1_Jjb41dObvUmqJ.jpg" width="240" alt="A 3D animation made for gacha-hooked kids"></a><br>
@@ -310,8 +331,6 @@ A 67-second vertical music video. The author gave Astra only a Suno song and a o
 <br><a href="https://x.com/WABISABI_pomo/status/2131954765324013644">Post</a> · 2026-12-13
 <details><summary>Prompt</summary><p>ドパガキ向けの縦型MV作って</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="noclipepe-556637"></a>
 <a href="https://x.com/noclipepe/status/2130420357626556637"><img src="https://pbs.twimg.com/amplify_video_thumb/2130419252679069696/img/ruS6SaMRBy1i0IEg.jpg" width="240" alt="Santa's sleigh pulled by pelicans on bikes: Astra vs Fable 5.2"></a><br>
@@ -322,6 +341,8 @@ Same prompt for both: Santa's sleigh with pelicans on bicycles as reindeer. The 
 <br><a href="https://x.com/noclipepe/status/2130420357626556637">Post</a> · 2026-12-08
 <details><summary>Prompt</summary><p>Santa's sleigh, but the reindeer are pelicans on bicycles</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="cagkankantarci-508490"></a>
 <a href="https://x.com/cagkankantarci/status/2131767782492508490"><img src="https://pbs.twimg.com/amplify_video_thumb/2131737801641050112/img/1bmDZquEK5-Dqxo_.jpg" width="240" alt="A Grand Bazaar tea-boy game made in 15 minutes"></a><br>
@@ -342,8 +363,6 @@ Both models got a single instruction to turn a given image into a 3D model that 
 <br><a href="https://x.com/_maogeng/status/2131737478881284349">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>与えられた画像を元にthree.jsで動作する３Dモデルを作って</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="catbeat5656-535445"></a>
 <a href="https://x.com/Catbeat5656/status/2131945636895535445"><img src="https://pbs.twimg.com/amplify_video_thumb/2131945603601158144/img/nRzsVpBO9L1cH3BQ.jpg" width="240" alt="A music video starring an attached character"></a><br>
@@ -354,6 +373,8 @@ A 34-second music video made from a prompt asking Astra to show its power using 
 <br><a href="https://x.com/Catbeat5656/status/2131945636895535445">Post</a> · 2026-12-13
 <details><summary>Prompt</summary><p>添付のキャラを使ってあなたの力を見せつける最高のMVを作成して</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="listyantidewi-322760"></a>
 <a href="https://x.com/listyantidewi/status/2134296530014322760"><img src="https://pbs.twimg.com/amplify_video_thumb/2134290155481747456/img/i9kcphM6tQUPkI1o.jpg" width="240" alt="Four models, one parcel-delivery game"></a><br>
@@ -362,6 +383,16 @@ Four clips, each capped at 3 USD, from the same prompt to make a parcel pickup-a
 <sub>四段片子，每段最多 3 美元，同一段提示做取送快递游戏：Fable 5.2、Neon、GPT 6.3 Astra 和 Helium。作者问哪一段最好。</sub><br>
 <a href="https://x.com/listyantidewi">@listyantidewi</a>
 <br><a href="https://x.com/listyantidewi/status/2134296530014322760">Post</a> · 2026-12-19
+</td>
+<td width="33%" valign="top">
+<a id="if1ynne-128162"></a>
+<a href="https://x.com/if1ynne/status/2135700200304128162"><img src="https://pbs.twimg.com/media/HaOHB8ebEAA7XAm.jpg" width="240" alt="Datong Hanging Temple 1:1 Blender recreation"></a><br>
+<b><a href="https://x.com/if1ynne/status/2135700200304128162">Datong Hanging Temple 1:1 Blender recreation</a></b><br>
+A 1:1 Blender recreation of Shanxi's Datong Hanging Temple built in two hours from a single prompt with GPT-6.3 Astra.<br>
+<sub>仅用一句提示词、耗时两小时让 GPT-6.3 Astra 在 Blender 中 1:1 复刻山西大同悬空寺。</sub><br>
+<a href="https://x.com/if1ynne">@if1ynne</a>
+<br><a href="https://x.com/if1ynne/status/2135700200304128162">Post</a> · 2026-12-23
+<details><summary>Prompt</summary><p>帮我用 Blender 1:1 精细复刻山西大同悬空寺。</p></details>
 </td>
 <td width="33%" valign="top">
 <a id="suzacque-339094"></a>
@@ -764,6 +795,16 @@ A 30-second shot from the prompt Chase the eclipse; the author says the whole sh
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="_vasilievich_-568411"></a>
+<a href="https://x.com/_Vasilievich_/status/2135868309463568411"><img src="https://pbs.twimg.com/amplify_video_thumb/2135867913269547009/img/mZRbGr2OoOeWbeQl.jpg" width="240" alt="Rainy night F1 final lap: Opus 5.6 vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/_Vasilievich_/status/2135868309463568411">Rainy night F1 final lap: Opus 5.6 vs GPT-6.3 Astra</a></b><br>
+A same-prompt comparison of Claude Opus 5.6 and GPT-6.3 Astra rendering rain spray, wet asphalt reflections, and cockpit cameras on a final F1 lap.<br>
+<sub>用同一提示词对比 Claude Opus 5.6 与 GPT-6.3 Astra 在雨夜 F1 决赛圈中的水雾、湿地反光与驾驶舱镜头。</sub><br>
+<a href="https://x.com/_Vasilievich_">@_Vasilievich_</a>
+<br><a href="https://x.com/_Vasilievich_/status/2135868309463568411">Post</a> · 2026-12-24
+<details><summary>Prompt</summary><p>night F1 race in the rain, final lap.</p></details>
+</td>
+<td width="33%" valign="top">
 <a id="shields-pikes-880576"></a>
 <a href="https://x.com/shields_pikes/status/2131538199503880576"><img src="https://pbs.twimg.com/amplify_video_thumb/2131538177127276544/img/9k_MkkLMo26A6Rdq.jpg" width="240" alt="A promo video for the author's new book"></a><br>
 <b><a href="https://x.com/shields_pikes/status/2131538199503880576">A promo video for the author's new book</a></b><br>
@@ -787,6 +828,8 @@ A 12-second vertical photoreal video; the author says no video generation AI was
 12秒にして。
 アスペクト比は縦長（4:5）</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="kouketsuregalia-758973"></a>
 <a href="https://x.com/KouketsuRegalia/status/2131697519373758973"><img src="https://pbs.twimg.com/amplify_video_thumb/2131697495671738368/img/uPwtJrrxCfewC3ZD.jpg" width="240" alt="A 15-second music-video-style clip"></a><br>
@@ -797,8 +840,6 @@ A 15-second music-video-style clip made from two source images and the prompt 't
 <br><a href="https://x.com/KouketsuRegalia/status/2131697519373758973">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>この世界に正義はない蹂躙のみ</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="furoku-570876"></a>
 <a href="https://x.com/furoku/status/2131908350170570876"><img src="https://pbs.twimg.com/amplify_video_thumb/2131906484468584449/img/t_gCBrAGg0W7BIAP.jpg" width="240" alt="A 3D dress-up built from iPhone videos"></a><br>
@@ -808,6 +849,28 @@ A 10-second 3D dress-up made from iPhone videos of the author's body and face; t
 <a href="https://x.com/furoku">@furoku</a>
 <br><a href="https://x.com/furoku/status/2131908350170570876">Post</a> · 2026-12-13
 <details><summary>Prompt</summary><p>３Dの着せ替え作っといて</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="keithjmenezes-195812"></a>
+<a href="https://x.com/keithjmenezes/status/2135569453698195812"><img src="https://pbs.twimg.com/amplify_video_thumb/2135569082544242688/img/uDftJjV8NfSUpVwl.jpg" width="240" alt="Open-world mashup browser game for personal site"></a><br>
+<b><a href="https://x.com/keithjmenezes/status/2135569453698195812">Open-world mashup browser game for personal site</a></b><br>
+An open-world browser game built for the author's website using GPT-6.3 Astra and Claude Opus 5.6.<br>
+<sub>用 GPT-6.3 Astra 与 Claude Opus 5.6 为个人网站打造的开放世界小游戏。</sub><br>
+<a href="https://x.com/keithjmenezes">@keithjmenezes</a>
+<br><a href="https://x.com/keithjmenezes/status/2135569453698195812">Post</a> · 2026-12-23
+<details><summary>Prompt</summary><p>&quot;Dune, mario kart, gta 5, lego starwars and fuck it maybe minecraft too. Add my office, Melbourne, Times Square and the solar system.&quot;</p></details>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="miso_bits-821195"></a>
+<a href="https://x.com/miso_bits/status/2135776625014821195"><img src="https://pbs.twimg.com/amplify_video_thumb/2135776534363344896/img/qWuTc2I-Zk3yDxxs.jpg" width="240" alt="Goku saves Nanami from Mahito crossover anime clip"></a><br>
+<b><a href="https://x.com/miso_bits/status/2135776625014821195">Goku saves Nanami from Mahito crossover anime clip</a></b><br>
+A Dragon Ball × Jujutsu Kaisen crossover anime clip where Goku saves Nanami from Mahito, created with GPT-6.3 Astra and Kling 4.5 with prompt included.<br>
+<sub>用 GPT-6.3 Astra 与 Kling 4.5 制作的超赛 4 悟空救下七海的跨界动漫短片，并附完整提示词。</sub><br>
+<a href="https://x.com/miso_bits">@miso_bits</a>
+<br><a href="https://x.com/miso_bits/status/2135776625014821195">Post</a> · 2026-12-24
+<details><summary>Prompt</summary><p>Super Saiyan 4 Goku appears in Shibuya station seconds before Mahito kills Nanami. He catches Mahito’s hand, effortlessly counters his attacks and teleports Nanami to a tropical beach in Malaysia. Goku gives him a Senzu Bean, healing his wounds. Cinematic anime choreography, fluid combat, emotional close-ups and a peaceful ending</p></details>
 </td>
 <td width="33%" valign="top">
 <a id="andrei-9527-025377"></a>
@@ -948,6 +1011,17 @@ Both models got the same Three.js prompt, a snowboarder dropping from a helicopt
 <details><summary>Prompt</summary><p>a snowboarder drops out of a helicopter and outruns an avalanche into a village at night. three.js, 16 seconds</p></details>
 </td>
 <td width="33%" valign="top">
+<a id="gorden_sun-258304"></a>
+<a href="https://x.com/Gorden_Sun/status/2135782599566258304"><img src="https://pbs.twimg.com/amplify_video_thumb/2135781746692296704/img/-E2UnsFl00qBx0zN.jpg" width="240" alt="Reverse-prompting video clips with GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/Gorden_Sun/status/2135782599566258304">Reverse-prompting video clips with GPT-6.3 Astra</a></b><br>
+A prompt and workflow for using GPT-6.3 Astra to reverse-engineer video generation prompts for Kling 4.5, outperforming Gemini.<br>
+<sub>分享用 GPT-6.3 Astra 反推视频提示词的实测体会与完整反推提示词，作者表示效果明显优于 Gemini。</sub><br>
+<a href="https://x.com/Gorden_Sun">@Gorden_Sun</a>
+<br><a href="https://x.com/Gorden_Sun/status/2135782599566258304">Post</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="dredd0x-997501"></a>
 <a href="https://x.com/Dredd0x/status/2129953873376997501"><img src="https://pbs.twimg.com/amplify_video_thumb/2129953665608007681/img/8KdtJJmPCliZxv05.jpg" width="240" alt="Giving a book character his beloved, vs Opus 5.6"></a><br>
 <b><a href="https://x.com/Dredd0x/status/2129953873376997501">Giving a book character his beloved, vs Opus 5.6</a></b><br>
@@ -957,8 +1031,6 @@ Both models got one book illustration and the prompt &quot;Now make him his belo
 <br><a href="https://x.com/Dredd0x/status/2129953873376997501">Post</a> · 2026-12-07
 <details><summary>Prompt</summary><p>Now make him his beloved.</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="42-gravity-389615"></a>
 <a href="https://x.com/42_gravity/status/2131507813952389615"><img src="https://pbs.twimg.com/amplify_video_thumb/2131507716858540033/img/VxWv3SCz8LzPWd0B.jpg" width="240" alt="A 3-minute star-collapse movie on Max"></a><br>
@@ -979,6 +1051,8 @@ Asked for a 16:9 video that best shows its charm, the model made an 18-second pi
 <br><a href="https://x.com/chankostin/status/2131504654685208843">Post</a> · 2026-12-11
 <details><summary>Prompt</summary><p>自分の魅力がいちばん伝わる動画を16:9で作って</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="vivienyxxx-491053"></a>
 <a href="https://x.com/Vivienyxxx/status/2132118500311491053"><img src="https://pbs.twimg.com/amplify_video_thumb/2132118199340785664/img/9gI2thiXl19RWOcP.jpg" width="240" alt="A sound-led video made in pure code"></a><br>
@@ -989,8 +1063,6 @@ A 32-second video, picture and sound, which the author says used no online asset
 <br><a href="https://x.com/Vivienyxxx/status/2132118500311491053">Post</a> · 2026-12-13
 <details><summary>Prompt</summary><p>以声音为主线，让声音带动画面。 不允许使用本机其他视频制作工具</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ethanm876-908079"></a>
 <a href="https://x.com/Ethanm876/status/2130330579807908079"><img src="https://pbs.twimg.com/amplify_video_thumb/2130330447930691584/img/alY0fVEKPQ1mhjDv.jpg" width="240" alt="Building Stonehenge from a photo, vs Opus 5.6"></a><br>
@@ -1011,6 +1083,8 @@ In an early-access test, Opus 5.6 and GPT-6.3 Astra each got one photo and the p
 <br><a href="https://x.com/0xzeiv/status/2130703459213074839">Post</a> · 2026-12-09
 <details><summary>Prompt</summary><p>make them in 3D</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jchammond-459288"></a>
 <a href="https://x.com/Jchammond_/status/2131490937201459288"><img src="https://pbs.twimg.com/amplify_video_thumb/2131490742921269248/img/OZ7ckqJ1N-juWPq8.jpg" width="240" alt="A purchase celebration animation screen"></a><br>
@@ -1021,8 +1095,6 @@ A short animated thank-you-for-your-purchase screen; the author says the only in
 <br><a href="https://x.com/Jchammond_/status/2131490937201459288">Post</a> · 2026-12-11
 <details><summary>Prompt</summary><p>build a really fun celebration kind of animation screen for the user</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mika-systems-515655"></a>
 <a href="https://x.com/mika_systems/status/2131505029903515655"><img src="https://pbs.twimg.com/amplify_video_thumb/2131502438431559680/img/15YGhwlZOTIxNfyl.jpg" width="240" alt="An iOS app built by a four-model team"></a><br>
@@ -1043,6 +1115,8 @@ A 42-second short, In a Blink, from a deliberately vague prompt; the author says
 <br><a href="https://x.com/fjshlx56/status/2131600131728547988">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>你现在自由发挥，做一个能让人震惊瘫坐的成果给我。</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="andreysuperior-160151"></a>
 <a href="https://x.com/andreysuperior/status/2134798034211160151"><img src="https://pbs.twimg.com/amplify_video_thumb/2134797884432191488/img/CDhXgLHZ5zADGGzO.jpg" width="240" alt="Four prompts, one mountain giant"></a><br>
@@ -1051,6 +1125,26 @@ The same mountain giant, four tries with GPT-6.3 Astra. The author says they onl
 <sub>同一个山巨人，用 GPT-6.3 Astra 试了四次。作者说只加了镜头、水的物理和卡点，第四次比第一次更像电影镜头。四段提示在回复里。</sub><br>
 <a href="https://x.com/andreysuperior">@andreysuperior</a>
 <br><a href="https://x.com/andreysuperior/status/2134798034211160151">Post</a> · 2026-12-20
+</td>
+<td width="33%" valign="top">
+<a id="harisanthosh9-193153"></a>
+<a href="https://x.com/harisanthosh9/status/2135718112746193153"><img src="https://pbs.twimg.com/amplify_video_thumb/2135718093234253824/img/mYdoeuwo9z7FW-TR.jpg" width="240" alt="Single-HTML neon cyberpunk pinball: Opus 5.6 vs Astra"></a><br>
+<b><a href="https://x.com/harisanthosh9/status/2135718112746193153">Single-HTML neon cyberpunk pinball: Opus 5.6 vs Astra</a></b><br>
+A zero-retry one-shot comparison of Claude Opus 5.6 and GPT-6.3 Astra building a playable neon cyberpunk pinball game in a single HTML file.<br>
+<sub>零重试一次生成对比 Claude Opus 5.6 与 GPT-6.3 Astra 用单个 HTML 文件编写可玩赛博朋克弹球游戏。</sub><br>
+<a href="https://x.com/harisanthosh9">@harisanthosh9</a>
+<br><a href="https://x.com/harisanthosh9/status/2135718112746193153">Post</a> · 2026-12-23
+<details><summary>Prompt</summary><p>build a playable neon cyberpunk pinball game in a single HTML file.</p></details>
+</td>
+<td width="33%" valign="top">
+<a id="ulviyes-712412"></a>
+<a href="https://x.com/ulviyes/status/2135786262707712412"><img src="https://pbs.twimg.com/amplify_video_thumb/2135741235339952129/img/LB20Ropf_VMVStcz.jpg" width="240" alt="Cozy Japanese village 3D game: Astra (11m) vs Opus (22m)"></a><br>
+<b><a href="https://x.com/ulviyes/status/2135786262707712412">Cozy Japanese village 3D game: Astra (11m) vs Opus (22m)</a></b><br>
+A same-prompt comparison of GPT-6.3 Astra (11 minutes) and Claude Opus 5.6 (22 minutes) building a cozy 3D Japanese village game at sunset.<br>
+<sub>用同一提示词对比 GPT-6.3 Astra（11 分钟）与 Claude Opus 5.6（22 分钟）制作夕阳水面倒影日式乡村 3D 游戏。</sub><br>
+<a href="https://x.com/ulviyes">@ulviyes</a>
+<br><a href="https://x.com/ulviyes/status/2135786262707712412">Post</a> · 2026-12-24
+<details><summary>Prompt</summary><p>Create a cozy 3D game with a Japanese village, a sunset, and realistic water reflections.</p></details>
 </td>
 </tr>
 <tr>
@@ -1097,6 +1191,16 @@ A landing page for a concept browser, Arc-inspired and minimal, made while tryin
 <details><summary>Prompt</summary><p>Design a landing page for a concept, Arc-inspired, modern yet minimalist browser.</p></details>
 </td>
 <td width="33%" valign="top">
+<a id="tanisha33354532-314436"></a>
+<a href="https://x.com/Tanisha33354532/status/2135770485229314436"><img src="https://pbs.twimg.com/amplify_video_thumb/2135770456733159424/img/x18gxDIUFTrm1EV3.jpg" width="240" alt="3D restaurant environment from a single prompt"></a><br>
+<b><a href="https://x.com/Tanisha33354532/status/2135770485229314436">3D restaurant environment from a single prompt</a></b><br>
+A 3D restaurant environment generated from the prompt 'create restaurant environment' with GPT-6.3 Astra.<br>
+<sub>用 GPT-6.3 Astra 根据单句提示词生成的 3D 餐厅场景。</sub><br>
+<a href="https://x.com/Tanisha33354532">@Tanisha33354532</a>
+<br><a href="https://x.com/Tanisha33354532/status/2135770485229314436">Post</a> · 2026-12-24
+<details><summary>Prompt</summary><p>create restaurant environment</p></details>
+</td>
+<td width="33%" valign="top">
 <a id="lomdaso-367326"></a>
 <a href="https://x.com/lomdaso/status/2129597557265367326"><img src="https://pbs.twimg.com/amplify_video_thumb/2129581091505807360/img/fg-__1rpWnvp4nJV.jpg" width="240" alt="Eiffel Tower from one photo, vs Opus 5.6"></a><br>
 <b><a href="https://x.com/lomdaso/status/2129597557265367326">Eiffel Tower from one photo, vs Opus 5.6</a></b><br>
@@ -1106,6 +1210,8 @@ Both models got the same prompt to build the Eiffel Tower from one photo; a 21-s
 <br><a href="https://x.com/lomdaso/status/2129597557265367326">Post</a> · 2026-12-06
 <details><summary>Prompt</summary><p>build the Eiffel Tower from one photo</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="guntherwrite-096632"></a>
 <a href="https://x.com/GuntherWrite/status/2131526622432096632"><img src="https://pbs.twimg.com/amplify_video_thumb/2131525417194397696/img/Qa4MU5kXD5ver-EJ.jpg" width="240" alt="A car on a highway with an orbiting camera"></a><br>
@@ -1116,8 +1222,6 @@ A 10-second Blender render of a car on a highway with the camera circling it, fr
 <br><a href="https://x.com/GuntherWrite/status/2131526622432096632">Post</a> · 2026-12-11
 <details><summary>Prompt</summary><p>Create a video of a modern car driving down a highway with the camera orbiting around it. Make it as realistic as possible</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="kureakurea01-000928"></a>
 <a href="https://x.com/kureakurea01/status/2131538314843000928"><img src="https://pbs.twimg.com/amplify_video_thumb/2131538286971895808/img/T3x6FLPWZVcLZtM-.jpg" width="240" alt="A shooter game UI and HUD set"></a><br>
@@ -1138,6 +1242,8 @@ A 12-second clip from a request to make two videos using its full ability, one o
 <br><a href="https://x.com/PAPS1299315/status/2131511342746271809">Post</a> · 2026-12-11
 <details><summary>Prompt</summary><p>あなたの力を試したいので、あなたの能力を最大限に活かして、動画を2本作成してください。</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="baxiomai-056883"></a>
 <a href="https://x.com/BaxiomAi/status/2131552678430056883"><img src="https://pbs.twimg.com/amplify_video_thumb/2131552308672778241/img/R9JTX3vNldnvy1yC.jpg" width="240" alt="A 2-minute video from a tweet link"></a><br>
@@ -1148,8 +1254,6 @@ Given a Dan Koe tweet link and a casual prompt, the model made a 2-minute key-id
 <br><a href="https://x.com/BaxiomAi/status/2131552678430056883">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>以 Dan Koe 的视角，做一个 2 分钟的核心观点视频，模拟 Dan Koe 的人物，其他你自己想。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="gavinpurcell-014765"></a>
 <a href="https://x.com/gavinpurcell/status/2131559222446014765"><img src="https://pbs.twimg.com/amplify_video_thumb/2131558923534757888/img/N74qDAJHDiRax5IO.jpg" width="240" alt="A vertical video from an open-ended prompt"></a><br>
@@ -1170,6 +1274,8 @@ A pelican riding a bicycle: the author says the static SVG came out in one go an
 <br><a href="https://x.com/lixf888/status/2131727568734953614">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>Generate an SVG of a pelican riding a bicycle</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mikumiku-aloha-884518"></a>
 <a href="https://x.com/mikumiku_aloha/status/2131550295645884518"><img src="https://pbs.twimg.com/amplify_video_thumb/2131549418705076224/img/loh89uKtKnnBS99a.jpg" width="240" alt="Critiquing the author's own music video"></a><br>
@@ -1180,8 +1286,16 @@ Given the author's own music video, the model returned a version with overlaid n
 <br><a href="https://x.com/mikumiku_aloha/status/2131550295645884518">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>映像表現技法の分析と改善点を記述した説明を分かりやすくオーバーラップさせた動画を生成して</p></details>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="itnavi2022-255416"></a>
+<a href="https://x.com/itnavi2022/status/2135711061907255416"><img src="https://pbs.twimg.com/media/HaORuJoaAAAU9S3.jpg" width="240" alt="Typography poster design: Opus 5.6 vs GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/itnavi2022/status/2135711061907255416">Typography poster design: Opus 5.6 vs GPT-6.3 Astra</a></b><br>
+A same-prompt graphic design comparison testing Claude Opus 5.6 against GPT-6.3 Astra on creating a stylish typography poster.<br>
+<sub>用同一提示词对比 Claude Opus 5.6 与 GPT-6.3 Astra 制作带文字的平面海报设计审美。</sub><br>
+<a href="https://x.com/itnavi2022">@itnavi2022</a>
+<br><a href="https://x.com/itnavi2022/status/2135711061907255416">Post</a> · 2026-12-23
+<details><summary>Prompt</summary><p>文字入りのかっこいいデザインで、GPT-6.3 Astraの文字入りポスターを描いて</p></details>
+</td>
 <td width="33%" valign="top">
 <a id="dredd0x-212844"></a>
 <a href="https://x.com/Dredd0x/status/2130666342500212844"><img src="https://pbs.twimg.com/amplify_video_thumb/2130666275869495296/img/P2oymNiaNqLBhHwp.jpg" width="240" alt="Build it from a photo, vs Opus 5.6 (test 4)"></a><br>
@@ -1192,6 +1306,8 @@ In an early-access test, both models got the same photo and the prompt 'build it
 <br><a href="https://x.com/Dredd0x/status/2130666342500212844">Post</a> · 2026-12-09
 <details><summary>Prompt</summary><p>build it from scratch</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="themianoo-183012"></a>
 <a href="https://x.com/themianoo/status/2131567462026183012"><img src="https://pbs.twimg.com/amplify_video_thumb/2131552600206266368/img/gfmTzx0dYs7eyAWh.jpg" width="240" alt="Oracle Descends, a 3D animation"></a><br>
@@ -1212,8 +1328,6 @@ An 84-second photorealistic 3D scene of a car factory at night, cut away and flo
 <br><a href="https://x.com/sjparthi93/status/2130992280911872391">Post</a> · 2026-12-10
 <details><summary>Prompt</summary><p>Build a cinematic, photorealistic 3D diorama of an automated car factory at night</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="emptiset-087309"></a>
 <a href="https://x.com/emptiset/status/2131491096069087309"><img src="https://pbs.twimg.com/amplify_video_thumb/2131490232365367296/img/ZIPRROoznpx-VPjW.jpg" width="240" alt="A GameCutPro promo video from one sentence"></a><br>
@@ -1223,122 +1337,6 @@ A 30-second promo for the author's editing tool GameCutPro; the model generated 
 <a href="https://x.com/emptiset">@emptiset</a>
 <br><a href="https://x.com/emptiset/status/2131491096069087309">Post</a> · 2026-12-11
 <details><summary>Prompt</summary><p>帮我做一个 GameCutPro 宣传视频</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="aifindr-945604"></a>
-<a href="https://x.com/aifindr/status/2131184976833945604"><img src="https://pbs.twimg.com/amplify_video_thumb/2131184909037232128/img/JQAxrj_NzEyCWRNk.jpg" width="240" alt="A drone flight over a Christmas market, two models"></a><br>
-<b><a href="https://x.com/aifindr/status/2131184976833945604">A drone flight over a Christmas market, two models</a></b><br>
-Both models got one Three.js prompt for a 20-second night drone flight over a Christmas market; this clip compares the results.<br>
-<sub>两个模型用同一个 Three.js 提示词做 20 秒夜间圣诞集市无人机飞行；这段视频做对比。</sub><br>
-<a href="https://x.com/aifindr">@aifindr</a>
-<br><a href="https://x.com/aifindr/status/2131184976833945604">Post</a> · 2026-12-11
-<details><summary>Prompt</summary><p>a drone flight over a christmas market at night. three.js, 20 seconds</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="devafter5-717702"></a>
-<a href="https://x.com/DevAfter5/status/2131503409727717702"><img src="https://pbs.twimg.com/amplify_video_thumb/2131503317138194432/img/ntUHxYl-Peca2ckb.jpg" width="240" alt="A 5-second TikTok-style reel from Astra light"></a><br>
-<b><a href="https://x.com/DevAfter5/status/2131503409727717702">A 5-second TikTok-style reel from Astra light</a></b><br>
-A 5-second TikTok-style reel of a woman looking shocked at a device, from a one-line request to the light version.<br>
-<sub>一段 5 秒的 TikTok 风格短视频：女子盯着设备露出惊讶，来自对 light 版本的一句要求。</sub><br>
-<a href="https://x.com/DevAfter5">@DevAfter5</a>
-<br><a href="https://x.com/DevAfter5/status/2131503409727717702">Post</a> · 2026-12-11
-<details><summary>Prompt</summary><p>Create a 5 second tiktok style reel with a woman looking at a device shocked and saying</p></details>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="dzoni-exe-262650"></a>
-<a href="https://x.com/Dzoni_exe/status/2131485252451262650"><img src="https://pbs.twimg.com/amplify_video_thumb/2131485002525282304/img/-dbIvJ_SJRYrFoRg.jpg" width="240" alt="A water park inside an orange, two models"></a><br>
-<b><a href="https://x.com/Dzoni_exe/status/2131485252451262650">A water park inside an orange, two models</a></b><br>
-Both models were asked to slice an orange open and reveal a tiny water park with riders on slides; the author says Astra took 21 minutes and Opus 5.6 took 37.<br>
-<sub>两个模型都要把橙子切开，露出里面有小人玩滑梯的迷你水上乐园；作者说 Astra 用了 21 分钟，Opus 5.6 用了 37 分钟。</sub><br>
-<a href="https://x.com/Dzoni_exe">@Dzoni_exe</a>
-<br><a href="https://x.com/Dzoni_exe/status/2131485252451262650">Post</a> · 2026-12-11
-<details><summary>Prompt</summary><p>slice an orange open and reveal a miniature water park inside, with tiny people riding the slides.</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="mattbyrom-983522"></a>
-<a href="https://x.com/mattbyrom/status/2131512700437983522"><img src="https://pbs.twimg.com/amplify_video_thumb/2131512603566338048/img/0iL7XR0B4vx_ZN2y.jpg" width="240" alt="A Wallace and Gromit style Christmas clip"></a><br>
-<b><a href="https://x.com/mattbyrom/status/2131512700437983522">A Wallace and Gromit style Christmas clip</a></b><br>
-A funny 10-second Christmas video in Wallace and Gromit style; the author says it took 10 minutes 18 seconds.<br>
-<sub>一段 10 秒、华莱士与格罗米特风格的搞笑圣诞短片；作者说用了 10 分 18 秒。</sub><br>
-<a href="https://x.com/mattbyrom">@mattbyrom</a>
-<br><a href="https://x.com/mattbyrom/status/2131512700437983522">Post</a> · 2026-12-11
-<details><summary>Prompt</summary><p>Create me a funny 10 second Wallace and Gromit style video about Christmas</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="leoncha48266927-854382"></a>
-<a href="https://x.com/leoncha48266927/status/2131562878901854382"><img src="https://pbs.twimg.com/amplify_video_thumb/2131562528266432512/img/pYzX7_-8VcguNylU.jpg" width="240" alt="A 30-second spaceship and meteor scene in code"></a><br>
-<b><a href="https://x.com/leoncha48266927/status/2131562878901854382">A 30-second spaceship and meteor scene in code</a></b><br>
-A 30-second 3D video of a spaceship meeting meteors in space, rendered entirely in code from a realistic cinematic prompt; the author finds it merely decent.<br>
-<sub>一段 30 秒的 3D 视频：飞船在太空遇上流星，全部由代码渲染，提示词要求写实和电影质感；作者觉得只算中规中矩。</sub><br>
-<a href="https://x.com/leoncha48266927">@leoncha48266927</a>
-<br><a href="https://x.com/leoncha48266927/status/2131562878901854382">Post</a> · 2026-12-12
-<details><summary>Prompt</summary><p>制作30秒的3D视频,全代码渲染,写实,电影级画质,表现一艘宇宙飞船在太空遭遇流星</p></details>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="0xnorn-183923"></a>
-<a href="https://x.com/0xNorn/status/2134702872378183923"><img src="https://pbs.twimg.com/amplify_video_thumb/2134657602474647552/img/x6QtPMDW26RQiysh.jpg" width="240" alt="A red supercar on Christmas night, two models"></a><br>
-<b><a href="https://x.com/0xNorn/status/2134702872378183923">A red supercar on Christmas night, two models</a></b><br>
-The same 20-second Three.js prompt asks for a red supercar driving home on Christmas night. The author puts GPT-6.3 Astra on top and Claude Opus 5.5 below, and points to snow off…<br>
-<sub>同一段 20 秒 Three.js 提示，要求一辆红色超跑在圣诞夜开回家。作者把 GPT-6.3 Astra 放在上面、Claude Opus 5.5 放在下面，并提到轮胎带起的雪、隧道灯和尽头的城市。</sub><br>
-<a href="https://x.com/0xNorn">@0xNorn</a>
-<br><a href="https://x.com/0xNorn/status/2134702872378183923">Post</a> · 2026-12-20
-<details><summary>Prompt</summary><p>a red supercar driving home on Christmas night. Three.js, 20 seconds.</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="ursdheera-294797"></a>
-<a href="https://x.com/ursdheera/status/2134571806749294797"><img src="https://pbs.twimg.com/amplify_video_thumb/2134570857255309312/img/Uk7S8S5YPkIvhFVS.jpg" width="240" alt="A 3D world map to pause at your country"></a><br>
-<b><a href="https://x.com/ursdheera/status/2134571806749294797">A 3D world map to pause at your country</a></b><br>
-A 3D cinematic world map made with GPT 6.3 Astra from a prompt asking for the 7 wonders, seas, mountains, towers and places in every country. The author asks viewers to pause on t…<br>
-<sub>用 GPT 6.3 Astra 按一段提示做成的电影感三维世界地图，提示要求七大奇迹、海洋、山、塔和每个国家的地方。作者请人停在自己的国家，并说出漏了什么。</sub><br>
-<a href="https://x.com/ursdheera">@ursdheera</a>
-<br><a href="https://x.com/ursdheera/status/2134571806749294797">Post</a> · 2026-12-20
-<details><summary>Prompt</summary><p>a 3D cinematic world map with the 7 wonders, seas, mountains, iconic towers and the best places in every country</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="dzoni-exe-667629"></a>
-<a href="https://x.com/Dzoni_exe/status/2131122161003667629"><img src="https://pbs.twimg.com/amplify_video_thumb/2131122128086810624/img/gHPWiRPYEY6CGM6c.jpg" width="240" alt="My favorite dog, three models"></a><br>
-<b><a href="https://x.com/Dzoni_exe/status/2131122161003667629">My favorite dog, three models</a></b><br>
-A 17-second comparison on the prompt Make my favorite dog; the author says Astra took 42 minutes and $4.10, versus 73 and $12.70 for Opus 5.6.<br>
-<sub>一段 17 秒的对比视频，提示词是“做出我最喜欢的狗”；作者说 Astra 用了 42 分钟、4.10 美元，Opus 5.6 为 73 分钟、12.70 美元。</sub><br>
-<a href="https://x.com/Dzoni_exe">@Dzoni_exe</a>
-<br><a href="https://x.com/Dzoni_exe/status/2131122161003667629">Post</a> · 2026-12-10
-<details><summary>Prompt</summary><p>Make my favorite dog.</p></details>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="mechm4n-154264"></a>
-<a href="https://x.com/MechM4N/status/2131045454083154264"><img src="https://pbs.twimg.com/amplify_video_thumb/2131045410974109697/img/P5HaMf8B22QrS3gd.jpg" width="240" alt="A red supercar on Christmas night, two models"></a><br>
-<b><a href="https://x.com/MechM4N/status/2131045454083154264">A red supercar on Christmas night, two models</a></b><br>
-Both models got the same Three.js prompt for a 20-second red supercar driving home on Christmas night; this 23-second clip compares them.<br>
-<sub>两个模型用同一个 Three.js 提示词做 20 秒的圣诞夜红色跑车回家场景；这段 23 秒的视频做对比。</sub><br>
-<a href="https://x.com/MechM4N">@MechM4N</a>
-<br><a href="https://x.com/MechM4N/status/2131045454083154264">Post</a> · 2026-12-10
-<details><summary>Prompt</summary><p>a red supercar driving home on christmas night. three.js, 20 seconds</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="noirconseil-401346"></a>
-<a href="https://x.com/NoirConseil/status/2131143969828401346"><img src="https://pbs.twimg.com/amplify_video_thumb/2131143198143545344/img/9Wfhq4RVrL4AAVaP.jpg" width="240" alt="My favorite bird, three models"></a><br>
-<b><a href="https://x.com/NoirConseil/status/2131143969828401346">My favorite bird, three models</a></b><br>
-A 27-second comparison of Opus 5.6, Astra and Gemini 4 Neon on the prompt make my favorite bird; the author says Neon won on time and price and Astra took 57 minutes.<br>
-<sub>一段 27 秒的对比视频，Opus 5.6、Astra 与 Gemini 4 Neon 做“画出我最喜欢的鸟”；作者说 Neon 在用时和价格上胜出，Astra 用了 57 分钟。</sub><br>
-<a href="https://x.com/NoirConseil">@NoirConseil</a>
-<br><a href="https://x.com/NoirConseil/status/2131143969828401346">Post</a> · 2026-12-10
-<details><summary>Prompt</summary><p>make my favorite bird</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="nikorunsit-816134"></a>
-<a href="https://x.com/NikoRunsIt/status/2134287640937816134"><img src="https://pbs.twimg.com/amplify_video_thumb/2134283682953228288/img/KjGuYWD-80I70CzY.jpg" width="240" alt="A silver Porsche racing the last light"></a><br>
-<b><a href="https://x.com/NikoRunsIt/status/2134287640937816134">A silver Porsche racing the last light</a></b><br>
-A Three.js shot written by GPT-6.3 Astra and rendered on WebGPU: a silver Porsche racing the last of the light, with a drone that has to beat it to the other side of the bridge. T…<br>
-<sub>GPT-6.3 Astra 写的 Three.js 镜头，在 WebGPU 上渲染：一辆银色保时捷追着最后一点光，无人机要赶在它前面到达桥的另一头。作者列出 2 次渲染、14 秒、60 帧、不到一小时。</sub><br>
-<a href="https://x.com/NikoRunsIt">@NikoRunsIt</a>
-<br><a href="https://x.com/NikoRunsIt/status/2134287640937816134">Post</a> · 2026-12-19
-<details><summary>Prompt</summary><p>a silver porsche racing the last of the light. the drone has to beat it to the other side of the bridge.</p></details>
 </td>
 </tr>
 </table>

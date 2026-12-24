@@ -4,7 +4,7 @@
 
 别人写的笔记和报道。
 
-共 12 条。本页 12 条。
+共 13 条。本页 13 条。
 
 <table>
 <tr>
@@ -122,5 +122,18 @@ Every 的首日评测，和 Claude Opus 5.5、Fable 5.2 比写作、编程和 3D
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://learn.chatgpt.com/docs/changelog">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="tinkerersanky-406161"></a>
+<a href="https://x.com/tinkerersanky/status/2135899321279406161"><img src="https://pbs.twimg.com/amplify_video_thumb/2135898817627144192/img/LWMKQKo-jxVuPbh1.jpg" width="240" alt="收录 100+ GPT-6.3 Astra 视频理解案例的 ChatGPT Sites 导航站"></a><br>
+<b><a href="https://x.com/tinkerersanky/status/2135899321279406161">收录 100+ GPT-6.3 Astra 视频理解案例的 ChatGPT Sites 导航站</a></b><br>
+作者在 ChatGPT Sites 上搭建的聚合网站，整理了 100 多个 GPT-6.3 Astra 视频理解优秀案例。<br>
+<sub>A ChatGPT Sites web directory created by the author compiling 100+ examples of GPT-6.3 Astra's video understanding capabilities.</sub><br>
+<a href="https://x.com/tinkerersanky">@tinkerersanky</a>
+<br><a href="https://x.com/tinkerersanky/status/2135899321279406161">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

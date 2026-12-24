@@ -4,7 +4,7 @@
 
 Clients, SDKs, and integrations.
 
-36 works. This page shows 36.
+41 works. This page shows 41.
 
 <table>
 <tr>
@@ -163,6 +163,15 @@ The same prompt run in Wirepane with GPT-6.3 Astra high, reported at 169.1 secon
 <br><a href="https://x.com/saifcodes_exe/status/2135272286639075584">Post</a> · 2026-12-22
 </td>
 <td width="33%" valign="top">
+<a id="hgg1668-764962"></a>
+<a href="https://x.com/hgg1668/status/2135885162726764962"><img src="https://pbs.twimg.com/media/HaOfLg6bAAAtix2.jpg" width="240" alt="GPT-code-video-skills open-source prompt skill pack"></a><br>
+<b><a href="https://x.com/hgg1668/status/2135885162726764962">GPT-code-video-skills open-source prompt skill pack</a></b><br>
+A free open-source skill pack (GPT-code-video-skills) designed to help creators prompt GPT-6.3 Astra, Claude, and Gemini for 2D and 3D code-generated videos.<br>
+<sub>作者开源的免费技能包 GPT-code-video-skills，解决纯代码做 2D/3D 视频时不会写提示词与复刻爆款的痛点。</sub><br>
+<a href="https://x.com/hgg1668">@hgg1668</a>
+<br><a href="https://x.com/hgg1668/status/2135885162726764962">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
 <a id="kof97ai-012383"></a>
 <a href="https://x.com/KOF97AI/status/2134664334400012383"><img src="https://pbs.twimg.com/media/HZ_Zt2TboAAOMar.jpg" width="240" alt="Sixteen Codex skills packed for Astra"></a><br>
 <b><a href="https://x.com/KOF97AI/status/2134664334400012383">Sixteen Codex skills packed for Astra</a></b><br>
@@ -170,6 +179,17 @@ An MIT-licensed kit of 16 Codex skills, a short AGENTS.md and an astra profile f
 <sub>一套 MIT 开源包，包含 16 个 Codex 技能、一段精简 AGENTS.md 和名为 astra 的配置，面向 GPT-6.3 Astra。作者说小任务不加载技能，九个高级技能只在用 $astra- 指令点名时加载。</sub><br>
 <a href="https://x.com/KOF97AI">@KOF97AI</a>
 <br><a href="https://x.com/KOF97AI/status/2134664334400012383">Post</a> · 2026-12-20
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="ptewalk-381776"></a>
+<a href="https://x.com/ptewalk/status/2135779960191381776"><img src="https://pbs.twimg.com/amplify_video_thumb/2135779507349184512/img/PKawyZvdzKILIDV5.jpg" width="240" alt="Controlling After Effects layers &amp; keyframes via ae-mcp"></a><br>
+<b><a href="https://x.com/ptewalk/status/2135779960191381776">Controlling After Effects layers &amp; keyframes via ae-mcp</a></b><br>
+A demo giving GPT-6.3 Astra direct access to Adobe After Effects through ae-mcp to generate real layers and keyframes from audio and video.<br>
+<sub>通过开源 ae-mcp 让 GPT-6.3 Astra 直接理解音视频并在 Adobe After Effects 中生成真实图层与关键帧。</sub><br>
+<a href="https://x.com/ptewalk">@ptewalk</a>
+<br><a href="https://x.com/ptewalk/status/2135779960191381776">Post</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
 <a id="codewithoreanu-026130"></a>
@@ -180,8 +200,6 @@ A website built with GPT-6.3 Astra that turns any website into a playable 3D gam
 <a href="https://x.com/codewithoreanu">@codewithoreanu</a>
 <br><a href="https://x.com/codewithoreanu/status/2133941003489026130">Post</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="justinyao271828-395350"></a>
 <a href="https://x.com/JustinYao271828/status/2135133645799395350"><img src="https://pbs.twimg.com/amplify_video_thumb/2135004481746264064/img/JRIqGNWuzvQXGbnW.jpg" width="240" alt="Cue Direct, subtitles that wait for the joke"></a><br>
@@ -190,6 +208,26 @@ Cue Direct translates and times Chinese subtitles in one pass with GPT-6.3 Astra
 <sub>Cue Direct 用 GPT-6.3 Astra 一次完成中文字幕翻译和时间轴；作者特别提到有 1.54 秒被留空。</sub><br>
 <a href="https://x.com/JustinYao271828">@JustinYao271828</a>
 <br><a href="https://x.com/JustinYao271828/status/2135133645799395350">Post</a> · <a href="https://github.com/justinzyc271828-sys/cue-direct">Demo</a> · 2026-12-22
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="rohit_115-466437"></a>
+<a href="https://x.com/Rohit_115/status/2135755662743466437"><img src="https://pbs.twimg.com/amplify_video_thumb/2135755432266465280/img/CRikdlibY30grQ5j.jpg" width="240" alt="30s camera commercial with vs without Cinetic v3 skill"></a><br>
+<b><a href="https://x.com/Rohit_115/status/2135755662743466437">30s camera commercial with vs without Cinetic v3 skill</a></b><br>
+A comparison showing GPT-6.3 Astra xhigh generating a 30-second cinematic mirrorless camera ad with and without the Cinetic v3 skill.<br>
+<sub>对比 GPT-6.3 Astra xhigh 在使用与不使用 Cinetic v3 技能时生成 30 秒虚构无反相机广告片的效果差异。</sub><br>
+<a href="https://x.com/Rohit_115">@Rohit_115</a>
+<br><a href="https://x.com/Rohit_115/status/2135755662743466437">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
+<a id="thepodcastchris-438217"></a>
+<a href="https://x.com/ThePodcastChris/status/2135871116644438217"><img src="https://pbs.twimg.com/amplify_video_thumb/2135871030501707776/img/5BDJLf4Sw0e9iFB0.jpg" width="240" alt="AdoVinci custom video editor vibe-coded with Codex &amp; Astra"></a><br>
+<b><a href="https://x.com/ThePodcastChris/status/2135871116644438217">AdoVinci custom video editor vibe-coded with Codex &amp; Astra</a></b><br>
+A custom video editor named AdoVinci built by the author using ChatGPT, Codex, and GPT-6.3 Astra.<br>
+<sub>作者因讨厌剪辑视频，用 ChatGPT、Codex 与 GPT-6.3 Astra 自制了一款视频剪辑软件 AdoVinci。</sub><br>
+<a href="https://x.com/ThePodcastChris">@ThePodcastChris</a>
+<br><a href="https://x.com/ThePodcastChris/status/2135871116644438217">Post</a> · 2026-12-24
 </td>
 <td width="33%" valign="top">
 <a id="armandielaion-840980"></a>
@@ -200,6 +238,17 @@ An Apple Vision Pro app: step into a painted world, grab a virtual camera, switc
 <a href="https://x.com/ArmandiElaion">@ArmandiElaion</a>
 <br><a href="https://x.com/ArmandiElaion/status/2134848735842840980">Post</a> · 2026-12-21
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="tytivity-874734"></a>
+<a href="https://x.com/tytivity/status/2135782492640874734"><img src="https://pbs.twimg.com/amplify_video_thumb/2135637560172904448/img/r47EUvrMEpGG16de.jpg" width="240" alt="Flobun iPhone remote control app for Mac coding agents"></a><br>
+<b><a href="https://x.com/tytivity/status/2135782492640874734">Flobun iPhone remote control app for Mac coding agents</a></b><br>
+A mobile app (Flobun) built with Claude Opus 5.6 and GPT-6.3 Astra that streams a Mac coding session to an iPhone.<br>
+<sub>用 Claude Opus 5.6 与 GPT-6.3 Astra 共同开发的 Flobun 应用，可在 iPhone 上远程监控并操控 Mac 上的 AI 编程会话。</sub><br>
+<a href="https://x.com/tytivity">@tytivity</a>
+<br><a href="https://x.com/tytivity/status/2135782492640874734">Post</a> · <a href="https://flobun.com/">Demo</a> · 2026-12-24
+</td>
 <td width="33%" valign="top">
 <a id="a-fable-of-codexes"></a>
 <p><em>No still preview</em></p>
@@ -209,8 +258,6 @@ Claude Code skills in which Claude Fable 5.2 plans the work and hands it to para
 @jvogan
 <br><a href="https://github.com/jvogan/a-fable-of-codexes">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="antigravity-codex-worker"></a>
 <p><em>No still preview</em></p>
@@ -220,6 +267,8 @@ An Antigravity skill that runs the local Codex CLI as a sandboxed worker, using 
 @lbc9168
 <br><a href="https://github.com/lbc9168/antigravity-codex-worker">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="chatgpt"></a>
 <p><em>No still preview</em></p>
@@ -238,8 +287,6 @@ Codex product page in ChatGPT.<br>
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://chatgpt.com/codex">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="math-to-manim"></a>
 <p><em>No still preview</em></p>
@@ -249,6 +296,8 @@ A text-to-Manim pipeline for math and physics animations; its GPT‑6.3 Astra pa
 @HarleyCoops
 <br><a href="https://github.com/HarleyCoops/Math-To-Manim">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="openai-codex-cli"></a>
 <p><em>No still preview</em></p>
@@ -267,8 +316,6 @@ Official Node.js SDK used in the API examples.<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/openai-node">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="openai-python"></a>
 <p><em>No still preview</em></p>
@@ -278,6 +325,8 @@ Official Python SDK used in the API examples.<br>
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/openai-python">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="rezait00-agent-demos"></a>
 <p><em>No still preview</em></p>
@@ -296,8 +345,6 @@ Release notes: GPT-6.3 Astra becomes the default model in the bundled catalog, a
 <a href="https://github.com/openai">@openai</a>
 <br><a href="https://github.com/openai/codex/releases/tag/rust-v0.177.3">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="herozazhang-265482"></a>
 <a href="https://x.com/HerozaZhang/status/2133878849872265482"><img src="https://pbs.twimg.com/amplify_video_thumb/2133878657773096960/img/Qbm2t4uBGmKhu2v7.jpg" width="240" alt="An AI agent that plays instruments in code"></a><br>
@@ -307,6 +354,8 @@ An AI agent built with one Astra 6.3 prompt that plays virtual instruments throu
 <a href="https://x.com/HerozaZhang">@HerozaZhang</a>
 <br><a href="https://x.com/HerozaZhang/status/2133878849872265482">Post</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="meowtastic77547-280272"></a>
 <a href="https://x.com/Meowtastic77547/status/2133879975820280272"><img src="https://pbs.twimg.com/amplify_video_thumb/2133395305257451520/img/-G-qjXlEri8434Sg.jpg" width="240" alt="Meow-O, a desktop cat"></a><br>
@@ -325,8 +374,6 @@ Motion Studio, a 2D/3D motion design app built with GPT-6.3 Astra, for animating
 <a href="https://x.com/oTheomiranda">@oTheomiranda</a>
 <br><a href="https://x.com/oTheomiranda/status/2133992400444076409">Post</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lukemaeda7-732874"></a>
 <a href="https://x.com/lukemaeda7/status/2134955789974732874"><img src="https://pbs.twimg.com/media/HaDZuj4aIAAdf1E.jpg" width="240" alt="A 24-second auto video pipeline"></a><br>
@@ -336,6 +383,8 @@ A pipeline where Grok writes a design sheet, GPT-6.3 Astra in Codex writes video
 <a href="https://x.com/lukemaeda7">@lukemaeda7</a>
 <br><a href="https://x.com/lukemaeda7/status/2134955789974732874">Post</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="cyberj0605-659337"></a>
 <a href="https://x.com/CyberJ0605/status/2135178518564659337"><img src="https://pbs.twimg.com/amplify_video_thumb/2135010450563813377/img/brNiAtO_1wrBzgud.jpg" width="240" alt="电影感视频提示词工程师 2.0"></a><br>
@@ -354,5 +403,6 @@ A working prototype the author made in a few minutes with pi roam and GPT-6.3 As
 <a href="https://x.com/mikeyobrienv">@mikeyobrienv</a>
 <br><a href="https://x.com/mikeyobrienv/status/2135102692959596742">Post</a> · 2026-12-22
 </td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>

@@ -4,11 +4,98 @@
 
 Animation, video, and pieces with sound.
 
-1198 works. This page shows 120.
+1297 works. This page shows 120.
 
-[Previous](animation-video-5.md) · 6 / 10 · [Next](animation-video-7.md) · [简体中文](animation-video-6.zh-CN.md)
+[Previous](animation-video-5.md) · 6 / 11 · [Next](animation-video-7.md) · [简体中文](animation-video-6.zh-CN.md)
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a id="syanovee-625302"></a>
+<a href="https://x.com/syanovee/status/2133617559299625302"><img src="https://pbs.twimg.com/amplify_video_thumb/2133609143982284800/img/77Meh0tc7kHqcnlM.jpg" width="240" alt="it's ok if you didn't win.."></a><br>
+<b><a href="https://x.com/syanovee/status/2133617559299625302">it's ok if you didn't win..</a></b><br>
+A short titled “it's ok if you didn't win..”, made with GPT-6.3 Astra and Kling 4.5.<br>
+<sub>一部名为 “it's ok if you didn't win..” 的短片，用 GPT-6.3 Astra 和 Kling 4.5 制作。</sub><br>
+<a href="https://x.com/syanovee">@syanovee</a>
+<br><a href="https://x.com/syanovee/status/2133617559299625302">Post</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
+<a id="lisa-aiish-063250"></a>
+<a href="https://x.com/lisa_aiish/status/2131514871108063250"><img src="https://pbs.twimg.com/amplify_video_thumb/2131514492072943616/img/SlRE6IKA1n38omOB.jpg" width="240" alt="A 3D short film from one prompt"></a><br>
+<b><a href="https://x.com/lisa_aiish/status/2131514871108063250">A 3D short film from one prompt</a></b><br>
+A 45-second 3D short film; the author says it came from one prompt, with the model coding the animation, composing the music and fixing a one-frame audio sync after reviewing its…<br>
+<sub>一部 45 秒的 3D 短片；作者说一条提示词完成，模型自己写动画、作曲，并在看过自己的片子后修正了一帧的音画不同步。</sub><br>
+<a href="https://x.com/lisa_aiish">@lisa_aiish</a>
+<br><a href="https://x.com/lisa_aiish/status/2131514871108063250">Post</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="akiyoshisan-513822"></a>
+<a href="https://x.com/akiyoshisan/status/2131631519521513822"><img src="https://pbs.twimg.com/amplify_video_thumb/2131630963298070528/img/GNKAGLs-zmL2JlkR.jpg" width="240" alt="Bass notation transcribed from a playing video"></a><br>
+<b><a href="https://x.com/akiyoshisan/status/2131631519521513822">Bass notation transcribed from a playing video</a></b><br>
+The author gave the model a 16-second video of his own bass playing in the Codex app; it wrote out staff notation and tab, then exported them as a video.<br>
+<sub>作者在 Codex 应用里把自己 16 秒的贝斯演奏视频交给模型，它写出五线谱和 TAB 谱，并导出成视频。</sub><br>
+<a href="https://x.com/akiyoshisan">@akiyoshisan</a>
+<br><a href="https://x.com/akiyoshisan/status/2131631519521513822">Post</a> · 2026-12-12
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="ebtsam-des-251911"></a>
+<a href="https://x.com/Ebtsam_des/status/2131790120630251911"><img src="https://pbs.twimg.com/amplify_video_thumb/2131789976551690240/img/bhsOblwSVBBwCvtz.jpg" width="240" alt="A short film from stills, with score and sound effects"></a><br>
+<b><a href="https://x.com/Ebtsam_des/status/2131790120630251911">A short film from stills, with score and sound effects</a></b><br>
+A 30-second film. The author says it was made in one conversation from still images, with script, animation, music and sound effects all by Astra.<br>
+<sub>一段 30 秒短片。作者说在一次对话里由静态图做成，剧本、动画、音乐和音效都由 Astra 完成。</sub><br>
+<a href="https://x.com/Ebtsam_des">@Ebtsam_des</a>
+<br><a href="https://x.com/Ebtsam_des/status/2131790120630251911">Post</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="marulimoai-064588"></a>
+<a href="https://x.com/marulimoai/status/2131819065908064588"><img src="https://pbs.twimg.com/media/HZW_FGdbEAAaWoN.jpg" width="240" alt="A cat music video in Higgsfield"></a><br>
+<b><a href="https://x.com/marulimoai/status/2131819065908064588">A cat music video in Higgsfield</a></b><br>
+A 90-second cat music video made in Higgsfield, with the music by Astra and Suno and the video by Seedance 2.5.<br>
+<sub>一支 90 秒的猫咪音乐 MV，在 Higgsfield 中制作，音乐由 Astra 和 Suno 完成，视频用 Seedance 2.5。</sub><br>
+<a href="https://x.com/marulimoai">@marulimoai</a>
+<br><a href="https://x.com/marulimoai/status/2131819065908064588">Post</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="maxxrubin-652241"></a>
+<a href="https://x.com/maxxrubin_/status/2131828818004652241"><img src="https://pbs.twimg.com/amplify_video_thumb/2131827690567356416/img/ZGfbgu9BZqUxLGoB.jpg" width="240" alt="A 90-second sitcom cut from film clips"></a><br>
+<b><a href="https://x.com/maxxrubin_/status/2131828818004652241">A 90-second sitcom cut from film clips</a></b><br>
+A 90-second sitcom called Holmes Sweet Holmes, which the author says GPT-6.3 found and edited from clips of Now You Can See Everything.<br>
+<sub>一段 90 秒、名为 Holmes Sweet Holmes 的情景喜剧，作者说 GPT-6.3 从《Now You Can See Everything》里找片段并剪成。</sub><br>
+<a href="https://x.com/maxxrubin_">@maxxrubin_</a>
+<br><a href="https://x.com/maxxrubin_/status/2131828818004652241">Post</a> · 2026-12-12
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="topviewaihq-669155"></a>
+<a href="https://x.com/TopviewAIhq/status/2131690073200669155"><img src="https://pbs.twimg.com/amplify_video_thumb/2131689703888019456/img/s67b_qhfCgjsRIMs.jpg" width="240" alt="800 years of Notre-Dame history in five minutes"></a><br>
+<b><a href="https://x.com/TopviewAIhq/status/2131690073200669155">800 years of Notre-Dame history in five minutes</a></b><br>
+A roughly five-minute video on Notre-Dame's 800-year history, made with GPT-6.3 Astra and Topview MCP; the author's prompt is shared.<br>
+<sub>一支约五分钟、讲巴黎圣母院 800 年历史的视频，用 GPT-6.3 Astra 和 Topview MCP 制作，作者附了提示词。</sub><br>
+<a href="https://x.com/TopviewAIhq">@TopviewAIhq</a>
+<br><a href="https://x.com/TopviewAIhq/status/2131690073200669155">Post</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="keimaru25design-748014"></a>
+<a href="https://x.com/keimaru25design/status/2131972889297748014"><img src="https://pbs.twimg.com/amplify_video_thumb/2131972197325615104/img/7ritBH7Icg4OcLZN.jpg" width="240" alt="A video with Astra-made music and narration"></a><br>
+<b><a href="https://x.com/keimaru25design/status/2131972889297748014">A video with Astra-made music and narration</a></b><br>
+A 134-second video; the author says Astra made the BGM and narration, the voice came from ElevenLabs, and it used 60% of the 5-hour limit.<br>
+<sub>一段 134 秒视频；作者说背景音乐和旁白由 Astra 做，声音来自 ElevenLabs，用掉 5 小时额度的 60%。</sub><br>
+<a href="https://x.com/keimaru25design">@keimaru25design</a>
+<br><a href="https://x.com/keimaru25design/status/2131972889297748014">Post</a> · 2026-12-13
+</td>
+<td width="33%" valign="top">
+<a id="kiratchi0328-530019"></a>
+<a href="https://x.com/Kiratchi0328/status/2131956824488530019"><img src="https://pbs.twimg.com/amplify_video_thumb/2131956557130952704/img/C2hKV28O0XqGkXLl.jpg" width="240" alt="A music video made with Astra"></a><br>
+<b><a href="https://x.com/Kiratchi0328/status/2131956824488530019">A music video made with Astra</a></b><br>
+A 45-second music video made with GPT-6.3 Astra; the post only praises it and doesn't say how it was made.<br>
+<sub>一支 45 秒、用 GPT-6.3 Astra 做的音乐 MV，帖子只有夸赞，没说怎么做的。</sub><br>
+<a href="https://x.com/Kiratchi0328">@Kiratchi0328</a>
+<br><a href="https://x.com/Kiratchi0328/status/2131956824488530019">Post</a> · 2026-12-13
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a id="pugarte7-620761"></a>
@@ -830,6 +917,15 @@ A 3:40 music video for BOOM BOOM BOOM by the author's AI persona Lily Powers, bu
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="mcharles55230-858854"></a>
+<a href="https://x.com/MCharles55230/status/2135565169631858854"><img src="https://pbs.twimg.com/amplify_video_thumb/2135563155199930368/img/LltE6ssh6Kq03IUK.jpg" width="240" alt="Starship Flight 16 full-recovery Blender film"></a><br>
+<b><a href="https://x.com/MCharles55230/status/2135565169631858854">Starship Flight 16 full-recovery Blender film</a></b><br>
+A 9-minute Blender recreation of Starship Flight 16 from 33 Raptor ignition to dual-stage tower catch made with GPT-6.3 Astra.<br>
+<sub>用 GPT-6.3 Astra 配合 Blender 结合真实影像还原星舰第 16 飞从点火到双级捕获的 9 分钟短片。</sub><br>
+<a href="https://x.com/MCharles55230">@MCharles55230</a>
+<br><a href="https://x.com/MCharles55230/status/2135565169631858854">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="gadi-neelesh-479178"></a>
 <a href="https://x.com/gadi_neelesh/status/2131732813611479178"><img src="https://pbs.twimg.com/amplify_video_thumb/2131692282399395840/img/iLbuJKBmQ470wYOd.jpg" width="240" alt="A tree growing to 12,934 leaves, with music, in code"></a><br>
 <b><a href="https://x.com/gadi_neelesh/status/2131732813611479178">A tree growing to 12,934 leaves, with music, in code</a></b><br>
@@ -847,6 +943,8 @@ A nearly 2-minute music video sample; the author says the art is from GPT Image 
 <a href="https://x.com/hmst_yyyy">@hmst_yyyy</a>
 <br><a href="https://x.com/hmst_yyyy/status/2131794287616819460">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="lb1800-815340"></a>
 <a href="https://x.com/lb1800/status/2131726333952815340"><img src="https://pbs.twimg.com/amplify_video_thumb/2131725027926241281/img/Ekf0Vx7ybDWr3xEP.jpg" width="240" alt="A Chongqing city promo from one sentence"></a><br>
@@ -857,8 +955,6 @@ A 25-second promotional film for Chongqing in a polished ad style, made from a o
 <br><a href="https://x.com/lb1800/status/2131726333952815340">Post</a> · 2026-12-12
 <details><summary>Prompt</summary><p>给我做一部重庆城市宣传片，风格是高级广告感。</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="mxllkm-401500"></a>
 <a href="https://x.com/mxllkm/status/2131598667677401500"><img src="https://pbs.twimg.com/media/HZTw7IlbcAAsT9v.jpg" width="240" alt="A 3D flight scene redone from video alone"></a><br>
@@ -877,6 +973,8 @@ Given only the author's playing footage and the backing track, the model made a 
 <a href="https://x.com/project0t">@project0t</a>
 <br><a href="https://x.com/project0t/status/2131703573805470069">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="saqibregi-445637"></a>
 <a href="https://x.com/saqibregi/status/2131626959134445637"><img src="https://pbs.twimg.com/amplify_video_thumb/2131626915119403008/img/fwStLaEqBJzFpROq.jpg" width="240" alt="A video edit for Supabase Builder Day in Peshawar"></a><br>
@@ -886,8 +984,6 @@ A 25-second event video for Supabase Builder Day and Codex Community in Peshawar
 <a href="https://x.com/saqibregi">@saqibregi</a>
 <br><a href="https://x.com/saqibregi/status/2131626959134445637">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="shuut-ai-297208"></a>
 <a href="https://x.com/shuut_ai/status/2131647339509297208"><img src="https://pbs.twimg.com/amplify_video_thumb/2131647144906088448/img/dMoXT6qDUbkCzt3T.jpg" width="240" alt="A shuut video with Seedance 2.5 footage"></a><br>
@@ -906,6 +1002,8 @@ A 26-second animation in which the author's character from the day before moves 
 <a href="https://x.com/Veripsa">@Veripsa</a>
 <br><a href="https://x.com/Veripsa/status/2131552234773299508">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="326ev-557785"></a>
 <a href="https://x.com/326EV/status/2132103220365557785"><img src="https://pbs.twimg.com/amplify_video_thumb/2132103079210479616/img/7nvw676clVxPXz-v.jpg" width="240" alt="A RACCO video in PS2 quality"></a><br>
@@ -915,8 +1013,6 @@ A 30-second RACCO video made with Astra and styled to look like a PS2 game.<br>
 <a href="https://x.com/326EV">@326EV</a>
 <br><a href="https://x.com/326EV/status/2132103220365557785">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="clad3815-753223"></a>
 <a href="https://x.com/Clad3815/status/2131977461562753223"><img src="https://pbs.twimg.com/amplify_video_thumb/2131976478384353280/img/DV7Ype9K-9Kw4dnk.jpg" width="240" alt="A promo video for the GPT Plays Games livestream"></a><br>
@@ -935,6 +1031,8 @@ A dragon short for the first Divine Dragon contest, rendered by the model drivin
 <a href="https://x.com/Densitylucky">@Densitylucky</a>
 <br><a href="https://x.com/Densitylucky/status/2132037370006376860">Post</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="korodesign-710431"></a>
 <a href="https://x.com/korodesign/status/2131964815094710431"><img src="https://pbs.twimg.com/amplify_video_thumb/2131964640586510336/img/KNTiMXQWoj94LmCT.jpg" width="240" alt="A thank-you video for 2,000 followers"></a><br>
@@ -944,8 +1042,6 @@ A 15-second thank-you video for reaching 2,000 followers, made by the author wit
 <a href="https://x.com/korodesign">@korodesign</a>
 <br><a href="https://x.com/korodesign/status/2131964815094710431">Post</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="nicekate8888-691668"></a>
 <a href="https://x.com/nicekate8888/status/2131966516396691668"><img src="https://pbs.twimg.com/amplify_video_thumb/2131966053509124096/img/ADClMAqyH5k5vfUj.jpg" width="240" alt="A penguin animation from three Midjourney images"></a><br>
@@ -964,6 +1060,8 @@ A 20-second promo for the author's hometown of Linyi, using one sweeping arc to 
 <a href="https://x.com/RohoQinAI">@RohoQinAI</a>
 <br><a href="https://x.com/RohoQinAI/status/2131924570026164423">Post</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="servasyy-ai-125428"></a>
 <a href="https://x.com/servasyy_ai/status/2132018693962125428"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2132018660269293568/pu/img/LJ_Brr_F0rWey39R.jpg" width="240" alt="Reading handwriting from a hand and pen sound"></a><br>
@@ -974,8 +1072,6 @@ In a new Codex session, Astra watched only a hand and part of a pen and listened
 <br><a href="https://x.com/servasyy_ai/status/2132018693962125428">Post</a> · 2026-12-13
 <details><summary>Prompt</summary><p>写的是英文，可以靠声音和笔杆的运动来推</p></details>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="shenghouxuyao-564518"></a>
 <a href="https://x.com/shenghouxuyao/status/2131958956482564518"><img src="https://pbs.twimg.com/amplify_video_thumb/2131958869584990209/img/pY9MCC60F0bDx_57.jpg" width="240" alt="An interview video of Dario"></a><br>
@@ -994,6 +1090,8 @@ A 45-second trailer for an independently made anime, made with GPT-6.3 Astra and
 <a href="https://x.com/Adosamashow">@Adosamashow</a>
 <br><a href="https://x.com/Adosamashow/status/2135308945212490226">Post</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="chasebrowe32432-337086"></a>
 <a href="https://x.com/ChaseBrowe32432/status/2131501779888337086"><img src="https://pbs.twimg.com/amplify_video_thumb/2131501608324431872/img/IB6MYRIDEOJaTi20.jpg" width="240" alt="An AI swarm breaking containment"></a><br>
@@ -1003,8 +1101,6 @@ A nearly three-minute piece on the theme of an AI swarm breaking containment and
 <a href="https://x.com/ChaseBrowe32432">@ChaseBrowe32432</a>
 <br><a href="https://x.com/ChaseBrowe32432/status/2131501779888337086">Post</a> · 2026-12-11
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="sunnariwakaru1-749622"></a>
 <a href="https://x.com/sunnariwakaru1/status/2131535052303749622"><img src="https://pbs.twimg.com/amplify_video_thumb/2131535021068738561/img/14oFJjrRl7EO5g0g.jpg" width="240" alt="A clip from asking Astra to show its best"></a><br>
@@ -1023,6 +1119,8 @@ A nearly six-minute music video telling the life of a dog and a person, made wit
 <a href="https://x.com/aiguildstudio">@aiguildstudio</a>
 <br><a href="https://x.com/aiguildstudio/status/2131750773679866221">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="eason-08-934666"></a>
 <a href="https://x.com/Eason__08/status/2131766685069934666"><img src="https://pbs.twimg.com/amplify_video_thumb/2131766649170935809/img/l-OEp93fbieLLsw-.jpg" width="240" alt="A 30-second X, Grok, SpaceX, Tesla film, plus five skills"></a><br>
@@ -1032,8 +1130,6 @@ A 30-second film about X, Grok, SpaceX and Tesla, plus five open-source video sk
 <a href="https://x.com/Eason__08">@Eason__08</a>
 <br><a href="https://x.com/Eason__08/status/2131766685069934666">Post</a> · <a href="https://github.com/heygen-com/hyperframes">Demo</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="ethanplusai-408078"></a>
 <a href="https://x.com/ethanplusai/status/2131839192942408078"><img src="https://pbs.twimg.com/amplify_video_thumb/2131839169290792960/img/w5NQwhcsHJoL7-Pq.jpg" width="240" alt="A beat made from scratch"></a><br>
@@ -1052,6 +1148,8 @@ A first animation experiment with no video generation, apparently drawn inside C
 <a href="https://x.com/hii_roto">@hii_roto</a>
 <br><a href="https://x.com/hii_roto/status/2131600754641399809">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jjbondbuilds-150817"></a>
 <a href="https://x.com/JJBondBuilds/status/2131614522377150817"><img src="https://pbs.twimg.com/amplify_video_thumb/2131602508783194113/img/sd_e7ROaKSHYAV_W.jpg" width="240" alt="Abandoned Amusement Park, a short film in pure code"></a><br>
@@ -1061,8 +1159,6 @@ A 30-second short film about an abandoned amusement park; the author says it is 
 <a href="https://x.com/JJBondBuilds">@JJBondBuilds</a>
 <br><a href="https://x.com/JJBondBuilds/status/2131614522377150817">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="masimo-blue-085009"></a>
 <a href="https://x.com/Masimo_Blue/status/2131741563458085009"><img src="https://pbs.twimg.com/media/HZV2-14aQAA40AW.jpg" width="240" alt="An intense brostep track with VJ visuals"></a><br>
@@ -1081,104 +1177,7 @@ A Turkish March video with a piano sound built from sine waves in Python and C++
 <a href="https://x.com/momotomo1">@momotomo1</a>
 <br><a href="https://x.com/momotomo1/status/2131631903690117350">Post</a> · 2026-12-12
 </td>
-<td width="33%" valign="top">
-<a id="monogoibaa-802589"></a>
-<a href="https://x.com/monogoibaa/status/2131603931549802589"><img src="https://pbs.twimg.com/amplify_video_thumb/2131603390233038848/img/Roh9HLL_9dOBQ5kr.jpg" width="240" alt="A drama about wanting to drive Uber but playing with GPT-6.3"></a><br>
-<b><a href="https://x.com/monogoibaa/status/2131603931549802589">A drama about wanting to drive Uber but playing with GPT-6.3</a></b><br>
-A 71-second drama about the author's mood, handing script, images, voice, music and editing to Astra; the author says the result was surprisingly dull.<br>
-<sub>一段 71 秒短剧，演绎作者想跑外卖却沉迷 GPT-6.3 的心情，剧本、图像、声音、配乐和剪辑全交给 Astra；作者说结果出奇地无聊。</sub><br>
-<a href="https://x.com/monogoibaa">@monogoibaa</a>
-<br><a href="https://x.com/monogoibaa/status/2131603931549802589">Post</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="nanakatoai-137002"></a>
-<a href="https://x.com/NanakatoAi/status/2131772463684137002"><img src="https://pbs.twimg.com/amplify_video_thumb/2131771944303484929/img/QslpnTYdT37BDpRh.jpg" width="240" alt="A kaleidoscope section made by Astra"></a><br>
-<b><a href="https://x.com/NanakatoAi/status/2131772463684137002">A kaleidoscope section made by Astra</a></b><br>
-A 16-second piece where the author says Astra made the kaleidoscope section after being given only lyrics, audio and artwork.<br>
-<sub>一段 16 秒作品；作者说只给了歌词、音源和插画，万花筒部分由 Astra 完成。</sub><br>
-<a href="https://x.com/NanakatoAi">@NanakatoAi</a>
-<br><a href="https://x.com/NanakatoAi/status/2131772463684137002">Post</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="taiki-smec-258332"></a>
-<a href="https://x.com/taiki_smec/status/2131881783566258332"><img src="https://pbs.twimg.com/amplify_video_thumb/2131820039850582016/img/C3Et3kfUAOx2IEEt.jpg" width="240" alt="A 23-minute video written as code, no editor"></a><br>
-<b><a href="https://x.com/taiki_smec/status/2131881783566258332">A 23-minute video written as code, no editor</a></b><br>
-A long video made without a video editor: Astra wrote the code with Three.js and FFmpeg, narration by Gemini 3.8 Flash TTS, reviewed by another AI agent.<br>
-<sub>没用剪辑软件的长视频：Astra 用 Three.js 和 FFmpeg 写代码生成，旁白来自 Gemini 3.8 Flash TTS，另一个 AI 智能体负责复查。</sub><br>
-<a href="https://x.com/taiki_smec">@taiki_smec</a>
-<br><a href="https://x.com/taiki_smec/status/2131881783566258332">Post</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="themacrosift-823070"></a>
-<a href="https://x.com/themacrosift/status/2131799198479823070"><img src="https://pbs.twimg.com/amplify_video_thumb/2131799182176653313/img/P8V9OhAxe378JqH3.jpg" width="240" alt="A Midjourney image animated through code"></a><br>
-<b><a href="https://x.com/themacrosift/status/2131799198479823070">A Midjourney image animated through code</a></b><br>
-A 10-second clip; the author says the image comes from Midjourney V9 and Astra animated it through code.<br>
-<sub>一段 10 秒的短片；作者说图像来自 Midjourney V9，由 Astra 通过代码做成动画。</sub><br>
-<a href="https://x.com/themacrosift">@themacrosift</a>
-<br><a href="https://x.com/themacrosift/status/2131799198479823070">Post</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="xsuchanti-317995"></a>
-<a href="https://x.com/xsuchanti/status/2131745707061317995"><img src="https://pbs.twimg.com/amplify_video_thumb/2131745370267156480/img/_t-dYYie7YviZ5FN.jpg" width="240" alt="A deliberately absurd AI Slop video"></a><br>
-<b><a href="https://x.com/xsuchanti/status/2131745707061317995">A deliberately absurd AI Slop video</a></b><br>
-A 16-second absurd video called Airplane Mode, made after the author found the plain AI-slop prompt underwhelming and asked for a more extreme edition.<br>
-<sub>一段 16 秒的荒诞视频《Airplane Mode》，作者嫌普通 AI Slop 提示词不够劲，改要更极端的版本。</sub><br>
-<a href="https://x.com/xsuchanti">@xsuchanti</a>
-<br><a href="https://x.com/xsuchanti/status/2131745707061317995">Post</a> · 2026-12-12
-<details><summary>Prompt</summary><p>AI Slop Video, Wild Edition</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="yupi996-972036"></a>
-<a href="https://x.com/yupi996/status/2131758962722972036"><img src="https://pbs.twimg.com/amplify_video_thumb/2131757789626425345/img/1wbkZpjkKVqncqCI.jpg" width="240" alt="A cinematic old-town video computed in code"></a><br>
-<b><a href="https://x.com/yupi996/status/2131758962722972036">A cinematic old-town video computed in code</a></b><br>
-A 25-second old-town video from one prompt. The author says 600 frames were computed in code with no video model, and the sound was generated in code too.<br>
-<sub>一段 25 秒的古镇视频，一条提示词生成。作者说 600 帧由代码计算，没有视频模型，声音也是代码生成。</sub><br>
-<a href="https://x.com/yupi996">@yupi996</a>
-<br><a href="https://x.com/yupi996/status/2131758962722972036">Post</a> · 2026-12-12
-</td>
-<td width="33%" valign="top">
-<a id="0x-dadada-300894"></a>
-<a href="https://x.com/0x_dadada/status/2132060590319300894"><img src="https://pbs.twimg.com/amplify_video_thumb/2132059053337804800/img/402TZTW8n_qWm3Ip.jpg" width="240" alt="An earlier video converted to 1080p 3D"></a><br>
-<b><a href="https://x.com/0x_dadada/status/2132060590319300894">An earlier video converted to 1080p 3D</a></b><br>
-The author asked for an earlier video to be converted to a 3D version in one sentence and got a 105-second 1080p result.<br>
-<sub>作者用一句话要求把之前的视频转成 3D 版，得到一段 105 秒的 1080p 视频。</sub><br>
-<a href="https://x.com/0x_dadada">@0x_dadada</a>
-<br><a href="https://x.com/0x_dadada/status/2132060590319300894">Post</a> · 2026-12-13
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="abskoop-909822"></a>
-<a href="https://x.com/abskoop/status/2132038315150909822"><img src="https://pbs.twimg.com/amplify_video_thumb/2132019718227939328/img/bscmtg7WLoD7jpA8.jpg" width="240" alt="A rocket launch and recovery video written in code"></a><br>
-<b><a href="https://x.com/abskoop/status/2132038315150909822">A rocket launch and recovery video written in code</a></b><br>
-A 24-second 4K 60 fps video simulating a rocket launch and recovery; the author says it came from a prompt alone, with music and engine roar written in code.<br>
-<sub>一段模拟火箭发射与回收的 24 秒 4K 60 帧视频；作者说只给了提示词、没给素材，背景音乐和发动机轰鸣也是代码写的。</sub><br>
-<a href="https://x.com/abskoop">@abskoop</a>
-<br><a href="https://x.com/abskoop/status/2132038315150909822">Post</a> · 2026-12-13
-</td>
-<td width="33%" valign="top">
-<a id="ai-s-love-044628"></a>
-<a href="https://x.com/AI_S_love_/status/2132047586291044628"><img src="https://pbs.twimg.com/amplify_video_thumb/2132047414970433536/img/pbHNUcVH4DU11gXL.jpg" width="240" alt="A music video for profile-icon makers, with a how-to"></a><br>
-<b><a href="https://x.com/AI_S_love_/status/2132047586291044628">A music video for profile-icon makers, with a how-to</a></b><br>
-A two-minute music video made in ChatGPT, with the how-to in the second image; the author suggests it for free-icon users and says other cute songs might work too.<br>
-<sub>在 ChatGPT 里做的两分钟音乐视频，做法写在第二张图里；作者推荐给头像圈的人，也说换成别的可爱曲子或许也行。</sub><br>
-<a href="https://x.com/AI_S_love_">@AI_S_love_</a>
-<br><a href="https://x.com/AI_S_love_/status/2132047586291044628">Post</a> · 2026-12-13
-</td>
-<td width="33%" valign="top">
-<a id="chingswy-305983"></a>
-<a href="https://x.com/chingswy/status/2131946928095305983"><img src="https://pbs.twimg.com/amplify_video_thumb/2131946801729040384/img/TrD-tOki-_tw9WTu.jpg" width="240" alt="A 10-second clip, two versions built in parallel"></a><br>
-<b><a href="https://x.com/chingswy/status/2131946928095305983">A 10-second clip, two versions built in parallel</a></b><br>
-A 10-second video; the author says the model built two versions in parallel, but the post doesn't say what it shows.<br>
-<sub>一段 10 秒视频，作者说模型并行做了两个版本，帖子没说内容。</sub><br>
-<a href="https://x.com/chingswy">@chingswy</a>
-<br><a href="https://x.com/chingswy/status/2131946928095305983">Post</a> · 2026-12-13
-</td>
 </tr>
 </table>
 
-[Previous](animation-video-5.md) · 6 / 10 · [Next](animation-video-7.md) · [简体中文](animation-video-6.zh-CN.md)
+[Previous](animation-video-5.md) · 6 / 11 · [Next](animation-video-7.md) · [简体中文](animation-video-6.zh-CN.md)
