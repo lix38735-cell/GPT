@@ -4,12 +4,50 @@
 
 网页、界面和前端。
 
-共 135 条。本页 15 条。
+共 140 条。本页 20 条。
 
 [上一页](websites-ui.zh-CN.md) · 2 / 2 · [English](websites-ui-2.md)
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a id="rjarivi-861616"></a>
+<a href="https://x.com/rjarivi/status/2136067389829861616"><img src="https://pbs.twimg.com/amplify_video_thumb/2136066844763226112/img/7mtU4aYl28mJ70CR.jpg" width="240" alt="即将上线的 VibeFolios 改版"></a><br>
+<b><a href="https://x.com/rjarivi/status/2136067389829861616">即将上线的 VibeFolios 改版</a></b><br>
+VibeFolios.com 即将推出的大规模改版预览，作者用 Astra 6.3 重做，并称这是自己从模型里得到过的最好界面体验。<br>
+<sub>A preview of a large VibeFolios.com redesign rebuilt with Astra 6.3, which the author calls the best UI and UX they have gotten from a model.</sub><br>
+<a href="https://x.com/rjarivi">@rjarivi</a>
+<br><a href="https://x.com/rjarivi/status/2136067389829861616">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
+<a id="petlew1-359647"></a>
+<a href="https://x.com/petlew1/status/2133626054338359647"><img src="https://pbs.twimg.com/media/HZwpgY2XIAAsrVZ.jpg" width="240" alt="关于刷手机浪费时间的互动故事"></a><br>
+<b><a href="https://x.com/petlew1/status/2133626054338359647">关于刷手机浪费时间的互动故事</a></b><br>
+一个用 GPT-6.3 Astra 制作的互动故事，展示手机和刷屏占用了多少时间，发布在 getwhoa.app。<br>
+<sub>An interactive story built with GPT-6.3 Astra that shows how much time phones and scrolling take, published at getwhoa.app.</sub><br>
+<a href="https://x.com/petlew1">@petlew1</a>
+<br><a href="https://x.com/petlew1/status/2133626054338359647">原帖</a> · <a href="https://getwhoa.app/scrolling">演示</a> · 2026-12-17
+</td>
+<td width="33%" valign="top">
+<a id="poliklot-140272"></a>
+<a href="https://x.com/poliklot/status/2133607289257140272"><img src="https://pbs.twimg.com/amplify_video_thumb/2133607141541834753/img/r232VVUGi93WqJHK.jpg" width="240" alt="带巨大眼睛的作品集网站"></a><br>
+<b><a href="https://x.com/poliklot/status/2133607289257140272">带巨大眼睛的作品集网站</a></b><br>
+一个用 GPT-6.3 Astra 制作的作品集网站，页面上有一只大眼睛，按住眼睛会触发互动。<br>
+<sub>A portfolio site built with GPT-6.3 Astra that features a large eye; pressing and holding the eye triggers the interaction.</sub><br>
+<a href="https://x.com/poliklot">@poliklot</a>
+<br><a href="https://x.com/poliklot/status/2133607289257140272">原帖</a> · 2026-12-17
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="tripaw_eth-454827"></a>
+<a href="https://x.com/tripaw_eth/status/2133363422016454827"><img src="https://pbs.twimg.com/amplify_video_thumb/2133362921497583616/img/V_iDHulBaaYmRAib.jpg" width="240" alt="《鹤汀·琉璃宫》：可以走进去的中式画卷"></a><br>
+<b><a href="https://x.com/tripaw_eth/status/2133363422016454827">《鹤汀·琉璃宫》：可以走进去的中式画卷</a></b><br>
+一个可以走进去的中式画卷场景《鹤汀·琉璃宫》，作者在尝试用 GPT-6.3 Astra 做 UI 时完成。可以沿九曲桥看四季，也可以在亭里挂愿签。<br>
+<sub>A walkable Chinese scroll scene called 鹤汀·琉璃宫, made while trying GPT-6.3 Astra for UI. Visitors can follow a zigzag bridge through the seasons or hang a wish slip in a pavilion.</sub><br>
+<a href="https://x.com/tripaw_eth">@tripaw_eth</a>
+<br><a href="https://x.com/tripaw_eth/status/2133363422016454827">原帖</a> · <a href="https://wish.zz.place/">演示</a> · 2026-12-17
+</td>
 <td width="33%" valign="top">
 <a id="x-2133587533187490072"></a>
 <a href="https://x.com/MikeTigger65/status/2133587533187490072"><img src="https://ai-radio.cc/assets/worlds/studio.webp" width="240" alt="Mike’s AI Radio 的 17 个声音世界"></a><br>
@@ -28,6 +66,8 @@
 <a href="https://x.com/clarapetramusic">@clarapetramusic</a>
 <br><a href="https://x.com/clarapetramusic/status/2133759219606454378">原帖</a> · 2026-12-18
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jhon_maurilio-837822"></a>
 <a href="https://x.com/Jhon_Maurilio/status/2133908262667837822"><img src="https://pbs.twimg.com/amplify_video_thumb/2133677100280242176/img/GMS8e72fR0p63nqH.jpg" width="240" alt="像预告片一样的纳尼亚粉丝网站"></a><br>
@@ -37,8 +77,6 @@
 <a href="https://x.com/Jhon_Maurilio">@Jhon_Maurilio</a>
 <br><a href="https://x.com/Jhon_Maurilio/status/2133908262667837822">原帖</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="yingchixia-394403"></a>
 <a href="https://x.com/yingchixia/status/2133831279892394403"><img src="https://pbs.twimg.com/media/HZzjzoda4AAgKfQ.jpg" width="240" alt="圣诞树贺卡网站"></a><br>
@@ -57,6 +95,8 @@
 <a href="https://x.com/AnovaCEO">@AnovaCEO</a>
 <br><a href="https://x.com/AnovaCEO/status/2134351231317590417">原帖</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="entropicengine-724388"></a>
 <a href="https://x.com/entropicEngine/status/2134454062921724388"><img src="https://pbs.twimg.com/amplify_video_thumb/2134453598914301952/img/m0de7m43Lk3Aaz5t.jpg" width="240" alt="有花朵和蝴蝶的饮食记录应用"></a><br>
@@ -66,8 +106,6 @@
 <a href="https://x.com/entropicEngine">@entropicEngine</a>
 <br><a href="https://x.com/entropicEngine/status/2134454062921724388">原帖</a> · 2026-12-20
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="smardio-306919"></a>
 <a href="https://x.com/smardio/status/2134668519795306919"><img src="https://pbs.twimg.com/amplify_video_thumb/2134667199331934208/img/NX5l-lruSntmCETI.jpg" width="240" alt="大约 300 KB 的语音应用官网"></a><br>
@@ -86,6 +124,8 @@
 <a href="https://x.com/Nicolaipalmk">@Nicolaipalmk</a>
 <br><a href="https://x.com/Nicolaipalmk/status/2134956828026921467">原帖</a> · 2026-12-21
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tempura0oc-606386"></a>
 <a href="https://x.com/tempura0oc/status/2134977878848606386"><img src="https://pbs.twimg.com/media/HaD2gkTXAAEqUMm.jpg" width="240" alt="Pipit：偷一根薯条就得到邮票"></a><br>
@@ -95,8 +135,6 @@
 <a href="https://x.com/tempura0oc">@tempura0oc</a>
 <br><a href="https://x.com/tempura0oc/status/2134977878848606386">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="turnfeed-594650"></a>
 <a href="https://x.com/Turnfeed/status/2134974004280594650"><img src="https://pbs.twimg.com/amplify_video_thumb/2134973912442195969/img/w_2haud7hFgSfetE.jpg" width="240" alt="Turnfeed：可以走进去的社交网络"></a><br>
@@ -115,6 +153,8 @@
 <a href="https://x.com/jasonyuanxy">@jasonyuanxy</a>
 <br><a href="https://x.com/jasonyuanxy/status/2135283776754536841">原帖</a> · 2026-12-22
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="zecepti0n-005794"></a>
 <a href="https://x.com/zecepti0n/status/2135241507297005794"><img src="https://pbs.twimg.com/media/HaHmtzFbEAAgpHW.jpg" width="240" alt="变成可探索飞船的个人网站"></a><br>
@@ -124,8 +164,6 @@
 <a href="https://x.com/zecepti0n">@zecepti0n</a>
 <br><a href="https://x.com/zecepti0n/status/2135241507297005794">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="sgksportstv-755653"></a>
 <a href="https://x.com/Sgksportstv/status/2135651644968755653"><img src="https://pbs.twimg.com/amplify_video_thumb/2135643587870343168/img/Gxv-rprIXTpNYWTs.jpg" width="240" alt="猫猫村 3D 交互式全景网站"></a><br>
@@ -144,6 +182,8 @@
 <a href="https://x.com/ZhioA39842">@ZhioA39842</a>
 <br><a href="https://x.com/ZhioA39842/status/2135694367402946862">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="grokerspaniel-944531"></a>
 <a href="https://x.com/Grokerspaniel/status/2135903288700944531"><img src="https://pbs.twimg.com/amplify_video_thumb/2134090606339321856/img/42YjNl61xIKDsMtT.jpg" width="240" alt="交互式太阳系行星体重换算网页应用"></a><br>
@@ -153,6 +193,16 @@
 <a href="https://x.com/Grokerspaniel">@Grokerspaniel</a>
 <br><a href="https://x.com/Grokerspaniel/status/2135903288700944531">原帖</a> · 2026-12-24
 </td>
+<td width="33%" valign="top">
+<a id="indrastico-097622"></a>
+<a href="https://x.com/indrastico/status/2136227975532097622"><img src="https://pbs.twimg.com/amplify_video_thumb/2136227943852417024/img/CJO-0t1sDTmhHWrZ.jpg" width="240" alt="Groove Is in the Heart 采样拆解"></a><br>
+<b><a href="https://x.com/indrastico/status/2136227975532097622">Groove Is in the Heart 采样拆解</a></b><br>
+针对 Deee-Lite《Groove Is in the Heart》的采样拆解作品，由 Astra 6.3 制作、Opus 5.6 编排，并用到 Z-Image 肖像、音频反应表演、ComfyUI 中的 MiniMax H3 镜头、BiRefNet 剪影和 PyTorch 作曲。<br>
+<sub>A sample breakdown of Deee-Lite’s Groove Is in the Heart, made with Astra 6.3 and orchestrated by Opus 5.6, using Z-Image, MiniMax H3, BiRefNet, and PyTorch.</sub><br>
+<a href="https://x.com/indrastico">@indrastico</a>
+<br><a href="https://x.com/indrastico/status/2136227975532097622">原帖</a> · 2026-12-25
+</td>
+<td width="33%" valign="top"></td>
 </tr>
 </table>
 

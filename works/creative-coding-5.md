@@ -4,11 +4,40 @@
 
 Creative coding, plus code works that did not fit a narrower shelf.
 
-653 works. This page shows 120.
+661 works. This page shows 120.
 
 [Previous](creative-coding-4.md) · 5 / 6 · [Next](creative-coding-6.md) · [简体中文](creative-coding-5.zh-CN.md)
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a id="ayushkumar82274-487116"></a>
+<a href="https://x.com/AYUSHKUMAR82274/status/2131506682895487116"><img src="https://pbs.twimg.com/amplify_video_thumb/2131506357757157376/img/fKKRwnhDiyRnW2fr.jpg" width="240" alt="Mechanical-to-electrical CAD handoff"></a><br>
+<b><a href="https://x.com/AYUSHKUMAR82274/status/2131506682895487116">Mechanical-to-electrical CAD handoff</a></b><br>
+A 25-second clip of the model automating the handoff from mechanical to electrical CAD and keeping a flexible board layout tied to the 3D design, per the post.<br>
+<sub>一段 25 秒的视频，据帖子所述，模型自动完成机械到电气的 CAD 交接，并让柔性电路板布局与 3D 设计保持一致。</sub><br>
+<a href="https://x.com/AYUSHKUMAR82274">@AYUSHKUMAR82274</a>
+<br><a href="https://x.com/AYUSHKUMAR82274/status/2131506682895487116">Post</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="rakshit-yadav19-101053"></a>
+<a href="https://x.com/rakshit_yadav19/status/2131495731857101053"><img src="https://pbs.twimg.com/amplify_video_thumb/2131495659228557312/img/v_sJteqo9hZvxYVt.jpg" width="240" alt="A 60-second clip, no description"></a><br>
+<b><a href="https://x.com/rakshit_yadav19/status/2131495731857101053">A 60-second clip, no description</a></b><br>
+A 60-second video made with GPT-6.3 Astra; the post is a reaction and doesn't say what it shows.<br>
+<sub>一段 60 秒的视频，帖子只是感叹，没说内容。</sub><br>
+<a href="https://x.com/rakshit_yadav19">@rakshit_yadav19</a>
+<br><a href="https://x.com/rakshit_yadav19/status/2131495731857101053">Post</a> · 2026-12-11
+</td>
+<td width="33%" valign="top">
+<a id="wes-walke-151387"></a>
+<a href="https://x.com/wes_walke/status/2131494198415151387"><img src="https://pbs.twimg.com/amplify_video_thumb/2131493547295576064/img/_OIBV0YkqlYZm0B5.jpg" width="240" alt="A 41-second piece made with no assets"></a><br>
+<b><a href="https://x.com/wes_walke/status/2131494198415151387">A 41-second piece made with no assets</a></b><br>
+A 41-second visual piece; the author says the model worked for 15 minutes with no assets provided.<br>
+<sub>一段 41 秒的视觉作品；作者说模型工作了 15 分钟，没有提供任何素材。</sub><br>
+<a href="https://x.com/wes_walke">@wes_walke</a>
+<br><a href="https://x.com/wes_walke/status/2131494198415151387">Post</a> · 2026-12-11
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a id="defimeron-391347"></a>
@@ -930,6 +959,17 @@ Custom fonts created with GPT-6.3 Astra.<br>
 <br><a href="https://x.com/kng_lax/status/2135459394527617181">Post</a> · 2026-12-23
 </td>
 <td width="33%" valign="top">
+<a id="AlemowanGK-053816"></a>
+<a href="https://x.com/AlemowanGK/status/2136112729543053816"><img src="https://pbs.twimg.com/media/HaT_J9VaMAAOtXx.jpg" width="240" alt="Veins Unbound, a wuxia roguelite of eight schools"></a><br>
+<b><a href="https://x.com/AlemowanGK/status/2136112729543053816">Veins Unbound, a wuxia roguelite of eight schools</a></b><br>
+Veins Unbound, also called 逆脉, is a folklore-inspired martial-arts roguelite with eight schools and over a hundred techniques, built in Codex with Astra 6.3.<br>
+<sub>《逆脉》是一部取材民间传说的武侠肉鸽，设有八个门派和上百种招式，在 Codex 里用 Astra 6.3 做成。</sub><br>
+<a href="https://x.com/AlemowanGK">@AlemowanGK</a>
+<br><a href="https://x.com/AlemowanGK/status/2136112729543053816">Post</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="slagpile-391373"></a>
 <a href="https://x.com/SLAGPILE/status/2135846492405391373"><img src="https://pbs.twimg.com/amplify_video_thumb/2135844851136557056/img/EgzUts74ogUeeMTY.jpg" width="240" alt="30-minute autonomous musical pixel-art webpage"></a><br>
 <b><a href="https://x.com/SLAGPILE/status/2135846492405391373">30-minute autonomous musical pixel-art webpage</a></b><br>
@@ -938,8 +978,15 @@ A musical interactive pixel-art webpage built autonomously when the author gave 
 <a href="https://x.com/SLAGPILE">@SLAGPILE</a>
 <br><a href="https://x.com/SLAGPILE/status/2135846492405391373">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="shohdi2-349525"></a>
+<a href="https://x.com/shohdi2/status/2136251763120349525"><img src="https://pbs.twimg.com/amplify_video_thumb/2136251674415009793/img/Rh8dyu0jsjyTNcLs.jpg" width="240" alt="VESPER WILDS, an open-source VR wildlife adventure"></a><br>
+<b><a href="https://x.com/shohdi2/status/2136251763120349525">VESPER WILDS, an open-source VR wildlife adventure</a></b><br>
+VESPER WILDS, an open-source VR wildlife adventure for Quest 3 and Windows, built with Codex and ChatGPT Astra 6.3, with 11 animal forms.<br>
+<sub>一款叫 VESPER WILDS 的开源 VR 野生动物冒险，支持 Meta Quest 3 和 Windows，用 Codex 和 ChatGPT Astra 6.3 做成，玩家可变成 11 种动物去潜水、飞行、奔跑和探索。</sub><br>
+<a href="https://x.com/shohdi2">@shohdi2</a>
+<br><a href="https://x.com/shohdi2/status/2136251763120349525">Post</a> · 2026-12-25
+</td>
 <td width="33%" valign="top">
 <a id="aiislove666-315953"></a>
 <a href="https://x.com/aiislove666/status/2131488610218315953"><img src="https://pbs.twimg.com/amplify_video_thumb/2131488518681866240/img/vCHyPFDnH9iAIytr.jpg" width="240" alt="A pelican that used 5% of the quota"></a><br>
@@ -949,6 +996,8 @@ A 6-second pelican clip; the author says it used 5% of the Plus plan's 5-hour li
 <a href="https://x.com/aiislove666">@aiislove666</a>
 <br><a href="https://x.com/aiislove666/status/2131488610218315953">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="jasonmichalas-738328"></a>
 <a href="https://x.com/JasonMichalas/status/2131546462626738328"><img src="https://pbs.twimg.com/amplify_video_thumb/2131546395916021760/img/0Eay3D0uG4U5s-a0.jpg" width="240" alt="A 30-second clip, no description"></a><br>
@@ -967,8 +1016,6 @@ A scene made with GPT-6.3 Astra using Three.js and TSL, which the author says wa
 <a href="https://x.com/EVMlord">@EVMlord</a>
 <br><a href="https://x.com/EVMlord/status/2133163837696159928">Post</a> · 2026-12-16
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="heynnnancylab-556327"></a>
 <a href="https://x.com/Heynnnancylab/status/2132972218334556327"><img src="https://pbs.twimg.com/amplify_video_thumb/2132715529861529600/img/KoVTivm_IKxRVHWD.jpg" width="240" alt="The Peony Pavilion, three gates on a rotating stage"></a><br>
@@ -978,6 +1025,8 @@ Part 2 of 3 of The Peony Pavilion: three gates on one rotating stage, generated 
 <a href="https://x.com/Heynnnancylab">@Heynnnancylab</a>
 <br><a href="https://x.com/Heynnnancylab/status/2132972218334556327">Post</a> · 2026-12-16
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="blisskgh1om-358720"></a>
 <a href="https://x.com/Blisskgh1om/status/2133414257291358720"><img src="https://pbs.twimg.com/amplify_video_thumb/2133405731747745792/img/LhuycF25rU7WI6O1.jpg" width="240" alt="The story of Mount Everest in code"></a><br>
@@ -996,8 +1045,6 @@ An open-source set of more than 10,000 stacked pixel assets plus skills to make 
 <a href="https://x.com/oliviermichon">@oliviermichon</a>
 <br><a href="https://x.com/oliviermichon/status/2133666786226909287">Post</a> · 2026-12-17
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="wentaopeng1-397947"></a>
 <a href="https://x.com/WenTaoPeng1/status/2133669447487397947"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2133669435881738241/pu/img/J_i694IJ_iYlaofm.jpg" width="240" alt="Draw a fish and watch it swim"></a><br>
@@ -1007,6 +1054,8 @@ A GPT-6.3 Astra toy where you sketch a fish on a small monitor, place it in a gl
 <a href="https://x.com/WenTaoPeng1">@WenTaoPeng1</a>
 <br><a href="https://x.com/WenTaoPeng1/status/2133669447487397947">Post</a> · 2026-12-17
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="xichoyng1-252508"></a>
 <a href="https://x.com/xichoyng1/status/2133348751683252508"><img src="https://pbs.twimg.com/amplify_video_thumb/2133348704698748928/img/0YxRoxJbizd8EDbu.jpg" width="240" alt="On Rotation 001, a vinyl visualizer"></a><br>
@@ -1025,8 +1074,6 @@ An interactive periodic table built with GPT-6.3 Astra and published on Kiwoo, w
 <a href="https://x.com/WenTaoPeng1">@WenTaoPeng1</a>
 <br><a href="https://x.com/WenTaoPeng1/status/2133789570986635659">Post</a> · <a href="https://kiwoo.ai/play">Demo</a> · 2026-12-18
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="atelieroflightx-248608"></a>
 <a href="https://x.com/AtelierOfLightX/status/2134293704991248608"><img src="https://pbs.twimg.com/amplify_video_thumb/2134293467396509696/img/xXe0i1IGcT30CQ6C.jpg" width="240" alt="Astra painting one brushstroke at a time"></a><br>
@@ -1036,6 +1083,8 @@ A system that lets GPT-6.3 Astra paint one brushstroke at a time. The author sho
 <a href="https://x.com/AtelierOfLightX">@AtelierOfLightX</a>
 <br><a href="https://x.com/AtelierOfLightX/status/2134293704991248608">Post</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="burul_emirhan-046725"></a>
 <a href="https://x.com/burul_emirhan/status/2134374891923046725"><img src="https://pbs.twimg.com/media/HZ7SfVfXMAAJM-z.jpg" width="240" alt="A piece the author made with GPT-6.3 Astra"></a><br>
@@ -1054,8 +1103,6 @@ The author says they made this with GPT 6.3 Astra. The post does not describe wh
 <a href="https://x.com/gaganmanit">@gaganmanit</a>
 <br><a href="https://x.com/gaganmanit/status/2134322497600537019">Post</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="hungryh8888-037893"></a>
 <a href="https://x.com/hungryh8888/status/2134335410260037893"><img src="https://pbs.twimg.com/amplify_video_thumb/2134335036748951552/img/WswpgB1QH8R9IO8d.jpg" width="240" alt="A Christmas greeting for Purdue"></a><br>
@@ -1065,6 +1112,8 @@ A Christmas greeting for Purdue Boilermakers, created with GPT-6.3 Astra. The po
 <a href="https://x.com/hungryh8888">@hungryh8888</a>
 <br><a href="https://x.com/hungryh8888/status/2134335410260037893">Post</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="imwilsontom-984927"></a>
 <a href="https://x.com/imwilsontom/status/2134437483240984927"><img src="https://pbs.twimg.com/amplify_video_thumb/2134437375518691328/img/wKSdQemoBFH4aGeZ.jpg" width="240" alt="Toilet shapes after nearly 900 simulations"></a><br>
@@ -1083,8 +1132,6 @@ Images from moons you can land on in Planetary Lander, an app the author says wa
 <a href="https://x.com/KarimElmahmoudi">@KarimElmahmoudi</a>
 <br><a href="https://x.com/KarimElmahmoudi/status/2134329064437801118">Post</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="madeby_rnj-833701"></a>
 <a href="https://x.com/madeby_rnj/status/2134391054845833701"><img src="https://pbs.twimg.com/amplify_video_thumb/2134390861488381952/img/6y7j-UsG6MChv8Gu.jpg" width="240" alt="PeepShow, a glance overlay that stays in the browser"></a><br>
@@ -1094,6 +1141,8 @@ PeepShow, built with GPT-6.3 Astra, takes a clip, estimates where someone is loo
 <a href="https://x.com/madeby_rnj">@madeby_rnj</a>
 <br><a href="https://x.com/madeby_rnj/status/2134391054845833701">Post</a> · <a href="https://peepshow.vercel.app/">Demo</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="salvimitanshu-353553"></a>
 <a href="https://x.com/SalviMitanshu/status/2134401436549353553"><img src="https://pbs.twimg.com/amplify_video_thumb/2134401261034500096/img/RH-Ibgp-Ov-X5ySZ.jpg" width="240" alt="A Valorant edit made through After Effects"></a><br>
@@ -1112,8 +1161,6 @@ A 39-second walkthrough of a snowy village built with GPT-6.3 Astra. Visitors go
 <a href="https://x.com/xxekyu">@xxekyu</a>
 <br><a href="https://x.com/xxekyu/status/2134278299685953959">Post</a> · <a href="https://kyuob.com/wish-tree/">Demo</a> · 2026-12-19
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="anicca_app-994220"></a>
 <a href="https://x.com/anicca_app/status/2134676521339994220"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2134676323058556928/pu/img/d3QpK5eBWRZj8RuR.jpg" width="240" alt="Anicca, a bird you hold and release"></a><br>
@@ -1122,53 +1169,6 @@ Anicca · The World You Cannot Keep, made with GPT-6.3 Astra. The author says yo
 <sub>用 GPT-6.3 Astra 做的 Anicca · The World You Cannot Keep。作者说按住可以把小鸟拉近，放开后看河水改变。</sub><br>
 <a href="https://x.com/anicca_app">@anicca_app</a>
 <br><a href="https://x.com/anicca_app/status/2134676521339994220">Post</a> · 2026-12-20
-</td>
-<td width="33%" valign="top">
-<a id="baihaoqi1-940511"></a>
-<a href="https://x.com/baihaoqi1/status/2134633742190940511"><img src="https://pbs.twimg.com/amplify_video_thumb/2134633642278494208/img/713X9gcJKOwWi3l2.jpg" width="240" alt="Jupiter clouds, flooding"></a><br>
-<b><a href="https://x.com/baihaoqi1/status/2134633742190940511">Jupiter clouds, flooding</a></b><br>
-A Jupiter cloud scene the author says GPT 6.3 Astra made at an extremely high thinking level. The post describes the clouds as flooding.<br>
-<sub>作者说 GPT 6.3 Astra 在极高思考档做成的木星云景。帖子把这些云写成正在漫上来。</sub><br>
-<a href="https://x.com/baihaoqi1">@baihaoqi1</a>
-<br><a href="https://x.com/baihaoqi1/status/2134633742190940511">Post</a> · 2026-12-20
-</td>
-<td width="33%" valign="top">
-<a id="bariswha-752267"></a>
-<a href="https://x.com/bariswha/status/2134538890186752267"><img src="https://pbs.twimg.com/amplify_video_thumb/2134538563605684224/img/3y4xXMSN5SAek2RT.jpg" width="240" alt="Five browser games, starting with Pizza or Panic"></a><br>
-<b><a href="https://x.com/bariswha/status/2134538890186752267">Five browser games, starting with Pizza or Panic</a></b><br>
-Five browser games the authors say they built with GPT-6.3 Astra and put in Basic Launch on CrazyGames. The post details Pizza or Panic, including 392 automated test orders and a…<br>
-<sub>作者说用 GPT-6.3 Astra 做了五款浏览器游戏，并放进 CrazyGames 的 Basic Launch。帖子细写了 Pizza or Panic，包括 392 次自动测试订单，以及教程期间披萨不能烤焦的规则。</sub><br>
-<a href="https://x.com/bariswha">@bariswha</a>
-<br><a href="https://x.com/bariswha/status/2134538890186752267">Post</a> · 2026-12-20
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="combatsheep-979798"></a>
-<a href="https://x.com/combatsheep/status/2134674806150979798"><img src="https://pbs.twimg.com/amplify_video_thumb/2134674686693068800/img/64ZxRZhT5BzcXzhW.jpg" width="240" alt="A dog park used to test an Astra dog model"></a><br>
-<b><a href="https://x.com/combatsheep/status/2134674806150979798">A dog park used to test an Astra dog model</a></b><br>
-The author had GPT-6.3 Astra make a 3D dog model, then used OpenCode and Muse Ember 1.1 to build a dog park and check that the model works.<br>
-<sub>作者先让 GPT-6.3 Astra 做了一个狗的三维模型，再用 OpenCode 和 Muse Ember 1.1 做了一个狗公园，检查这个模型能不能用。</sub><br>
-<a href="https://x.com/combatsheep">@combatsheep</a>
-<br><a href="https://x.com/combatsheep/status/2134674806150979798">Post</a> · 2026-12-20
-</td>
-<td width="33%" valign="top">
-<a id="dr_sky12-477495"></a>
-<a href="https://x.com/Dr_sky12/status/2134722370187477495"><img src="https://pbs.twimg.com/amplify_video_thumb/2134720161332740096/img/mwyD_QMiwhrUUuEb.jpg" width="240" alt="VITA, a fantasy world inside the body"></a><br>
-<b><a href="https://x.com/Dr_sky12/status/2134722370187477495">VITA, a fantasy world inside the body</a></b><br>
-VITA: The Living World, built with GPT-6.3 Astra. The author describes a fantasy of the human body where you trade glucose with enzymes, earn ATP at a waterfall, and learn cellula…<br>
-<sub>用 GPT-6.3 Astra 做的 VITA: The Living World。作者写了一个人体幻想世界，可以和酶交换葡萄糖、在瀑布边获得 ATP，并学习细胞通路。</sub><br>
-<a href="https://x.com/Dr_sky12">@Dr_sky12</a>
-<br><a href="https://x.com/Dr_sky12/status/2134722370187477495">Post</a> · 2026-12-20
-</td>
-<td width="33%" valign="top">
-<a id="foxylonksy-907380"></a>
-<a href="https://x.com/FoxyLonksy/status/2134697878966907380"><img src="https://pbs.twimg.com/amplify_video_thumb/2134697706107162624/img/X0zHTBCRM19tBc-y.jpg" width="240" alt="A baccarat predictor concept"></a><br>
-<b><a href="https://x.com/FoxyLonksy/status/2134697878966907380">A baccarat predictor concept</a></b><br>
-A VFX concept the author made with GPT-6.3 Astra. They say it tracks the shuffle, rebuilds the deck and locks five predictions before the dealer turns a card, and they ask how far…<br>
-<sub>作者用 GPT-6.3 Astra 做的视觉特效概念。作者说它追踪洗牌、重建牌副，并在荷官翻牌前锁定五个预测，并问这离真正可用还有多远。</sub><br>
-<a href="https://x.com/FoxyLonksy">@FoxyLonksy</a>
-<br><a href="https://x.com/FoxyLonksy/status/2134697878966907380">Post</a> · 2026-12-20
 </td>
 </tr>
 </table>

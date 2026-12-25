@@ -4,7 +4,7 @@
 
 教程、迁移说明和做法笔记。
 
-共 38 条。本页 38 条。
+共 39 条。本页 39 条。
 
 <table>
 <tr>
@@ -256,6 +256,15 @@ Yuki 3D 同人项目的制作过程总结，介绍如何用 AI 工具制作 Yuki
 <br><a href="https://x.com/badxstudio/status/2135159667240382864">原帖</a> · <a href="https://www.youtube.com/watch?v=d69bUha9C_o">演示</a> · 2026-12-22
 </td>
 <td width="33%" valign="top">
+<a id="kaisees8-231731"></a>
+<a href="https://x.com/kaisees8/status/2136056170272231731"><img src="https://pbs.twimg.com/amplify_video_thumb/2136055959277522944/img/Cs3buiKi-2_PCNGF.jpg" width="240" alt="凌晨三点安静上厕所的建议"></a><br>
+<b><a href="https://x.com/kaisees8/status/2136056170272231731">凌晨三点安静上厕所的建议</a></b><br>
+GPT-6.3 Astra 给出的幽默回答，讲如何在凌晨三点上厕所而不吵醒对方，涉及对准水面、洗手池、坐下以及冲水。<br>
+<sub>A humorous GPT-6.3 Astra answer on how to pee at 3 AM without waking a partner, covering the toilet, the sink, sitting down, and the flush.</sub><br>
+<a href="https://x.com/kaisees8">@kaisees8</a>
+<br><a href="https://x.com/kaisees8/status/2136056170272231731">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
 <a id="smileofflinehq-908441"></a>
 <a href="https://x.com/SmileOfflineHQ/status/2135810360443908441"><img src="https://pbs.twimg.com/amplify_video_thumb/2135809672451919872/img/o-Ftycco3QQcfGd-.jpg" width="240" alt="Blender 动画制作拆解：无头骑士拿自己头当自拍相机"></a><br>
 <b><a href="https://x.com/SmileOfflineHQ/status/2135810360443908441">Blender 动画制作拆解：无头骑士拿自己头当自拍相机</a></b><br>
@@ -264,6 +273,8 @@ Yuki 3D 同人项目的制作过程总结，介绍如何用 AI 工具制作 Yuki
 <a href="https://x.com/SmileOfflineHQ">@SmileOfflineHQ</a>
 <br><a href="https://x.com/SmileOfflineHQ/status/2135810360443908441">原帖</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="cpp-3d-styles"></a>
 <p><em>无静帧预览</em></p>
@@ -273,8 +284,6 @@ Yuki 3D 同人项目的制作过程总结，介绍如何用 AI 工具制作 Yuki
 @Peter Gostev
 <br><a href="https://github.com/petergpt/cpp-3d-styles">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="davidondrej-gpt-review-skill"></a>
 <p><em>无静帧预览</em></p>
@@ -293,6 +302,8 @@ Yuki 3D 同人项目的制作过程总结，介绍如何用 AI 工具制作 Yuki
 @Dominik Kundel
 <br><a href="https://x.com/dkundel/status/2131522632688291959">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="migrate-to-responses"></a>
 <p><em>无静帧预览</em></p>
@@ -302,8 +313,6 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://developers.openai.com/api/docs/guides/migrate-to-responses">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="migration-guide-audit-prompt"></a>
 <p><em>无静帧预览</em></p>
@@ -322,6 +331,8 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 @Michael Wall
 <br><a href="https://x.com/sound4movement/status/2131466762399162531">原帖</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="two-prompts-sutro-baths"></a>
 <p><em>无静帧预览</em></p>
@@ -331,8 +342,6 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 @Sharif Shameem
 <br><a href="https://x.com/sharifshameem/status/2131472455046930477">原帖</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="bai_su19253-636686"></a>
 <p><em>无静帧预览</em></p>
@@ -351,6 +360,8 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 <a href="https://x.com/jassimamanullah">@jassimamanullah</a>
 <br><a href="https://x.com/jassimamanullah/status/2135416324658692155">原帖</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="buildcoherence-402477"></a>
 <a href="https://x.com/BuildCoherence/status/2135849641371402477"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135849545791651841/pu/img/92ke3Ndo0baMlk34.jpg" width="240" alt="可视化拆解大模型推理思考档位（Effort Level）机制"></a><br>
@@ -360,8 +371,6 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 <a href="https://x.com/BuildCoherence">@BuildCoherence</a>
 <br><a href="https://x.com/BuildCoherence/status/2135849641371402477">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lukasaidev-116214"></a>
 <a href="https://x.com/lukasaidev/status/2135872414412116214"><img src="https://pbs.twimg.com/media/HaQkgNTXsAIS9Jl.jpg" width="240" alt="单人无工作室开发 3D 微信小游戏变现全流程拆解"></a><br>
@@ -380,6 +389,5 @@ Chat Completions 如何对应到 Responses。示例使用 gpt-6.3-astra。<br>
 <a href="https://x.com/pakashiro">@pakashiro</a>
 <br><a href="https://x.com/pakashiro/status/2135792136725594358">原帖</a> · 2026-12-24
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

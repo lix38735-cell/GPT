@@ -84,7 +84,7 @@ Works you can open or watch. Each shelf below shows a short list and links to th
 
 ### Websites & UI
 
-Sites, interfaces, and front-end work. Showing 9 of 135.
+Sites, interfaces, and front-end work. Showing 9 of 140.
 
 <table>
 <tr>
@@ -176,13 +176,13 @@ A 14-second design from one prompt in the motion_so harness; the author says Ast
 </tr>
 </table>
 
-[All 135](works/websites-ui.md)
+[All 140](works/websites-ui.md)
 
 <a id="games"></a>
 
 ### Games
 
-Games and other playable pieces. Showing 9 of 868.
+Games and other playable pieces. Showing 9 of 970.
 
 <table>
 <tr>
@@ -275,13 +275,13 @@ A Three.js game in which pirate ships trade cannon fire, built from a one-line r
 </tr>
 </table>
 
-[All 868](works/games.md)
+[All 970](works/games.md)
 
 <a id="3d-webgl"></a>
 
 ### 3D & WebGL
 
-3D scenes, WebGL, and spatial work. Showing 9 of 878.
+3D scenes, WebGL, and spatial work. Showing 9 of 967.
 
 <table>
 <tr>
@@ -373,13 +373,13 @@ A 60-second film of 19 cuts and about 32.4M polygons, written in C++ with no liv
 </tr>
 </table>
 
-[All 878](works/3d-webgl.md)
+[All 967](works/3d-webgl.md)
 
 <a id="animation-video"></a>
 
 ### Animation & Video
 
-Animation, video, and pieces with sound. Showing 9 of 1297.
+Animation, video, and pieces with sound. Showing 9 of 1356.
 
 <table>
 <tr>
@@ -472,13 +472,13 @@ A real-time browser simulation of Eddie Van Halen's Beat It solo, played as his 
 </tr>
 </table>
 
-[All 1297](works/animation-video.md)
+[All 1356](works/animation-video.md)
 
 <a id="dataviz"></a>
 
 ### Data viz
 
-Data visualization. Showing 9 of 28.
+Data visualization. Showing 9 of 32.
 
 <table>
 <tr>
@@ -501,6 +501,17 @@ A 15-second look at a system being built to track every play: players, a synced 
 <br><a href="https://x.com/danicrack18_/status/2131887221187752228">Post</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="literallydenis-388076"></a>
+<a href="https://x.com/literallydenis/status/2136061724084388076"><img src="assets/previews/literallydenis-388076.gif" width="240" alt="A clickable 2,600-year-old Babylonian world map"></a><br>
+<b><a href="https://x.com/literallydenis/status/2136061724084388076">A clickable 2,600-year-old Babylonian world map</a></b><br>
+An interactive atlas of a 2,600-year-old Babylonian world map in which Astra 6.3 made the small circles clickable; the author found that two of them simply say city.<br>
+<sub>一张两千六百年前巴比伦世界地图的互动图集，作者请 Astra 6.3 把上面的小圆圈做成可点击，并发现其中两个只写着“城”。</sub><br>
+<a href="https://x.com/literallydenis">@literallydenis</a>
+<br><a href="https://x.com/literallydenis/status/2136061724084388076">Post</a> · <a href="https://imago-mundi-atlas.denis-shiryaev.chatgpt.site/">Demo</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="blmario669-263907"></a>
 <a href="https://x.com/blmario669/status/2134916654547263907"><img src="assets/previews/blmario669-263907.gif" width="240" alt="Crypto market-cap top 20, 2018 to now"></a><br>
 <b><a href="https://x.com/blmario669/status/2134916654547263907">Crypto market-cap top 20, 2018 to now</a></b><br>
@@ -509,8 +520,6 @@ A video of the top 20 crypto market caps from 2018 to now, with events along the
 <a href="https://x.com/blmario669">@blmario669</a>
 <br><a href="https://x.com/blmario669/status/2134916654547263907">Post</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tualatrix-750054"></a>
 <a href="https://x.com/tualatrix/status/2132657241379750054"><img src="assets/previews/tualatrix-750054.gif" width="240" alt="An interactive explainer of the PopJSON library"></a><br>
@@ -529,6 +538,8 @@ Given only one BTC chart and no extra data, the model projected the price over t
 <a href="https://x.com/AntCaveClub">@AntCaveClub</a>
 <br><a href="https://x.com/AntCaveClub/status/2131594432877367301">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="cactiium-804518"></a>
 <a href="https://x.com/cactiium/status/2132492145839804518"><img src="assets/previews/cactiium-804518.gif" width="240" alt="An interactive explainer of zkTLS"></a><br>
@@ -538,8 +549,6 @@ An interactive explainer of how zkTLS works, built with GPT-6.3 Astra, where you
 <a href="https://x.com/cactiium">@cactiium</a>
 <br><a href="https://x.com/cactiium/status/2132492145839804518">Post</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="sadalbert10-040660"></a>
 <a href="https://x.com/SadAlbert10/status/2131489734124040660"><img src="assets/previews/sadalbert10-040660.gif" width="240" alt="A persistent-mode animation"></a><br>
@@ -558,25 +567,16 @@ A nearly three-minute timeline comparing how AI looked at the start of the year 
 <a href="https://x.com/bil0090">@bil0090</a>
 <br><a href="https://x.com/bil0090/status/2131852766486126659">Post</a> · 2026-12-12
 </td>
-<td width="33%" valign="top">
-<a id="nodelay-743682"></a>
-<a href="https://x.com/_nodelay/status/2131758916178743682"><img src="assets/previews/nodelay-743682.gif" width="240" alt="An issue tracker visualization built on Astra Max"></a><br>
-<b><a href="https://x.com/_nodelay/status/2131758916178743682">An issue tracker visualization built on Astra Max</a></b><br>
-A 59-second visualization of an issue tracker, which the author says was built with Astra on the Max setting.<br>
-<sub>一段 59 秒的议题追踪（issue tracker）可视化，作者说用 Astra Max 档做成。</sub><br>
-<a href="https://x.com/_nodelay">@_nodelay</a>
-<br><a href="https://x.com/_nodelay/status/2131758916178743682">Post</a> · 2026-12-12
-</td>
 </tr>
 </table>
 
-[All 28](works/dataviz.md)
+[All 32](works/dataviz.md)
 
 <a id="agents-automation"></a>
 
 ### Agents & Automation
 
-Agents and automation. Showing 9 of 118.
+Agents and automation. Showing 9 of 128.
 
 <table>
 <tr>
@@ -668,13 +668,13 @@ A 34-second result from Persistent mode; the author says it ran about 3 hours fr
 </tr>
 </table>
 
-[All 118](works/agents-automation.md)
+[All 128](works/agents-automation.md)
 
 <a id="creative-coding"></a>
 
 ### Creative coding
 
-Creative coding, plus code works that did not fit a narrower shelf. Showing 9 of 653.
+Creative coding, plus code works that did not fit a narrower shelf. Showing 9 of 661.
 
 <table>
 <tr>
@@ -766,13 +766,13 @@ A 1-minute video showing the whole process of drawing Goku in his Super Saiyan 3
 </tr>
 </table>
 
-[All 653](works/creative-coding.md)
+[All 661](works/creative-coding.md)
 
 <a id="use-cases"></a>
 
 ## Use Cases
 
-A real task explained or simulated with the model. Showing 9 of 68.
+A real task explained or simulated with the model. Showing 9 of 171.
 
 <table>
 <tr>
@@ -786,6 +786,15 @@ A 12-second clip of the model being tested on the author's hardest radiology ima
 <br><a href="https://x.com/elietoubiana/status/2131530157823594789">Post</a> · 2026-12-11
 </td>
 <td width="33%" valign="top">
+<a id="pushmatrix-668269"></a>
+<a href="https://x.com/pushmatrix/status/2135738917823668269"><img src="assets/previews/pushmatrix-668269.gif" width="240" alt="A Rust scrapyard mech sim for VR"></a><br>
+<b><a href="https://x.com/pushmatrix/status/2135738917823668269">A Rust scrapyard mech sim for VR</a></b><br>
+A VR scrapyard mech simulator written entirely in Rust with no engine, supporting native and WebGPU builds plus hand-tracking and multiplayer.<br>
+<sub>一款全用 Rust、不用现成引擎写成的 VR 废料场机甲模拟，支持原生与 WebGPU，并带手部追踪和多人联机。</sub><br>
+<a href="https://x.com/pushmatrix">@pushmatrix</a>
+<br><a href="https://x.com/pushmatrix/status/2135738917823668269">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="deryatr-504682"></a>
 <a href="https://x.com/DeryaTR_/status/2131507984966504682"><img src="assets/previews/deryatr-504682.gif" width="240" alt="An immune cell signaling simulator"></a><br>
 <b><a href="https://x.com/DeryaTR_/status/2131507984966504682">An immune cell signaling simulator</a></b><br>
@@ -794,6 +803,8 @@ A 2-minute demo of an immune cell signaling simulator; the author believes it is
 <a href="https://x.com/DeryaTR_">@DeryaTR_</a>
 <br><a href="https://x.com/DeryaTR_/status/2131507984966504682">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0interestrates-908325"></a>
 <a href="https://x.com/0interestrates/status/2131570192144908325"><img src="assets/previews/0interestrates-908325.gif" width="240" alt="Inside a TSMC fab, in Blender"></a><br>
@@ -803,8 +814,6 @@ A 2.5-minute Blender tour inside a TSMC fab, which the author asked for to learn
 <a href="https://x.com/0interestrates">@0interestrates</a>
 <br><a href="https://x.com/0interestrates/status/2131570192144908325">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rileybrown-249128"></a>
 <a href="https://x.com/rileybrown/status/2132117315500249128"><img src="assets/previews/rileybrown-249128.gif" width="240" alt="Testing visual understanding, then explaining the process"></a><br>
@@ -823,6 +832,8 @@ A 44-second video in which the model breaks a dance routine into positions and m
 <a href="https://x.com/khajochi">@khajochi</a>
 <br><a href="https://x.com/khajochi/status/2131963981061669166">Post</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mackgrenfell-258087"></a>
 <a href="https://x.com/MackGrenfell/status/2135795049728258087"><img src="assets/previews/mackgrenfell-258087.gif" width="240" alt="Historical analysis of public Berlin Wall photos"></a><br>
@@ -832,8 +843,15 @@ A visual research project running publicly available Berlin Wall photographs thr
 <a href="https://x.com/MackGrenfell">@MackGrenfell</a>
 <br><a href="https://x.com/MackGrenfell/status/2135795049728258087">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="gabrielchua-283404"></a>
+<a href="https://x.com/gabrielchua/status/2135905730616283404"><img src="assets/previews/gabrielchua-283404.gif" width="240" alt="Pelicans on Bicycles with Sound"></a><br>
+<b><a href="https://x.com/gabrielchua/status/2135905730616283404">Pelicans on Bicycles with Sound</a></b><br>
+A GPT-6.3 Astra piece of pelicans on bicycles that uses the new sound generation capabilities, meant to be watched with sound on.<br>
+<sub>用 GPT-6.3 Astra 及其新声音生成能力做的骑自行车鹈鹕作品，作者提醒需要打开声音观看。</sub><br>
+<a href="https://x.com/gabrielchua">@gabrielchua</a>
+<br><a href="https://x.com/gabrielchua/status/2135905730616283404">Post</a> · 2026-12-24
+</td>
 <td width="33%" valign="top">
 <a id="zubububu-385295"></a>
 <a href="https://x.com/zubububu/status/2132004146098385295"><img src="assets/previews/zubububu-385295.gif" width="240" alt="Comparing a score in a video with the actual playing"></a><br>
@@ -844,34 +862,16 @@ An 18-second page the model produced from the request to compare a video's score
 <br><a href="https://x.com/zubububu/status/2132004146098385295">Post</a> · 2026-12-13
 <details><summary>Prompt</summary><p>この動画の譜面と、実際に行っている操作を比較して違いを見れるようにして</p></details>
 </td>
-<td width="33%" valign="top">
-<a id="vincenzolandino-018509"></a>
-<a href="https://x.com/vincenzolandino/status/2131914711684018509"><img src="assets/previews/vincenzolandino-018509.gif" width="240" alt="A breakdown of the last two laps at Abu Dhabi 2021"></a><br>
-<b><a href="https://x.com/vincenzolandino/status/2131914711684018509">A breakdown of the last two laps at Abu Dhabi 2021</a></b><br>
-A 139-second video in which the model breaks down the final two laps of the 2021 Abu Dhabi race; the post says little more.<br>
-<sub>一段 139 秒视频，模型拆解 2021 年阿布扎比大奖赛的最后两圈，帖子没有更多说明。</sub><br>
-<a href="https://x.com/vincenzolandino">@vincenzolandino</a>
-<br><a href="https://x.com/vincenzolandino/status/2131914711684018509">Post</a> · 2026-12-13
-</td>
-<td width="33%" valign="top">
-<a id="ali-nojoumi-189081"></a>
-<a href="https://x.com/ali_nojoumi/status/2131749091768189081"><img src="assets/previews/ali-nojoumi-189081.gif" width="240" alt="An HTML explainer of how a cordless drill works"></a><br>
-<b><a href="https://x.com/ali_nojoumi/status/2131749091768189081">An HTML explainer of how a cordless drill works</a></b><br>
-A 64-second look at a single HTML file the model made when asked for a general explanation of how a cordless drill works.<br>
-<sub>一段 64 秒的演示，模型应要求生成一个 HTML 文件，概括讲解充电电钻的工作原理。</sub><br>
-<a href="https://x.com/ali_nojoumi">@ali_nojoumi</a>
-<br><a href="https://x.com/ali_nojoumi/status/2131749091768189081">Post</a> · 2026-12-12
-</td>
 </tr>
 </table>
 
-[All 68](works/use-cases.md)
+[All 171](works/use-cases.md)
 
 <a id="prompts"></a>
 
 ## Prompts
 
-Entries that include a public prompt. They also stay in their topic category. Showing 9 of 267.
+Entries that include a public prompt. They also stay in their topic category. Showing 9 of 276.
 
 <table>
 <tr>
@@ -972,13 +972,13 @@ A 26-second video of a first-person shooter plus a trailer, from a prompt asking
 </tr>
 </table>
 
-[All 267](works/prompts.md)
+[All 276](works/prompts.md)
 
 <a id="tutorials"></a>
 
 ## Tutorials & Guides
 
-Tutorials, migration notes, and how-to writeups. Showing 9 of 38.
+Tutorials, migration notes, and how-to writeups. Showing 9 of 39.
 
 <table>
 <tr>
@@ -1076,7 +1076,7 @@ A setup guide: GPT-6.3 Astra in Codex plans a job, a community bridge sends it t
 </tr>
 </table>
 
-[All 38](works/tutorials.md)
+[All 39](works/tutorials.md)
 
 <a id="benchmarks"></a>
 
@@ -1180,7 +1180,7 @@ A six-test real-world marketing evaluation comparing Claude Opus 5.6 against GPT
 
 ## Comparisons
 
-The same task across more than one model. Showing 9 of 603.
+The same task across more than one model. Showing 9 of 629.
 
 <table>
 <tr>
@@ -1273,7 +1273,7 @@ A one-shot Blender modeling comparison in which each model renders, reviews and 
 </tr>
 </table>
 
-[All 603](works/comparisons.md)
+[All 629](works/comparisons.md)
 
 <a id="tools"></a>
 

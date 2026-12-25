@@ -67,6 +67,7 @@ FIELDS = [
     "kind",
     "likes",
     "source_list",
+    "homepage",
 ]
 
 # Blank values stay off the line so older entries and new ones share a shape.
@@ -276,7 +277,17 @@ def normalize_record(raw: dict) -> dict:
     if isinstance(sources, str):
         sources = [sources]
     record["source_list"] = [blank(item) for item in sources if blank(item)]
+    record["homepage"] = raw_homepage(raw.get("homepage"))
     return record
+
+
+def raw_homepage(value: object) -> bool | None:
+    """False hides a README featured card. Missing or true keeps the old ranking."""
+    if value is False or value == 0:
+        return False
+    if isinstance(value, str) and value.strip().lower() in {"false", "0", "no"}:
+        return False
+    return None
 
 
 def raw_likes(value: object) -> int:
@@ -291,6 +302,8 @@ def dump_line(record: dict) -> str:
     for field in FIELDS:
         value = record.get(field, "")
         if field in OMIT_WHEN_BLANK and not value:
+            continue
+        if field == "homepage" and value is not False:
             continue
         ordered[field] = value
     return json.dumps(ordered, ensure_ascii=False, separators=(",", ":"))

@@ -4,7 +4,7 @@
 
 Data visualization.
 
-28 works. This page shows 28.
+32 works. This page shows 32.
 
 <table>
 <tr>
@@ -27,6 +27,17 @@ A 15-second look at a system being built to track every play: players, a synced 
 <br><a href="https://x.com/danicrack18_/status/2131887221187752228">Post</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="literallydenis-388076"></a>
+<a href="https://x.com/literallydenis/status/2136061724084388076"><img src="https://pbs.twimg.com/amplify_video_thumb/2136061675446960128/img/V1BTabSAGqHcTvuz.jpg" width="240" alt="A clickable 2,600-year-old Babylonian world map"></a><br>
+<b><a href="https://x.com/literallydenis/status/2136061724084388076">A clickable 2,600-year-old Babylonian world map</a></b><br>
+An interactive atlas of a 2,600-year-old Babylonian world map in which Astra 6.3 made the small circles clickable; the author found that two of them simply say city.<br>
+<sub>一张两千六百年前巴比伦世界地图的互动图集，作者请 Astra 6.3 把上面的小圆圈做成可点击，并发现其中两个只写着“城”。</sub><br>
+<a href="https://x.com/literallydenis">@literallydenis</a>
+<br><a href="https://x.com/literallydenis/status/2136061724084388076">Post</a> · <a href="https://imago-mundi-atlas.denis-shiryaev.chatgpt.site/">Demo</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="blmario669-263907"></a>
 <a href="https://x.com/blmario669/status/2134916654547263907"><img src="https://pbs.twimg.com/amplify_video_thumb/2134915007590875136/img/z6XN10EBsD4cbt0O.jpg" width="240" alt="Crypto market-cap top 20, 2018 to now"></a><br>
 <b><a href="https://x.com/blmario669/status/2134916654547263907">Crypto market-cap top 20, 2018 to now</a></b><br>
@@ -35,8 +46,6 @@ A video of the top 20 crypto market caps from 2018 to now, with events along the
 <a href="https://x.com/blmario669">@blmario669</a>
 <br><a href="https://x.com/blmario669/status/2134916654547263907">Post</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tualatrix-750054"></a>
 <a href="https://x.com/tualatrix/status/2132657241379750054"><img src="https://pbs.twimg.com/amplify_video_thumb/2132657160073228289/img/jSQHaWDPRRsmJbF1.jpg" width="240" alt="An interactive explainer of the PopJSON library"></a><br>
@@ -55,6 +64,8 @@ Given only one BTC chart and no extra data, the model projected the price over t
 <a href="https://x.com/AntCaveClub">@AntCaveClub</a>
 <br><a href="https://x.com/AntCaveClub/status/2131594432877367301">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="cactiium-804518"></a>
 <a href="https://x.com/cactiium/status/2132492145839804518"><img src="https://pbs.twimg.com/amplify_video_thumb/2132484498629505024/img/GiRP0PpOVF3mw-dh.jpg" width="240" alt="An interactive explainer of zkTLS"></a><br>
@@ -64,8 +75,6 @@ An interactive explainer of how zkTLS works, built with GPT-6.3 Astra, where you
 <a href="https://x.com/cactiium">@cactiium</a>
 <br><a href="https://x.com/cactiium/status/2132492145839804518">Post</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="sadalbert10-040660"></a>
 <a href="https://x.com/SadAlbert10/status/2131489734124040660"><img src="https://pbs.twimg.com/amplify_video_thumb/2131489572886585345/img/ZADHZpIsX6ibplZM.jpg" width="240" alt="A persistent-mode animation"></a><br>
@@ -84,6 +93,8 @@ A nearly three-minute timeline comparing how AI looked at the start of the year 
 <a href="https://x.com/bil0090">@bil0090</a>
 <br><a href="https://x.com/bil0090/status/2131852766486126659">Post</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="nodelay-743682"></a>
 <a href="https://x.com/_nodelay/status/2131758916178743682"><img src="https://pbs.twimg.com/amplify_video_thumb/2131758776730685440/img/5k0s4HmJSzNC_wAy.jpg" width="240" alt="An issue tracker visualization built on Astra Max"></a><br>
@@ -93,8 +104,6 @@ A 59-second visualization of an issue tracker, which the author says was built w
 <a href="https://x.com/_nodelay">@_nodelay</a>
 <br><a href="https://x.com/_nodelay/status/2131758916178743682">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rvm0n-453979"></a>
 <a href="https://x.com/rvm0n_/status/2131885467742453979"><img src="https://pbs.twimg.com/amplify_video_thumb/2131883250029064194/img/Tu639NPt6HRmg_8a.jpg" width="240" alt="A sheet music visualization"></a><br>
@@ -113,6 +122,8 @@ A 22-second clip in which the author asks Astra to make their scatterplot a litt
 <a href="https://x.com/zswang24">@zswang24</a>
 <br><a href="https://x.com/zswang24/status/2131504274060480616">Post</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="us-stock-invest-698395"></a>
 <a href="https://x.com/us_stock_invest/status/2131662299190698395"><img src="https://pbs.twimg.com/amplify_video_thumb/2131660474790133760/img/q20w7Wk-1Jbka575.jpg" width="240" alt="US stock charts played as piano music"></a><br>
@@ -122,8 +133,15 @@ Stock price lines scroll in from the right and sound a note when they hit the pi
 <a href="https://x.com/us_stock_invest">@us_stock_invest</a>
 <br><a href="https://x.com/us_stock_invest/status/2131662299190698395">Post</a> · 2026-12-12
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="Enscion25-993048"></a>
+<a href="https://x.com/Enscion25/status/2136076856566993048"><img src="https://pbs.twimg.com/amplify_video_thumb/2136076477552644096/img/M6fgHhp431Opex9W.jpg" width="240" alt="Her Shadow Came First, Nocturne"></a><br>
+<b><a href="https://x.com/Enscion25/status/2136076856566993048">Her Shadow Came First, Nocturne</a></b><br>
+Sora running Astra 6.3 was asked to picture AI as alien intelligence and returned the piece titled Her Shadow Came First · Nocturne.<br>
+<sub>作者请使用 Astra 6.3 的 Sora 把人工智能想象成外星智能，得到题为她的影子先到来·夜曲的作品。</sub><br>
+<a href="https://x.com/Enscion25">@Enscion25</a>
+<br><a href="https://x.com/Enscion25/status/2136076856566993048">Post</a> · 2026-12-24
+</td>
 <td width="33%" valign="top">
 <a id="elleelledu-863256"></a>
 <a href="https://x.com/Elleelledu/status/2134230655248863256"><img src="https://pbs.twimg.com/media/HZ5PccPboAENh9L.jpg" width="240" alt="Editable infographic source files on Chinese architecture"></a><br>
@@ -133,6 +151,8 @@ A set of infographic source files on Chinese traditional architecture made with 
 <a href="https://x.com/Elleelledu">@Elleelledu</a>
 <br><a href="https://x.com/Elleelledu/status/2134230655248863256">Post</a> · 2026-12-19
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="muratcan-815676"></a>
 <a href="https://x.com/muratcan/status/2131772135160815676"><img src="https://pbs.twimg.com/amplify_video_thumb/2131770229000736768/img/qqvJ_lMsWDDPRTCu.jpg" width="240" alt="The Apollo 11 archive as a 3D information space"></a><br>
@@ -151,8 +171,6 @@ An animated physics explainer made with GPT-6.3 Astra illustrating how water sin
 <a href="https://x.com/ivanainai">@ivanainai</a>
 <br><a href="https://x.com/ivanainai/status/2135878012998725797">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="johnpill2000-640866"></a>
 <a href="https://x.com/johnpill2000/status/2135811279201640866"><img src="https://pbs.twimg.com/amplify_video_thumb/2135811131524448256/img/_VhlDmUAy5kW6DhE.jpg" width="240" alt="10,000-race highway lane-switching traffic simulation"></a><br>
@@ -161,6 +179,17 @@ A highway traffic simulation running 10,000 virtual 20 km races built with GPT-6
 <sub>用 GPT-6.3 Astra 编写 1 万次 20 公里高速路况模拟，量化测算频繁变道究竟能省下多少时间。</sub><br>
 <a href="https://x.com/johnpill2000">@johnpill2000</a>
 <br><a href="https://x.com/johnpill2000/status/2135811279201640866">Post</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a id="grovenx-643655"></a>
+<a href="https://x.com/grovenx/status/2136228067697643655"><img src="https://pbs.twimg.com/amplify_video_thumb/2136227695784534016/img/ZtQiRtJoYSqUOdvZ.jpg" width="240" alt="Visualizing the Sperm Race"></a><br>
+<b><a href="https://x.com/grovenx/status/2136228067697643655">Visualizing the Sperm Race</a></b><br>
+Astra 6.3 visualized the sperm journey inside the human body to show that reaching the egg first is only half of what decides the winner.<br>
+<sub>Astra 6.3 从人体内部可视化精子的整段旅程，说明最先到达卵子只是胜负的一半。</sub><br>
+<a href="https://x.com/grovenx">@grovenx</a>
+<br><a href="https://x.com/grovenx/status/2136228067697643655">Post</a> · 2026-12-25
 </td>
 <td width="33%" valign="top">
 <a id="willwang_xx-899016"></a>
@@ -212,6 +241,15 @@ A motion graphics engine called APEX, built with Codex and GPT-6.3 Astra on an 8
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="cassielao18-374948"></a>
+<a href="https://x.com/cassielao18/status/2135742628868374948"><img src="https://pbs.twimg.com/amplify_video_thumb/2135742425285136385/img/qSZTg15Z_Bt9r2xD.jpg" width="240" alt="Jensen Huang under Senate-hearing pressure, as a net of cameras"></a><br>
+<b><a href="https://x.com/cassielao18/status/2135742628868374948">Jensen Huang under Senate-hearing pressure, as a net of cameras</a></b><br>
+A visualization of the pressure on Nvidia CEO Jensen Huang at a Senate hearing, where each camera shutter casts a fishing line and every photo tightens the net.<br>
+<sub>把英伟达 CEO 黄仁勋在参议院听证会上的压力做成可视化：每按一次快门就抛出一根钓线，每张照片都把网收紧。</sub><br>
+<a href="https://x.com/cassielao18">@cassielao18</a>
+<br><a href="https://x.com/cassielao18/status/2135742628868374948">Post</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="skjune12-743333"></a>
 <a href="https://x.com/skjune12/status/2135872147268743333"><img src="https://pbs.twimg.com/amplify_video_thumb/2135872131183644673/img/5SO1gT5dvzEMs7vv.jpg" width="240" alt="1,000 km winter Hokkaido road-trip route visualization"></a><br>
 <b><a href="https://x.com/skjune12/status/2135872147268743333">1,000 km winter Hokkaido road-trip route visualization</a></b><br>
@@ -229,6 +267,8 @@ A piece created by GPT-6.3 Astra asking which states align most with the constit
 <a href="https://x.com/ItsCuthulhu">@ItsCuthulhu</a>
 <br><a href="https://x.com/ItsCuthulhu/status/2135469389960876159">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="neonorion55-502348"></a>
 <a href="https://x.com/NeonOrion55/status/2135625918559502348"><img src="https://pbs.twimg.com/amplify_video_thumb/2135625455801663488/img/65qCHWAn5g-TeHaE.jpg" width="240" alt="Buried Ohio river valley model from 32,376 bedrock records"></a><br>
@@ -238,8 +278,6 @@ A geological model built with GPT-6.3 Astra using 32,376 bedrock records to loca
 <a href="https://x.com/NeonOrion55">@NeonOrion55</a>
 <br><a href="https://x.com/NeonOrion55/status/2135625918559502348">Post</a> · 2026-12-23
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="farbodfjavan-071273"></a>
 <a href="https://x.com/Farbodfjavan/status/2135266227539071273"><img src="https://pbs.twimg.com/amplify_video_thumb/2135265613312663552/img/JaJypkjeNW-7Lzzu.jpg" width="240" alt="University Beside University"></a><br>
@@ -258,6 +296,8 @@ A fracture simulation written by GPT-6.3 Astra that tested 12 snapping methods a
 <a href="https://x.com/0xchimeleo">@0xchimeleo</a>
 <br><a href="https://x.com/0xchimeleo/status/2135818221408366606">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0xorvex-481544"></a>
 <a href="https://x.com/0xOrvex/status/2135792750297481544"><img src="https://pbs.twimg.com/amplify_video_thumb/2135792631988858880/img/T1cP9ezo7ap_zwT6.jpg" width="240" alt="Interactive NBA iconic game analytics dashboard in Codex"></a><br>
@@ -267,8 +307,6 @@ An interactive NBA performance analytics dashboard built with GPT-6.3 Astra in C
 <a href="https://x.com/0xOrvex">@0xOrvex</a>
 <br><a href="https://x.com/0xOrvex/status/2135792750297481544">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="abyssalld-622129"></a>
 <a href="https://x.com/abyssallD/status/2135791103546622129"><img src="https://pbs.twimg.com/amplify_video_thumb/2135790953029943297/img/QHvVNAQsVFjNXrik.jpg" width="240" alt="Why tattoos last forever: animated biology explainer"></a><br>
@@ -278,7 +316,6 @@ An animated biological explainer created with GPT-6.3 Astra following a drop of 
 <a href="https://x.com/abyssallD">@abyssallD</a>
 <br><a href="https://x.com/abyssallD/status/2135791103546622129">Post</a> · 2026-12-24
 </td>
-<td width="33%" valign="top"></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>

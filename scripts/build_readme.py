@@ -108,10 +108,11 @@ def chunks(items: list[dict], size: int) -> list[list[dict]]:
 
 
 def featured_cards(chosen: list[dict]) -> list[dict]:
-    with_image = [entry for entry in chosen if is_image_preview(entry.get("preview") or "")]
+    eligible = [entry for entry in chosen if entry.get("homepage") is not False]
+    with_image = [entry for entry in eligible if is_image_preview(entry.get("preview") or "")]
     if len(with_image) >= 6:
         return with_image[:FEATURED_CARDS]
-    rest = [entry for entry in chosen if entry not in with_image]
+    rest = [entry for entry in eligible if entry not in with_image]
     return (with_image + rest)[:FEATURED_CARDS]
 
 

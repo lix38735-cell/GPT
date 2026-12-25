@@ -4,9 +4,9 @@
 
 动画、影像和带声音的作品。
 
-共 1297 条。本页 120 条。
+共 1356 条。本页 120 条。
 
-1 / 11 · [下一页](animation-video-2.zh-CN.md) · [English](animation-video.md)
+1 / 12 · [下一页](animation-video-2.zh-CN.md) · [English](animation-video.md)
 
 <table>
 <tr>
@@ -1186,4 +1186,4 @@ GPT-6.3 Astra 用 LilyPond 写了一首巴赫风格的管风琴赋格；作者�
 </tr>
 </table>
 
-1 / 11 · [下一页](animation-video-2.zh-CN.md) · [English](animation-video.md)
+1 / 12 · [下一页](animation-video-2.zh-CN.md) · [English](animation-video.md)

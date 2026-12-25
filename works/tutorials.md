@@ -4,7 +4,7 @@
 
 Tutorials, migration notes, and how-to writeups.
 
-38 works. This page shows 38.
+39 works. This page shows 39.
 
 <table>
 <tr>
@@ -256,6 +256,15 @@ The author's breakdown of turning three AI-generated videos into a playable horr
 <br><a href="https://x.com/badxstudio/status/2135159667240382864">Post</a> · <a href="https://www.youtube.com/watch?v=d69bUha9C_o">Demo</a> · 2026-12-22
 </td>
 <td width="33%" valign="top">
+<a id="kaisees8-231731"></a>
+<a href="https://x.com/kaisees8/status/2136056170272231731"><img src="https://pbs.twimg.com/amplify_video_thumb/2136055959277522944/img/Cs3buiKi-2_PCNGF.jpg" width="240" alt="Quiet 3 AM Bathroom Advice"></a><br>
+<b><a href="https://x.com/kaisees8/status/2136056170272231731">Quiet 3 AM Bathroom Advice</a></b><br>
+A humorous GPT-6.3 Astra answer on how to pee at 3 AM without waking a partner, covering the toilet, the sink, sitting down, and the flush.<br>
+<sub>GPT-6.3 Astra 给出的幽默回答，讲如何在凌晨三点上厕所而不吵醒对方，涉及对准水面、洗手池、坐下以及冲水。</sub><br>
+<a href="https://x.com/kaisees8">@kaisees8</a>
+<br><a href="https://x.com/kaisees8/status/2136056170272231731">Post</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
 <a id="smileofflinehq-908441"></a>
 <a href="https://x.com/SmileOfflineHQ/status/2135810360443908441"><img src="https://pbs.twimg.com/amplify_video_thumb/2135809672451919872/img/o-Ftycco3QQcfGd-.jpg" width="240" alt="Blender animation breakdown: Dullahan head selfie camera"></a><br>
 <b><a href="https://x.com/SmileOfflineHQ/status/2135810360443908441">Blender animation breakdown: Dullahan head selfie camera</a></b><br>
@@ -264,6 +273,8 @@ A Blender animation breakdown showing a Dullahan using his own head as a selfie 
 <a href="https://x.com/SmileOfflineHQ">@SmileOfflineHQ</a>
 <br><a href="https://x.com/SmileOfflineHQ/status/2135810360443908441">Post</a> · 2026-12-24
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="cpp-3d-styles"></a>
 <p><em>No still preview</em></p>
@@ -273,8 +284,6 @@ A Blender animation breakdown showing a Dullahan using his own head as a selfie 
 @Peter Gostev
 <br><a href="https://github.com/petergpt/cpp-3d-styles">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="davidondrej-gpt-review-skill"></a>
 <p><em>No still preview</em></p>
@@ -293,6 +302,8 @@ An article by an OpenAI developer-experience engineer: the concept brief, a Hype
 @Dominik Kundel
 <br><a href="https://x.com/dkundel/status/2131522632688291959">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="migrate-to-responses"></a>
 <p><em>No still preview</em></p>
@@ -302,8 +313,6 @@ How Chat Completions maps onto Responses. The examples use gpt-6.3-astra.<br>
 <a href="https://openai.com">@OpenAI</a>
 <br><a href="https://developers.openai.com/api/docs/guides/migrate-to-responses">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="migration-guide-audit-prompt"></a>
 <p><em>No still preview</em></p>
@@ -322,6 +331,8 @@ An article by a musician from the early test group: practice feedback, ear-train
 @Michael Wall
 <br><a href="https://x.com/sound4movement/status/2131466762399162531">Post</a>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="two-prompts-sutro-baths"></a>
 <p><em>No still preview</em></p>
@@ -331,8 +342,6 @@ The author explains the method: one prompt to recreate the building, a second te
 @Sharif Shameem
 <br><a href="https://x.com/sharifshameem/status/2131472455046930477">Post</a>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="bai_su19253-636686"></a>
 <p><em>No still preview</em></p>
@@ -351,6 +360,8 @@ A workflow for short animated stories made with GPT-6.3 Astra and Blender, aimed
 <a href="https://x.com/jassimamanullah">@jassimamanullah</a>
 <br><a href="https://x.com/jassimamanullah/status/2135416324658692155">Post</a> · 2026-12-23
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="buildcoherence-402477"></a>
 <a href="https://x.com/BuildCoherence/status/2135849641371402477"><img src="https://pbs.twimg.com/ext_tw_video_thumb/2135849545791651841/pu/img/92ke3Ndo0baMlk34.jpg" width="240" alt="Visual explainer on AI reasoning effort levels"></a><br>
@@ -360,8 +371,6 @@ A visual explainer illustrating how adjusting reasoning effort levels changes ho
 <a href="https://x.com/BuildCoherence">@BuildCoherence</a>
 <br><a href="https://x.com/BuildCoherence/status/2135849641371402477">Post</a> · 2026-12-24
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="lukasaidev-116214"></a>
 <a href="https://x.com/lukasaidev/status/2135872414412116214"><img src="https://pbs.twimg.com/media/HaQkgNTXsAIS9Jl.jpg" width="240" alt="Solo 3D WeChat mini-game end-to-end monetization workflow"></a><br>
@@ -380,6 +389,5 @@ A demonstration and explanation of using GPT-6.3 Astra's audio understanding to 
 <a href="https://x.com/pakashiro">@pakashiro</a>
 <br><a href="https://x.com/pakashiro/status/2135792136725594358">Post</a> · 2026-12-24
 </td>
-<td width="33%" valign="top"></td>
 </tr>
 </table>

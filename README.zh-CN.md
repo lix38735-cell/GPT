@@ -84,7 +84,7 @@ GPT-6.3 Astra 是 OpenAI 面向硬任务的旗舰模型。[模型页](https://de
 
 ### 网站与界面
 
-网页、界面和前端。 这里先列 9 条，共 135 条。
+网页、界面和前端。 这里先列 9 条，共 140 条。
 
 <table>
 <tr>
@@ -176,13 +176,13 @@ GPT-6.3 Astra 是 OpenAI 面向硬任务的旗舰模型。[模型页](https://de
 </tr>
 </table>
 
-[全部 135 条](works/websites-ui.zh-CN.md)
+[全部 140 条](works/websites-ui.zh-CN.md)
 
 <a id="games"></a>
 
 ### 游戏
 
-游戏和可玩的交互。 这里先列 9 条，共 868 条。
+游戏和可玩的交互。 这里先列 9 条，共 970 条。
 
 <table>
 <tr>
@@ -275,13 +275,13 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 868 条](works/games.zh-CN.md)
+[全部 970 条](works/games.zh-CN.md)
 
 <a id="3d-webgl"></a>
 
 ### 3D 与 WebGL
 
-三维场景、WebGL 和空间作品。 这里先列 9 条，共 878 条。
+三维场景、WebGL 和空间作品。 这里先列 9 条，共 967 条。
 
 <table>
 <tr>
@@ -373,13 +373,13 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 878 条](works/3d-webgl.zh-CN.md)
+[全部 967 条](works/3d-webgl.zh-CN.md)
 
 <a id="animation-video"></a>
 
 ### 动画与视频
 
-动画、影像和带声音的作品。 这里先列 9 条，共 1297 条。
+动画、影像和带声音的作品。 这里先列 9 条，共 1356 条。
 
 <table>
 <tr>
@@ -472,13 +472,13 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 </tr>
 </table>
 
-[全部 1297 条](works/animation-video.zh-CN.md)
+[全部 1356 条](works/animation-video.zh-CN.md)
 
 <a id="dataviz"></a>
 
 ### 数据可视化
 
-数据可视化。 这里先列 9 条，共 28 条。
+数据可视化。 这里先列 9 条，共 32 条。
 
 <table>
 <tr>
@@ -501,6 +501,17 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 <br><a href="https://x.com/danicrack18_/status/2131887221187752228">原帖</a> · 2026-12-12
 </td>
 <td width="33%" valign="top">
+<a id="literallydenis-388076"></a>
+<a href="https://x.com/literallydenis/status/2136061724084388076"><img src="assets/previews/literallydenis-388076.gif" width="240" alt="可点击的两千六百年巴比伦世界地图"></a><br>
+<b><a href="https://x.com/literallydenis/status/2136061724084388076">可点击的两千六百年巴比伦世界地图</a></b><br>
+一张两千六百年前巴比伦世界地图的互动图集，作者请 Astra 6.3 把上面的小圆圈做成可点击，并发现其中两个只写着“城”。<br>
+<sub>An interactive atlas of a 2,600-year-old Babylonian world map in which Astra 6.3 made the small circles clickable; the author found that two of them simply say city.</sub><br>
+<a href="https://x.com/literallydenis">@literallydenis</a>
+<br><a href="https://x.com/literallydenis/status/2136061724084388076">原帖</a> · <a href="https://imago-mundi-atlas.denis-shiryaev.chatgpt.site/">演示</a> · 2026-12-24
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a id="blmario669-263907"></a>
 <a href="https://x.com/blmario669/status/2134916654547263907"><img src="assets/previews/blmario669-263907.gif" width="240" alt="加密市值前二十：从 2018 年到现在"></a><br>
 <b><a href="https://x.com/blmario669/status/2134916654547263907">加密市值前二十：从 2018 年到现在</a></b><br>
@@ -509,8 +520,6 @@ Sunwind 是一个 3D 游戏世界，视频时长 51 秒；作者说耗时 1 小�
 <a href="https://x.com/blmario669">@blmario669</a>
 <br><a href="https://x.com/blmario669/status/2134916654547263907">原帖</a> · 2026-12-21
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="tualatrix-750054"></a>
 <a href="https://x.com/tualatrix/status/2132657241379750054"><img src="assets/previews/tualatrix-750054.gif" width="240" alt="PopJSON 库的交互式讲解页"></a><br>
@@ -529,6 +538,8 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 <a href="https://x.com/AntCaveClub">@AntCaveClub</a>
 <br><a href="https://x.com/AntCaveClub/status/2131594432877367301">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="cactiium-804518"></a>
 <a href="https://x.com/cactiium/status/2132492145839804518"><img src="assets/previews/cactiium-804518.gif" width="240" alt="zkTLS 交互式讲解"></a><br>
@@ -538,8 +549,6 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 <a href="https://x.com/cactiium">@cactiium</a>
 <br><a href="https://x.com/cactiium/status/2132492145839804518">原帖</a> · 2026-12-14
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="sadalbert10-040660"></a>
 <a href="https://x.com/SadAlbert10/status/2131489734124040660"><img src="assets/previews/sadalbert10-040660.gif" width="240" alt="Persistent 模式动画"></a><br>
@@ -558,25 +567,16 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 <a href="https://x.com/bil0090">@bil0090</a>
 <br><a href="https://x.com/bil0090/status/2131852766486126659">原帖</a> · 2026-12-12
 </td>
-<td width="33%" valign="top">
-<a id="nodelay-743682"></a>
-<a href="https://x.com/_nodelay/status/2131758916178743682"><img src="assets/previews/nodelay-743682.gif" width="240" alt="用 Astra Max 做的议题追踪可视化"></a><br>
-<b><a href="https://x.com/_nodelay/status/2131758916178743682">用 Astra Max 做的议题追踪可视化</a></b><br>
-一段 59 秒的议题追踪（issue tracker）可视化，作者说用 Astra Max 档做成。<br>
-<sub>A 59-second visualization of an issue tracker, which the author says was built with Astra on the Max setting.</sub><br>
-<a href="https://x.com/_nodelay">@_nodelay</a>
-<br><a href="https://x.com/_nodelay/status/2131758916178743682">原帖</a> · 2026-12-12
-</td>
 </tr>
 </table>
 
-[全部 28 条](works/dataviz.zh-CN.md)
+[全部 32 条](works/dataviz.zh-CN.md)
 
 <a id="agents-automation"></a>
 
 ### 智能体与自动化
 
-智能体和自动化流程。 这里先列 9 条，共 118 条。
+智能体和自动化流程。 这里先列 9 条，共 128 条。
 
 <table>
 <tr>
@@ -668,13 +668,13 @@ GPT-6.3 Astra 做的交互式网页，讲解 Swift JSON 库 PopJSON 和 swift-yy
 </tr>
 </table>
 
-[全部 118 条](works/agents-automation.zh-CN.md)
+[全部 128 条](works/agents-automation.zh-CN.md)
 
 <a id="creative-coding"></a>
 
 ### 创意编程
 
-创意编程，以及没有更窄分类的代码作品。 这里先列 9 条，共 653 条。
+创意编程，以及没有更窄分类的代码作品。 这里先列 9 条，共 661 条。
 
 <table>
 <tr>
@@ -766,13 +766,13 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 </tr>
 </table>
 
-[全部 653 条](works/creative-coding.zh-CN.md)
+[全部 661 条](works/creative-coding.zh-CN.md)
 
 <a id="use-cases"></a>
 
 ## 使用场景
 
-用这个模型讲清楚一件事：讲解、模拟、课程。 这里先列 9 条，共 68 条。
+用这个模型讲清楚一件事：讲解、模拟、课程。 这里先列 9 条，共 171 条。
 
 <table>
 <tr>
@@ -786,6 +786,15 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 <br><a href="https://x.com/elietoubiana/status/2131530157823594789">原帖</a> · 2026-12-11
 </td>
 <td width="33%" valign="top">
+<a id="pushmatrix-668269"></a>
+<a href="https://x.com/pushmatrix/status/2135738917823668269"><img src="assets/previews/pushmatrix-668269.gif" width="240" alt="Rust 废料场机甲 VR 模拟"></a><br>
+<b><a href="https://x.com/pushmatrix/status/2135738917823668269">Rust 废料场机甲 VR 模拟</a></b><br>
+一款全用 Rust、不用现成引擎写成的 VR 废料场机甲模拟，支持原生与 WebGPU，并带手部追踪和多人联机。<br>
+<sub>A VR scrapyard mech simulator written entirely in Rust with no engine, supporting native and WebGPU builds plus hand-tracking and multiplayer.</sub><br>
+<a href="https://x.com/pushmatrix">@pushmatrix</a>
+<br><a href="https://x.com/pushmatrix/status/2135738917823668269">原帖</a> · 2026-12-23
+</td>
+<td width="33%" valign="top">
 <a id="deryatr-504682"></a>
 <a href="https://x.com/DeryaTR_/status/2131507984966504682"><img src="assets/previews/deryatr-504682.gif" width="240" alt="免疫细胞信号传导模拟器"></a><br>
 <b><a href="https://x.com/DeryaTR_/status/2131507984966504682">免疫细胞信号传导模拟器</a></b><br>
@@ -794,6 +803,8 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 <a href="https://x.com/DeryaTR_">@DeryaTR_</a>
 <br><a href="https://x.com/DeryaTR_/status/2131507984966504682">原帖</a> · 2026-12-11
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0interestrates-908325"></a>
 <a href="https://x.com/0interestrates/status/2131570192144908325"><img src="assets/previews/0interestrates-908325.gif" width="240" alt="Blender 里的台积电晶圆厂内景"></a><br>
@@ -803,8 +814,6 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 <a href="https://x.com/0interestrates">@0interestrates</a>
 <br><a href="https://x.com/0interestrates/status/2131570192144908325">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="rileybrown-249128"></a>
 <a href="https://x.com/rileybrown/status/2132117315500249128"><img src="assets/previews/rileybrown-249128.gif" width="240" alt="测试视觉理解并讲解全过程"></a><br>
@@ -823,6 +832,8 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 <a href="https://x.com/khajochi">@khajochi</a>
 <br><a href="https://x.com/khajochi/status/2131963981061669166">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mackgrenfell-258087"></a>
 <a href="https://x.com/MackGrenfell/status/2135795049728258087"><img src="assets/previews/mackgrenfell-258087.gif" width="240" alt="用 GPT-6.3 Astra 批量分析柏林墙公开历史照片"></a><br>
@@ -832,8 +843,15 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 <a href="https://x.com/MackGrenfell">@MackGrenfell</a>
 <br><a href="https://x.com/MackGrenfell/status/2135795049728258087">原帖</a> · 2026-12-24
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a id="gabrielchua-283404"></a>
+<a href="https://x.com/gabrielchua/status/2135905730616283404"><img src="assets/previews/gabrielchua-283404.gif" width="240" alt="带声音的骑自行车鹈鹕"></a><br>
+<b><a href="https://x.com/gabrielchua/status/2135905730616283404">带声音的骑自行车鹈鹕</a></b><br>
+用 GPT-6.3 Astra 及其新声音生成能力做的骑自行车鹈鹕作品，作者提醒需要打开声音观看。<br>
+<sub>A GPT-6.3 Astra piece of pelicans on bicycles that uses the new sound generation capabilities, meant to be watched with sound on.</sub><br>
+<a href="https://x.com/gabrielchua">@gabrielchua</a>
+<br><a href="https://x.com/gabrielchua/status/2135905730616283404">原帖</a> · 2026-12-24
+</td>
 <td width="33%" valign="top">
 <a id="zubububu-385295"></a>
 <a href="https://x.com/zubububu/status/2132004146098385295"><img src="assets/previews/zubububu-385295.gif" width="240" alt="对比视频中的谱面与实际演奏"></a><br>
@@ -844,34 +862,16 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 <br><a href="https://x.com/zubububu/status/2132004146098385295">原帖</a> · 2026-12-13
 <details><summary>提示词</summary><p>この動画の譜面と、実際に行っている操作を比較して違いを見れるようにして</p></details>
 </td>
-<td width="33%" valign="top">
-<a id="vincenzolandino-018509"></a>
-<a href="https://x.com/vincenzolandino/status/2131914711684018509"><img src="assets/previews/vincenzolandino-018509.gif" width="240" alt="2021 阿布扎比最后两圈拆解"></a><br>
-<b><a href="https://x.com/vincenzolandino/status/2131914711684018509">2021 阿布扎比最后两圈拆解</a></b><br>
-一段 139 秒视频，模型拆解 2021 年阿布扎比大奖赛的最后两圈，帖子没有更多说明。<br>
-<sub>A 139-second video in which the model breaks down the final two laps of the 2021 Abu Dhabi race; the post says little more.</sub><br>
-<a href="https://x.com/vincenzolandino">@vincenzolandino</a>
-<br><a href="https://x.com/vincenzolandino/status/2131914711684018509">原帖</a> · 2026-12-13
-</td>
-<td width="33%" valign="top">
-<a id="ali-nojoumi-189081"></a>
-<a href="https://x.com/ali_nojoumi/status/2131749091768189081"><img src="assets/previews/ali-nojoumi-189081.gif" width="240" alt="讲解充电电钻原理的 HTML 页面"></a><br>
-<b><a href="https://x.com/ali_nojoumi/status/2131749091768189081">讲解充电电钻原理的 HTML 页面</a></b><br>
-一段 64 秒的演示，模型应要求生成一个 HTML 文件，概括讲解充电电钻的工作原理。<br>
-<sub>A 64-second look at a single HTML file the model made when asked for a general explanation of how a cordless drill works.</sub><br>
-<a href="https://x.com/ali_nojoumi">@ali_nojoumi</a>
-<br><a href="https://x.com/ali_nojoumi/status/2131749091768189081">原帖</a> · 2026-12-12
-</td>
 </tr>
 </table>
 
-[全部 68 条](works/use-cases.zh-CN.md)
+[全部 171 条](works/use-cases.zh-CN.md)
 
 <a id="prompts"></a>
 
 ## 提示词
 
-带有公开提示词的条目。它们同时出现在各自的主题分类里。 这里先列 9 条，共 267 条。
+带有公开提示词的条目。它们同时出现在各自的主题分类里。 这里先列 9 条，共 276 条。
 
 <table>
 <tr>
@@ -972,13 +972,13 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 </tr>
 </table>
 
-[全部 267 条](works/prompts.zh-CN.md)
+[全部 276 条](works/prompts.zh-CN.md)
 
 <a id="tutorials"></a>
 
 ## 教程与指南
 
-教程、迁移说明和做法笔记。 这里先列 9 条，共 38 条。
+教程、迁移说明和做法笔记。 这里先列 9 条，共 39 条。
 
 <table>
 <tr>
@@ -1076,7 +1076,7 @@ Theo 发布的约 23 分钟视频，帖子称它是有史以来最好的模型�
 </tr>
 </table>
 
-[全部 38 条](works/tutorials.zh-CN.md)
+[全部 39 条](works/tutorials.zh-CN.md)
 
 <a id="benchmarks"></a>
 
@@ -1180,7 +1180,7 @@ Andon Labs 给 GPT-6.3 Astra 5,000 美元去创办 5 家真实公司；它没有
 
 ## 对比
 
-同一任务、多个模型的对照。 这里先列 9 条，共 603 条。
+同一任务、多个模型的对照。 这里先列 9 条，共 629 条。
 
 <table>
 <tr>
@@ -1273,7 +1273,7 @@ GPT-6.3 Astra 在 KiCad 中按从 low 到 max 的每一档 effort 各设计一�
 </tr>
 </table>
 
-[全部 603 条](works/comparisons.zh-CN.md)
+[全部 629 条](works/comparisons.zh-CN.md)
 
 <a id="tools"></a>
 

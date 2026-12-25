@@ -4,11 +4,40 @@
 
 动画、影像和带声音的作品。
 
-共 1297 条。本页 120 条。
+共 1356 条。本页 120 条。
 
-[上一页](animation-video-2.zh-CN.md) · 3 / 11 · [下一页](animation-video-4.zh-CN.md) · [English](animation-video-3.md)
+[上一页](animation-video-2.zh-CN.md) · 3 / 12 · [下一页](animation-video-4.zh-CN.md) · [English](animation-video-3.md)
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<a id="ramztd-274693"></a>
+<a href="https://x.com/ramztd/status/2131655747285274693"><img src="https://pbs.twimg.com/amplify_video_thumb/2131577026293415936/img/MQXaePC_u3crbFq8.jpg" width="240" alt="参考视频 5 分钟复刻出的新视频"></a><br>
+<b><a href="https://x.com/ramztd/status/2131655747285274693">参考视频 5 分钟复刻出的新视频</a></b><br>
+一段 24 秒的视频，他人参照一段视频 5 分钟做成；转发者认为复刻视频会越来越容易。<br>
+<sub>A 24-second video that someone else made in 5 minutes from a reference clip; the sharer says copying videos is getting easier.</sub><br>
+<a href="https://x.com/ramztd">@ramztd</a>
+<br><a href="https://x.com/ramztd/status/2131655747285274693">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="juancopi81-139019"></a>
+<a href="https://x.com/juancopi81/status/2131611519880139019"><img src="https://pbs.twimg.com/amplify_video_thumb/2131610494679101440/img/LcaJmg-LqoCKkCdS.jpg" width="240" alt="一段 80 秒的 Astra 视频"></a><br>
+<b><a href="https://x.com/juancopi81/status/2131611519880139019">一段 80 秒的 Astra 视频</a></b><br>
+一段用 GPT-6.3 做的 80 秒视频，帖子没说内容。<br>
+<sub>An 80-second video made with GPT-6.3; the post doesn't say what it shows.</sub><br>
+<a href="https://x.com/juancopi81">@juancopi81</a>
+<br><a href="https://x.com/juancopi81/status/2131611519880139019">原帖</a> · 2026-12-12
+</td>
+<td width="33%" valign="top">
+<a id="khajochi-702494"></a>
+<a href="https://x.com/khajochi/status/2131992222027702494"><img src="https://pbs.twimg.com/amplify_video_thumb/2131992048639365120/img/yKvkCbmsLb8MeLAE.jpg" width="240" alt="从舞蹈视频里读出舞步"></a><br>
+<b><a href="https://x.com/khajochi/status/2131992222027702494">从舞蹈视频里读出舞步</a></b><br>
+一段 28 秒的演示：模型观看舞蹈视频，用人体模型演示舞步，并看出下一个上场的人。<br>
+<sub>A 28-second demo in which the model watches dance clips, shows the moves on a body figure, and tracks who steps up next.</sub><br>
+<a href="https://x.com/khajochi">@khajochi</a>
+<br><a href="https://x.com/khajochi/status/2131992222027702494">原帖</a> · 2026-12-13
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <a id="clairevo-613952"></a>
@@ -919,6 +948,15 @@ Codex 上以 Max 档位，模型生成 32 张关键姿势图，提取骨架并�
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a id="MayorKingAI-719035"></a>
+<a href="https://x.com/MayorKingAI/status/2136069736601719035"><img src="https://pbs.twimg.com/amplify_video_thumb/2136069680418983937/img/tedjt-fnO6cZKLVG.jpg" width="240" alt="经 Magnific MCP 完成的动画短片"></a><br>
+<b><a href="https://x.com/MayorKingAI/status/2136069736601719035">经 Magnific MCP 完成的动画短片</a></b><br>
+作者称 GPT-6.3 Astra 通过 Magnific MCP 完成的整部动画短片，涵盖导演分析、Seedream 5.5 设定与关键帧、Kling 4.5 Preview 镜头、日语对白、英文字幕和 1080p 剪辑。<br>
+<sub>An anime short the author says GPT-6.3 Astra made via Magnific MCP, with Seedream 5.5 sheets, Kling 4.5 Preview clips, Japanese dialogue, English subtitles, and 1080p editing.</sub><br>
+<a href="https://x.com/MayorKingAI">@MayorKingAI</a>
+<br><a href="https://x.com/MayorKingAI/status/2136069736601719035">原帖</a> · 2026-12-24
+</td>
+<td width="33%" valign="top">
 <a id="x-2129274605324124292"></a>
 <p><em>无静帧预览</em></p>
 <b><a href="https://x.com/heRiverYY/status/2129274605324124292">单 HTML 文件的火箭发射场景</a></b><br>
@@ -936,6 +974,8 @@ Codex 上以 Max 档位，模型生成 32 张关键姿势图，提取骨架并�
 <a href="https://x.com/otsukaman">@otsukaman</a>
 <br><a href="https://x.com/otsukaman/status/2131736909898809531">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="mnmn94253156337-656660"></a>
 <a href="https://x.com/mnmn94253156337/status/2132083654121656660"><img src="https://pbs.twimg.com/amplify_video_thumb/2132082907246424064/img/HZxsPlCRaVwBN-R7.jpg" width="240" alt="回顾 BiyaPay 历程的短片"></a><br>
@@ -945,8 +985,6 @@ Codex 上以 Max 档位，模型生成 32 张关键姿势图，提取骨架并�
 <a href="https://x.com/mnmn94253156337">@mnmn94253156337</a>
 <br><a href="https://x.com/mnmn94253156337/status/2132083654121656660">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="henriqueim0veis-199081"></a>
 <a href="https://x.com/henriqueim0veis/status/2131511995111199081"><img src="https://pbs.twimg.com/amplify_video_thumb/2131511920175771648/img/Pv3UlTYeivTSM--j.jpg" width="240" alt="用 C++ 做的短视频"></a><br>
@@ -965,6 +1003,8 @@ Codex 上以 Max 档位，模型生成 32 张关键姿势图，提取骨架并�
 <a href="https://x.com/yasei_no_otoko">@yasei_no_otoko</a>
 <br><a href="https://x.com/yasei_no_otoko/status/2132672001357545741">原帖</a> · 2026-12-15
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="zrymiller-375444"></a>
 <a href="https://x.com/ZryMiller/status/2131553235622375444"><img src="https://pbs.twimg.com/amplify_video_thumb/2131552203215441920/img/a_ZdcnDukr-mLoiR.jpg" width="240" alt="发明一件乐器并为它写歌"></a><br>
@@ -974,8 +1014,6 @@ Codex 上以 Max 档位，模型生成 32 张关键姿势图，提取骨架并�
 <a href="https://x.com/ZryMiller">@ZryMiller</a>
 <br><a href="https://x.com/ZryMiller/status/2131553235622375444">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="notoro-ai-193733"></a>
 <a href="https://x.com/notoro_ai/status/2131923256752193733"><img src="https://pbs.twimg.com/amplify_video_thumb/2131920907350482944/img/jvrfmgPtTv0VwZ1o.jpg" width="240" alt="由歌曲、歌词和一张插图做的歌词 MV"></a><br>
@@ -996,6 +1034,8 @@ Codex 上以 Max 档位，模型生成 32 张关键姿势图，提取骨架并�
 <br><a href="https://x.com/jun1228909/status/2131492617477411045">原帖</a> · 2026-12-11
 <details><summary>提示词</summary><p>GPT-6.3 Astraの最高のPVを作って。30秒尺、BGM付き</p></details>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="0x-vetra-346576"></a>
 <a href="https://x.com/0X_Vetra/status/2131783510503346576"><img src="https://pbs.twimg.com/amplify_video_thumb/2131783184152920064/img/dlFo8goEIRbF6XSN.jpg" width="240" alt="饼干骑士之间的 42 秒战争"></a><br>
@@ -1005,8 +1045,6 @@ Codex 上以 Max 档位，模型生成 32 张关键姿势图，提取骨架并�
 <a href="https://x.com/0X_Vetra">@0X_Vetra</a>
 <br><a href="https://x.com/0X_Vetra/status/2131783510503346576">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="norbertdragan-626481"></a>
 <a href="https://x.com/NorbertDragan/status/2131873387492626481"><img src="https://pbs.twimg.com/amplify_video_thumb/2131872995505229824/img/dx1br1PB-ymLJEHG.jpg" width="240" alt="在 VCV Rack 里用模块合成做的 Dre 曲目"></a><br>
@@ -1025,6 +1063,8 @@ Codex 上以 Max 档位，模型生成 32 张关键姿势图，提取骨架并�
 <a href="https://x.com/imjustnewatai">@imjustnewatai</a>
 <br><a href="https://x.com/imjustnewatai/status/2132039517616140799">原帖</a> · 2026-12-13
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="tiantianquan05-279072"></a>
 <a href="https://x.com/tiantianquan05/status/2135401923889279072"><img src="https://pbs.twimg.com/amplify_video_thumb/2135401635547578368/img/FyuXQuRVjA5aTuV4.jpg" width="240" alt="秦始皇葬礼还原"></a><br>
@@ -1034,8 +1074,6 @@ Codex 上以 Max 档位，模型生成 32 张关键姿势图，提取骨架并�
 <a href="https://x.com/tiantianquan05">@tiantianquan05</a>
 <br><a href="https://x.com/tiantianquan05/status/2135401923889279072">原帖</a> · 2026-12-22
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="neiro-suno05-874816"></a>
 <a href="https://x.com/neiro_suno05/status/2131685789813874816"><img src="https://pbs.twimg.com/amplify_video_thumb/2131685725594882048/img/p5ipbk6F66Ybgp5O.jpg" width="240" alt="由音源、歌词和角色设定生成的 MV"></a><br>
@@ -1055,6 +1093,8 @@ Codex 上以 Max 档位，模型生成 32 张关键姿势图，提取骨架并�
 <a href="https://x.com/TechPassionateX">@TechPassionateX</a>
 <br><a href="https://x.com/TechPassionateX/status/2131648986771792222">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="cshapiro-504647"></a>
 <a href="https://x.com/cshapiro/status/2131853995526504647"><img src="https://pbs.twimg.com/amplify_video_thumb/2131853981013987328/img/ZnW0sz6eu-8YCgWI.jpg" width="240" alt="乐高积木专利动画"></a><br>
@@ -1064,8 +1104,6 @@ Codex 上以 Max 档位，模型生成 32 张关键姿势图，提取骨架并�
 <a href="https://x.com/cshapiro">@cshapiro</a>
 <br><a href="https://x.com/cshapiro/status/2131853995526504647">原帖</a> · 2026-12-12
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="nft-chen-268119"></a>
 <a href="https://x.com/NFT_Chen/status/2131589508420268119"><img src="https://pbs.twimg.com/amplify_video_thumb/2131589160570064896/img/QdxglhyDZ1OWIn2W.jpg" width="240" alt="北京天坛短片"></a><br>
@@ -1084,6 +1122,8 @@ Codex 上以 Max 档位，模型生成 32 张关键姿势图，提取骨架并�
 <a href="https://x.com/NFT_Chen">@NFT_Chen</a>
 <br><a href="https://x.com/NFT_Chen/status/2131643965258469510">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="liora0426-321153"></a>
 <a href="https://x.com/Liora0426/status/2132131522010321153"><img src="https://pbs.twimg.com/amplify_video_thumb/2132131496987369472/img/YBBN3PaTnLeXHqEZ.jpg" width="240" alt="音频识别能力测试"></a><br>
@@ -1093,8 +1133,6 @@ Codex 上以 Max 档位，模型生成 32 张关键姿势图，提取骨架并�
 <a href="https://x.com/Liora0426">@Liora0426</a>
 <br><a href="https://x.com/Liora0426/status/2132131522010321153">原帖</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="wolfie-668331"></a>
 <a href="https://x.com/wolfie_/status/2131956556195668331"><img src="https://pbs.twimg.com/amplify_video_thumb/2131956149901737984/img/BrBflDk8uwVuJcYg.jpg" width="240" alt="作者创业公司的预告片"></a><br>
@@ -1113,6 +1151,8 @@ Codex 上以 Max 档位，模型生成 32 张关键姿势图，提取骨架并�
 <a href="https://x.com/ykbh_">@ykbh_</a>
 <br><a href="https://x.com/ykbh_/status/2131746650054111343">原帖</a> · 2026-12-12
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a id="manucastilloll-655977"></a>
 <a href="https://x.com/manucastilloll/status/2131986566335655977"><img src="https://pbs.twimg.com/amplify_video_thumb/2131986516108890112/img/MRXJH-4yNFeg4Cle.jpg" width="240" alt="一个提示词做出的整段视频剪辑"></a><br>
@@ -1122,8 +1162,6 @@ Codex 上以 Max 档位，模型生成 32 张关键姿势图，提取骨架并�
 <a href="https://x.com/manucastilloll">@manucastilloll</a>
 <br><a href="https://x.com/manucastilloll/status/2131986566335655977">原帖</a> · <a href="https://manuxr.vercel.app/">演示</a> · 2026-12-13
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a id="veknqaq-772815"></a>
 <p><em>无静帧预览</em></p>
@@ -1142,46 +1180,7 @@ GPT-6.3 Astra 做的 20 秒科幻短片，一个人站在悬崖边看星空，�
 <a href="https://x.com/davidyerman">@davidyerman</a>
 <br><a href="https://x.com/davidyerman/status/2131510771490148381">原帖</a> · 2026-12-11
 </td>
-<td width="33%" valign="top">
-<a id="harshithlucky3-302815"></a>
-<a href="https://x.com/HarshithLucky3/status/2131730712051302815"><img src="https://pbs.twimg.com/amplify_video_thumb/2131729020270387201/img/KQ_dtj7SYkH4pSJs.jpg" width="240" alt="穿过 1900 年世博会的海鸥长镜头"></a><br>
-<b><a href="https://x.com/HarshithLucky3/status/2131730712051302815">穿过 1900 年世博会的海鸥长镜头</a></b><br>
-一条 2 分钟的 CGI 长镜头，跟着海鸥飞过 1900 年世博会，从水道到夜晚烟火；作者说一次成片，提示词由 Neon 写。<br>
-<sub>A continuous 2-minute CGI shot following a seagull through the 1900 World's Fair, from waterways to a night fireworks finale; the author says one shot, prompt from Neon.</sub><br>
-<a href="https://x.com/HarshithLucky3">@HarshithLucky3</a>
-<br><a href="https://x.com/HarshithLucky3/status/2131730712051302815">原帖</a> · 2026-12-12
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a id="javimgomez-428509"></a>
-<a href="https://x.com/JaviMGomez/status/2132046540298428509"><img src="https://pbs.twimg.com/amplify_video_thumb/2132046383616028672/img/tdGZt1XMO4WUHl40.jpg" width="240" alt="根据先前资料做的两分钟前瞻"></a><br>
-<b><a href="https://x.com/JaviMGomez/status/2132046540298428509">根据先前资料做的两分钟前瞻</a></b><br>
-一段 2 分钟的前瞻视频。作者说给模型喂了先前的前瞻数据和报告；帖子是西班牙语。<br>
-<sub>A 2-minute preview video. The author says they fed the model earlier preview data and reports; the post is in Spanish.</sub><br>
-<a href="https://x.com/JaviMGomez">@JaviMGomez</a>
-<br><a href="https://x.com/JaviMGomez/status/2132046540298428509">原帖</a> · 2026-12-13
-</td>
-<td width="33%" valign="top">
-<a id="jiayuan-jy-296081"></a>
-<a href="https://x.com/jiayuan_jy/status/2131481826615296081"><img src="https://pbs.twimg.com/amplify_video_thumb/2131481616140865536/img/nrzsiUisNGrpumN1.jpg" width="240" alt="一句话生成的 Multica 宣传视频"></a><br>
-<b><a href="https://x.com/jiayuan_jy/status/2131481826615296081">一句话生成的 Multica 宣传视频</a></b><br>
-一支 2 分钟的 Multica 宣传视频。作者说提示词很简单、一次生成，并与 Opus 5.5 做了对比。<br>
-<sub>A 2-minute promo video for Multica. The author says it was one-shot from a very short prompt and compares it with Opus 5.5.</sub><br>
-<a href="https://x.com/jiayuan_jy">@jiayuan_jy</a>
-<br><a href="https://x.com/jiayuan_jy/status/2131481826615296081">原帖</a> · 2026-12-11
-<details><summary>提示词</summary><p>帮我做一个 Multica 的宣传视频。</p></details>
-</td>
-<td width="33%" valign="top">
-<a id="oguzhankocakli-380871"></a>
-<a href="https://x.com/oguzhankocakli/status/2131730391631380871"><img src="https://pbs.twimg.com/amplify_video_thumb/2131729856475824128/img/V40rbzjGlGtQIxBp.jpg" width="240" alt="短片《出租》，镜头来自 Seedance"></a><br>
-<b><a href="https://x.com/oguzhankocakli/status/2131730391631380871">短片《出租》，镜头来自 Seedance</a></b><br>
-10 分钟短片《Kiralik》（出租），借助 fal 与该模型制作；作者说所有视频片段由 Seedance 2.5 Flash 生成。<br>
-<sub>A 10-minute short film, Kiralik, made with the model on fal; the author says all video clips came from Seedance 2.5 Flash.</sub><br>
-<a href="https://x.com/oguzhankocakli">@oguzhankocakli</a>
-<br><a href="https://x.com/oguzhankocakli/status/2131730391631380871">原帖</a> · 2026-12-12
-</td>
 </tr>
 </table>
 
-[上一页](animation-video-2.zh-CN.md) · 3 / 11 · [下一页](animation-video-4.zh-CN.md) · [English](animation-video-3.md)
+[上一页](animation-video-2.zh-CN.md) · 3 / 12 · [下一页](animation-video-4.zh-CN.md) · [English](animation-video-3.md)
